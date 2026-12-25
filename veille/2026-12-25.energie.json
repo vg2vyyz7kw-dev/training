@@ -5,58 +5,248 @@
    "c": "energie",
    "w": "energie",
    "g": "Actualité",
-   "t": "Rénovation énergétique : un tiers des professionnels contrôlés en faute grave",
-   "n": "34 % de plus de 1 000 contrôlés",
-   "x": "La Répression des fraudes (DGCCRF) a publié le 17 décembre le bilan de ses contrôles de 2025 dans la rénovation énergétique. Plus de 1 000 professionnels ont été contrôlés : entreprises de travaux, démarcheurs, intermédiaires en crédit. Chez 34 % d’entre eux, elle a relevé des manquements graves.\nLes dérives les plus fréquentes : démarchage téléphonique interdit, pratiques commerciales trompeuses, faux labels RGE, aides promises sans confirmation. Elles ont donné lieu à 172 injonctions et plus de 70 amendes administratives, et parfois à des poursuites pénales.\nPour un bureau d’études, c’est un rappel utile : entre les travaux déclarés et les travaux réellement faits, l’écart peut être grand, et il pèse sur les économies d’énergie mesurées.",
-   "r": "Un tiers des professionnels contrôlés par la DGCCRF en 2025 étaient en faute grave, mais les contrôles visaient d’abord les acteurs à risque.",
-   "p": "34 % n’est pas le taux de fraude du secteur. Les contrôles sont ciblés sur les signalements : l’échantillon n’est pas représentatif. C’est un biais de sélection, et le chiffre mesure autant la qualité du ciblage que l’état de la profession.",
-   "q": "Pourquoi les 34 % de la DGCCRF ne décrivent-ils pas toute la profession ?",
-   "a": "Les contrôles visent les professionnels signalés ou à risque : l’échantillon n’est pas représentatif (biais de sélection).",
-   "u": "https://www.batiweb.com/actualites/justice/fraudes-renovation-energetique-controles-dgccrf-2025-49789",
-   "s": "Batiweb, décembre 2026",
+   "t": "Fonds chaleur : réouverture en janvier 2027, avec sélection au-delà de 2 M€ d’aide",
+   "n": "500 M€ au PLF 2027, contre 800 M€ en 2026",
+   "x": "Le conseil d’administration de l’ADEME a validé le 22 décembre les nouvelles règles du Fonds chaleur, fermé aux nouveaux dossiers depuis le 3 novembre. Le ministère promet une réouverture d’ici fin janvier 2027. Le projet de loi de finances inscrit 500 M€, contre 800 M€ en 2026.\nLe tri se fait sur l’aide demandée, pas sur le coût du projet. Au-dessus de 2 M€, les réseaux de chaleur passent par deux relèves par an, où l’ADEME compare notamment l’aide par tonne de CO2 évitée. En dessous, le dépôt reste possible au fil de l’eau, avec des aides forfaitaires. Forfaits et plafonds baissent, le prix plancher de vente de la chaleur monte, et les CEE entrent d’office dans le calcul de l’aide.\nPour une étude de faisabilité ou un schéma directeur, le plan de financement devient un scénario à part entière : euros d’aide par tonne évitée, part de CEE, calendrier calé sur les relèves semestrielles.",
+   "r": "Le Fonds chaleur rouvre en janvier 2027 avec 500 M€ au lieu de 800 : au-delà de 2 M€ d’aide, les réseaux de chaleur sont mis en concurrence deux fois par an.",
+   "m": "Avant : un guichet. Après : un concours semestriel noté en euros par tonne de CO2 évitée.",
+   "p": "Les 500 M€ viennent du projet de loi de finances, pas encore d’un budget voté. La grille de notation et la date exacte d’ouverture ne sont pas publiées. Le ministère assure que les CEE compenseront la baisse ; Amorce en doute et réclame un appel d’offres en fin d’année.",
+   "q": "Sur quel montant porte le seuil de 2 M€ du nouveau Fonds chaleur, et que déclenche-t-il ?",
+   "a": "Sur l’aide demandée à l’ADEME, pas sur l’investissement. Au-dessus, le réseau de chaleur passe en sélection concurrentielle, deux relèves par an.",
+   "u": "https://tecsol-quotidien.fr/le-ministere-rouvrira-le-fonds-chaleur-dici-fin-janvier-2027/",
+   "s": "Tecsol Quotidien (AFP), 22 décembre 2026",
    "v": {
-    "type": "part",
-    "title": "Professionnels contrôlés en 2025",
-    "value": 34,
-    "total": 100,
-    "label": "en faute grave, sur plus de 1 000 contrôles ciblés"
-   },
-   "m": "Un filet posé là où il y a du poisson ne dit pas combien il y en a dans la mer."
+    "type": "bar",
+    "title": "Crédits du Fonds chaleur",
+    "unit": "M€",
+    "data": [
+     [
+      "2026",
+      800
+     ],
+     [
+      "PLF 2027",
+      500
+     ]
+    ]
+   }
   },
   {
    "c": "energie",
    "w": "energie",
    "g": "Actualité",
-   "t": "MaPrimeRénov’ : les travaux isolés passent aux certificats d’économies d’énergie",
-   "n": "1,1 Md€ de moins en 2027",
-   "x": "Le guichet MaPrimeRénov’ « par geste » ne prend plus de nouveau dossier depuis le 9 décembre, selon l’Anah. En 2027, l’aide perd 1,1 milliard d’euros et se recentre sur les rénovations d’ampleur, accompagnées par un conseiller.\nLes travaux isolés, comme le remplacement d’une chaudière par une pompe à chaleur, ne seront plus financés que par les certificats d’économies d’énergie (CEE), payés par les fournisseurs d’énergie. Un arrêté du 8 décembre, paru au Journal officiel du 10, bonifie d’ailleurs les CEE pour l’installation de pompes à chaleur.\nPour les études, le sujet change de nature : le financement d’un geste dépend désormais du cours et des règles des CEE, plus d’un barème d’État.",
-   "r": "Depuis décembre 2026, un geste isolé de rénovation n’est plus aidé par MaPrimeRénov’ mais seulement par les CEE ; l’aide d’État va aux rénovations d’ampleur.",
-   "p": "Les CEE sont financés par les fournisseurs, qui les répercutent sur les factures : l’aide ne disparaît pas, elle change de payeur. Reste à voir si le volume de gestes tient, et si les rénovations d’ampleur suivent malgré un budget en baisse.",
-   "m": "Le geste seul sort du budget de l’État et entre sur la facture d’énergie.",
+   "t": "Confort d’été : l’Anses juge l’indicateur DH de la RE2020 insuffisant pour la santé",
+   "n": "RE2020 : environ 1 % du parc par an",
+   "x": "Dans un avis rendu public le 2 décembre, l’Anses estime que la capacité des bâtiments à limiter les effets de la chaleur est devenue un enjeu de santé publique majeur. Elle vise l’indicateur d’été de la RE2020, les degrés-heures (DH), qui cumule l’inconfort au-dessus de seuils de température mais ne dit rien du risque sanitaire.\nL’agence propose un indicateur qui croise l’ambiance (température, humidité, rayonnement) et la vulnérabilité des occupants (âge, pathologies, isolement). La lettre de saisine évoquait une évolution de la RE2020 par décret avant fin 2026.\nElle rappelle que le neuf ne renouvelle qu’environ 1 % du parc par an : l’essentiel se joue dans l’existant, avec volets, stores et brasseurs d’air en priorité.\nEn simulation, autant sortir dès maintenant l’humidité et la température ressentie par pièce, pas seulement le DH.",
+   "r": "Pour l’Anses, le DH de la RE2020 mesure un inconfort, pas un risque sanitaire : elle veut un indicateur croisant ambiance et vulnérabilité des occupants.",
+   "m": "Le DH est un thermomètre du bâtiment ; l’Anses demande un thermomètre de l’habitant.",
+   "p": "Un indicateur qui dépend de l’âge ou de l’état de santé de l’occupant est difficile à rendre réglementaire : qui choisit l’occupant de référence ? Ni formule ni seuil ne sont publiés. Et l’échéance d’un décret avant fin 2026 paraît compromise à six jours du terme.",
+   "q": "Que reproche l’Anses à l’indicateur DH de la RE2020 ?",
+   "a": "De ne traiter que le confort : il cumule des dépassements de température sans tenir compte de l’humidité, du rayonnement ni de la fragilité des occupants.",
+   "u": "https://www.maire-info.com/santa-publique/adaptation-des-logements-a-la-canicule-lanses-pra-conise-de-ne-pas-se-focaliser-que-sur-le-logement-neuf-art26-31347",
+   "s": "Maire-info, 2 décembre 2026 (avis de l’Anses)",
    "v": {
     "type": "vs",
-    "title": "Qui finance quoi en 2027",
+    "title": "Deux façons de juger un logement sous canicule",
     "a": {
-     "t": "Geste isolé",
+     "t": "DH de la RE2020",
      "l": [
-      "Financé par les CEE seuls",
-      "Guichet d’État fermé le 9 décembre",
-      "Bonus CEE pour les pompes à chaleur"
+      "Cumul des dépassements de température",
+      "Seuils de référence identiques pour tous",
+      "Classe : confortable, inconfortable, non conforme",
+      "Bâtiments neufs seulement"
      ]
     },
     "b": {
-     "t": "Rénovation d’ampleur",
+     "t": "Indicateur proposé par l’Anses",
      "l": [
-      "MaPrimeRénov’ maintenue",
-      "Accompagnement obligatoire",
-      "Budget en baisse de 1,1 Md€"
+      "Température, humidité et rayonnement",
+      "Âge, pathologies, isolement des occupants",
+      "Vise le risque sanitaire, pas le confort",
+      "Formule et seuils encore à définir"
      ]
     }
-   },
-   "q": "Depuis décembre 2026, qui finance un geste isolé comme une pompe à chaleur ?",
-   "a": "Les certificats d’économies d’énergie seulement. MaPrimeRénov’ est réservée aux rénovations d’ampleur.",
-   "u": "https://www.batirama.com/article/cee-pompes-a-chaleur-changements-decembre-2026",
-   "s": "Batirama, décembre 2026"
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Directive bâtiments : les plans nationaux de rénovation sont dus le 31 décembre",
+   "n": "16 projets complets évalués par le JRC",
+   "x": "Dans six jours tombe une double échéance de la directive européenne sur la performance énergétique des bâtiments (EPBD). Chaque État doit remettre à la Commission son plan national de rénovation définitif. Et le solaire devient obligatoire sur les bâtiments publics et non résidentiels neufs de plus de 250 m², quand c’est techniquement et économiquement faisable.\nLe Centre commun de recherche (JRC) a passé au crible les 16 premiers projets complets, dont celui de la France, déposés entre décembre 2025 et mai 2026. Tous fixent des objectifs d’énergie et d’émissions. Les points faibles : précarité énergétique, chiffrage de l’effet des mesures, seuils minimaux de performance du tertiaire, état réel des rénovations.\nCôté études : les trajectoires par segment de parc deviennent opposables, et le non résidentiel neuf doit intégrer le photovoltaïque dès l’esquisse.",
+   "r": "Au 31 décembre 2026, les États de l’UE doivent rendre leur plan de rénovation définitif, et le solaire s’impose sur le non résidentiel neuf de plus de 250 m².",
+   "m": "La directive fixe la destination, 2050 ; le plan national doit donner l’itinéraire, tronçon par tronçon.",
+   "p": "L’évaluation du JRC porte sur des projets, pas sur les plans définitifs, et sur 16 États sur 27. Je n’ai pas trouvé de confirmation du dépôt du plan français définitif. L’obligation solaire dépend aussi de sa transposition nationale et de ses clauses de faisabilité.",
+   "q": "Quelles sont les deux échéances EPBD du 31 décembre 2026 ?",
+   "a": "La remise des plans nationaux de rénovation définitifs, et le solaire sur les bâtiments publics et non résidentiels neufs de plus de 250 m².",
+   "u": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en",
+   "s": "Commission européenne et JRC, 2026",
+   "v": {
+    "type": "time",
+    "title": "Les prochaines marches de la directive EPBD",
+    "data": [
+     [
+      "31 déc. 2025",
+      "Projets de plans nationaux de rénovation"
+     ],
+     [
+      "29 mai 2026",
+      "Date limite de transposition"
+     ],
+     [
+      "31 déc. 2026",
+      "Plans définitifs ; solaire sur le non résidentiel neuf > 250 m²"
+     ],
+     [
+      "Janv. 2028",
+      "Carbone en cycle de vie affiché pour le neuf > 1 000 m²"
+     ],
+     [
+      "Janv. 2030",
+      "Carbone en cycle de vie affiché pour tout le neuf"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "AIE : l’efficacité énergétique mondiale progresse de près de 3 % en 2026, sous contrainte",
+   "n": "près de 3 % en 2026, cible COP28 : 4 %/an",
+   "x": "Dans son rapport Energy Efficiency 2026, l’Agence internationale de l’énergie estime que l’intensité énergétique primaire mondiale (l’énergie consommée par unité de PIB) s’améliore de près de 3 % cette année, contre environ 2 % en 2025. Sur la décennie, le rythme moyen reste de 1,5 % par an, loin des 4 % promis à la COP28.\nUne partie du gain est subie : avec la crise des prix, des ménages ont modifié leur façon de cuisiner et de se déplacer, des entreprises ont réduit leur production. Sur environ 120 pays qui ont réagi, un peu plus de 30 seulement ont adopté des politiques durables.\nPour le bâtiment, la COP31 a fixé un objectif collectif : au moins 25 % d’intensité énergétique en moins d’ici 2035.\nPour un bilan après travaux : une baisse de consommation en année de crise mêle sobriété forcée et gain réel.",
+   "r": "L’intensité énergétique mondiale s’améliore de près de 3 % en 2026 selon l’AIE, mais une partie vient de privations liées aux prix, pas de gains durables.",
+   "m": "Se serrer la ceinture fait maigrir, mais ce n’est pas un régime : le poids revient quand les prix baissent.",
+   "p": "L’intensité énergétique est un ratio énergie sur PIB : une croissance tirée par le numérique l’améliore sans qu’un seul bâtiment ait changé. L’AIE ne chiffre pas la part subie du gain, et l’objectif de la COP31 est collectif, sans répartition par pays.",
+   "q": "Pourquoi le gain d’efficacité de 2026 mesuré par l’AIE est-il fragile ?",
+   "a": "Parce qu’une partie vient d’une sobriété forcée par les prix (ménages et entreprises qui se privent), réversible, et non d’équipements ou de bâtiments plus efficaces.",
+   "u": "https://www.iea.org/reports/energy-efficiency-2026/executive-summary",
+   "s": "AIE, Energy Efficiency 2026",
+   "v": {
+    "type": "bar",
+    "title": "Amélioration annuelle de l’intensité énergétique mondiale",
+    "unit": "%",
+    "data": [
+     [
+      "Moyenne de la décennie",
+      1.5
+     ],
+     [
+      "2025",
+      2
+     ],
+     [
+      "2026 (près de)",
+      3
+     ],
+     [
+      "Cible COP28",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Retour terrain",
+   "t": "100 pompes à chaleur mesurées chez l’habitant : 17 % sous le SCOP du fabricant",
+   "n": "COP chauffage 2,9 mesuré sur 90 PAC air/eau",
+   "x": "L’ADEME a fait instrumenter par le bureau d’études Enertech 100 pompes à chaleur en maison individuelle : 90 air/eau et 10 eau/eau, dans 20 départements. Capteurs posés entre septembre 2023 et janvier 2024, mesures à la minute pendant un à deux ans, rapport publié en 2025.\nMesuré : un COP saisonnier de chauffage de 2,9 en moyenne pour les air/eau et de 4,3 pour les eau/eau. Pour l’eau chaude, 2,0 et 2,3. Certaines air/eau dépassent 4, d’autres peinent à atteindre 1,8. Le 20 janvier 2024, à -4 °C en moyenne, le COP tombe à environ 2.\nL’écart au prévu : le SCOP mesuré est en moyenne 17,3 % sous le SCOP d’écoconception affiché par le fabricant (extrêmes : -74 % et +43 %), mais 2,4 % au-dessus de la valeur par défaut du DPE. L’explication : la norme suppose une loi d’eau et un arrêt du chauffage à 16 °C dehors qui ne correspondent pas aux réglages réels, et elle sous-estime cyclage et veilles. Premier levier sur le terrain, la température d’eau : un plancher chauffant donne environ 30 % de COP de plus que des radiateurs. L’isolation, elle, n’explique pas le COP.\nEn simulation, mieux vaut modéliser la PAC avec sa loi d’eau et ses émetteurs réels que saisir un SCOP de catalogue.",
+   "r": "Sur 100 PAC suivies par l’ADEME, le COP de chauffage mesuré est de 2,9 en air/eau, soit 17 % sous le SCOP fabricant ; la loi d’eau est le premier levier.",
+   "m": "Le SCOP de l’étiquette est une consommation d’homologation de voiture : la conduite réelle fait le reste.",
+   "p": "Les foyers sont volontaires, donc pas forcément représentatifs, et il n’y a que 10 PAC eau/eau. L’hiver 2023-2024 a été plutôt doux. L’écart moyen de 17 % cache un écart-type de 18 % : pour une maison donnée, la moyenne ne prédit presque rien.",
+   "q": "Quel est l’écart moyen entre SCOP mesuré et SCOP fabricant dans la campagne ADEME, et sa cause principale ?",
+   "a": "17,3 % en dessous. La norme suppose une loi d’eau et des conditions de fonctionnement plus favorables que les réglages réels ; cyclage et veilles y sont sous-estimés.",
+   "u": "https://www.actu-environnement.com/media/pdf/news-46893-rapport-ademe-performance-pompes-chaleur.pdf",
+   "s": "ADEME et Enertech, rapport 2025",
+   "v": {
+    "type": "bar",
+    "title": "COP saisonnier moyen mesuré sur 100 pompes à chaleur",
+    "unit": "COP",
+    "data": [
+     [
+      "Air/eau, chauffage",
+      2.9
+     ],
+     [
+      "Eau/eau, chauffage",
+      4.3
+     ],
+     [
+      "Air/eau, eau chaude",
+      2.0
+     ],
+     [
+      "Eau/eau, eau chaude",
+      2.3
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Recherche",
+   "t": "Signature énergétique bayésienne : 2 788 maisons lues par leur compteur de chaleur",
+   "n": "R² médian 0,94 sur 2 788 maisons (2018-2022)",
+   "x": "La question : peut-on estimer les caractéristiques thermiques de milliers de maisons à partir de leur seul compteur, incertitude comprise ? La signature énergétique classique, une droite entre puissance de chauffage et température extérieure, donne une valeur sans barre d’erreur. Une équipe de l’université technique du Danemark en publie une version bayésienne dans Energy and Buildings (avril 2026, accès libre).\nLa méthode : trois modèles, la signature de base, une version ARX qui ajoute la mémoire des jours précédents (l’inertie), une version ARMAX qui modélise aussi le bruit. Un échantillonnage MCMC, sous PyMC, donne pour chaque maison des distributions du coefficient de déperdition, de l’apport solaire et de l’effet du vent. Les données : les compteurs de chaleur d’Aalborg de 2018 à 2022, pour 2 788 maisons dotées d’un certificat énergétique, au pas journalier, avec la météo ERA5-Land.\nLe résultat : le R² bayésien médian passe de 0,89 pour la signature simple à 0,94 pour l’ARMAX. Le coefficient de déperdition médian vaut 1,4 W/m².K (plage : 0,5 à 4). Sur une maison, la demande annuelle est estimée avec un intervalle de crédibilité de ±1 %.\nPour calibrer à l’échelle du quartier, c’est une façon de fabriquer des a priori par bâtiment avant de lancer un modèle physique.",
+   "r": "Une signature énergétique bayésienne tire des compteurs de chaleur journaliers un coefficient de déperdition par maison avec son incertitude, R² médian 0,94.",
+   "m": "La signature classique rend un chiffre ; la version bayésienne rend le chiffre et sa fourchette.",
+   "p": "Le coefficient obtenu est une grandeur « effective » : il mélange enveloppe, ventilation et habitudes, et les auteurs le disent biaisé par rapport au U physique. Une seule ville, un pas journalier, des résidus encore autocorrélés, et un coût de calcul élevé. Le ±1 % vaut pour une maison donnée.",
+   "q": "Qu’apporte la version bayésienne de la signature énergétique par rapport à la régression classique ?",
+   "a": "Des distributions a posteriori au lieu de valeurs uniques : chaque paramètre (déperdition, solaire, vent) vient avec son incertitude, bâtiment par bâtiment.",
+   "u": "https://www.sciencedirect.com/science/article/pii/S0378778826001350",
+   "s": "Energy and Buildings, vol. 356, avril 2026",
+   "v": {
+    "type": "steps",
+    "title": "Du compteur de chaleur au coefficient de déperdition",
+    "data": [
+     "Relevés horaires agrégés au jour, 2018-2022",
+     "Météo de réanalyse ERA5-Land",
+     "Trois modèles : signature, ARX, ARMAX",
+     "Échantillonnage MCMC maison par maison",
+     "Distributions : déperdition, solaire, vent"
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Jargon",
+   "t": "CV(RMSE) et NMBE : les deux chiffres qui disent si un modèle est calibré",
+   "n": "CV(RMSE) < 15 % mensuel, < 30 % horaire",
+   "x": "Le CV(RMSE) est le coefficient de variation de l’erreur quadratique moyenne : la racine de la moyenne des écarts au carré entre mesure et simulation, divisée par la moyenne des mesures. Il mesure la dispersion des écarts. Le NMBE, biais moyen normalisé, est la somme des écarts divisée par le nombre de points et par la moyenne mesurée : il dit si le modèle surestime ou sous-estime globalement.\nSelon les critères de l’ASHRAE, un modèle est dit calibré si le NMBE tient dans ±5 % et le CV(RMSE) sous 15 % en données mensuelles, ou ±10 % et 30 % en données horaires.\nConfusion fréquente : croire qu’un modèle validé au pas mensuel l’est au pas horaire. Une étude britannique de 2019 montre deux immeubles de bureaux conformes en mensuel dont le CV(RMSE) horaire atteint environ 67 %.\nEn pratique : annoncer le pas de temps avec le chiffre, et vérifier les usages un par un.",
+   "r": "NMBE mesure le biais global, CV(RMSE) la dispersion des écarts ; seuils ASHRAE : ±5 % et 15 % en mensuel, ±10 % et 30 % en horaire.",
+   "m": "NMBE : la balance est-elle décalée ? CV(RMSE) : tremble-t-elle ? Il faut les deux pour lui faire confiance.",
+   "p": "Ces seuils sont des conventions, pas des preuves : un modèle peut les respecter avec des paramètres faux qui se compensent. Appliqués à la consommation totale, ils cachent les erreurs par usage. Et un NMBE proche de zéro peut recouvrir de gros écarts de signes opposés.",
+   "q": "Un modèle a un NMBE de 1 % mais un CV(RMSE) horaire de 60 %. Est-il calibré ?",
+   "a": "Non. Le biais global est faible parce que les erreurs se compensent, mais la dispersion horaire dépasse largement le seuil ASHRAE de 30 %.",
+   "u": "https://discovery.ucl.ac.uk/10073567/1/fmech-05-00020.pdf",
+   "s": "Frontiers in Mechanical Engineering, 2019",
+   "v": {
+    "type": "vs",
+    "title": "Deux indicateurs complémentaires de calibration",
+    "a": {
+     "t": "NMBE",
+     "l": [
+      "Biais moyen, avec son signe",
+      "Les erreurs opposées se compensent",
+      "Seuil mensuel : ±5 %",
+      "Seuil horaire : ±10 %"
+     ]
+    },
+    "b": {
+     "t": "CV(RMSE)",
+     "l": [
+      "Dispersion des écarts, sans signe",
+      "Chaque écart compte, élevé au carré",
+      "Seuil mensuel : 15 %",
+      "Seuil horaire : 30 %"
+     ]
+    }
+   }
   }
  ]
 }
