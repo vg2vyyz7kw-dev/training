@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Rénovation énergétique : un tiers des professionnels contrôlés en faute grave",
+   "n": "34 % de plus de 1 000 contrôlés",
+   "x": "La Répression des fraudes (DGCCRF) a publié le 17 décembre le bilan de ses contrôles de 2025 dans la rénovation énergétique. Plus de 1 000 professionnels ont été contrôlés : entreprises de travaux, démarcheurs, intermédiaires en crédit. Chez 34 % d’entre eux, elle a relevé des manquements graves.\nLes dérives les plus fréquentes : démarchage téléphonique interdit, pratiques commerciales trompeuses, faux labels RGE, aides promises sans confirmation. Elles ont donné lieu à 172 injonctions et plus de 70 amendes administratives, et parfois à des poursuites pénales.\nPour un bureau d’études, c’est un rappel utile : entre les travaux déclarés et les travaux réellement faits, l’écart peut être grand, et il pèse sur les économies d’énergie mesurées.",
+   "r": "Un tiers des professionnels contrôlés par la DGCCRF en 2025 étaient en faute grave, mais les contrôles visaient d’abord les acteurs à risque.",
+   "p": "34 % n’est pas le taux de fraude du secteur. Les contrôles sont ciblés sur les signalements : l’échantillon n’est pas représentatif. C’est un biais de sélection, et le chiffre mesure autant la qualité du ciblage que l’état de la profession.",
+   "q": "Pourquoi les 34 % de la DGCCRF ne décrivent-ils pas toute la profession ?",
+   "a": "Les contrôles visent les professionnels signalés ou à risque : l’échantillon n’est pas représentatif (biais de sélection).",
+   "u": "https://www.batiweb.com/actualites/justice/fraudes-renovation-energetique-controles-dgccrf-2025-49789",
+   "s": "Batiweb, décembre 2026",
+   "v": {
+    "type": "part",
+    "title": "Professionnels contrôlés en 2025",
+    "value": 34,
+    "total": 100,
+    "label": "en faute grave, sur plus de 1 000 contrôles ciblés"
+   },
+   "m": "Un filet posé là où il y a du poisson ne dit pas combien il y en a dans la mer."
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "MaPrimeRénov’ : les travaux isolés passent aux certificats d’économies d’énergie",
+   "n": "1,1 Md€ de moins en 2027",
+   "x": "Le guichet MaPrimeRénov’ « par geste » ne prend plus de nouveau dossier depuis le 9 décembre, selon l’Anah. En 2027, l’aide perd 1,1 milliard d’euros et se recentre sur les rénovations d’ampleur, accompagnées par un conseiller.\nLes travaux isolés, comme le remplacement d’une chaudière par une pompe à chaleur, ne seront plus financés que par les certificats d’économies d’énergie (CEE), payés par les fournisseurs d’énergie. Un arrêté du 8 décembre, paru au Journal officiel du 10, bonifie d’ailleurs les CEE pour l’installation de pompes à chaleur.\nPour les études, le sujet change de nature : le financement d’un geste dépend désormais du cours et des règles des CEE, plus d’un barème d’État.",
+   "r": "Depuis décembre 2026, un geste isolé de rénovation n’est plus aidé par MaPrimeRénov’ mais seulement par les CEE ; l’aide d’État va aux rénovations d’ampleur.",
+   "p": "Les CEE sont financés par les fournisseurs, qui les répercutent sur les factures : l’aide ne disparaît pas, elle change de payeur. Reste à voir si le volume de gestes tient, et si les rénovations d’ampleur suivent malgré un budget en baisse.",
+   "m": "Le geste seul sort du budget de l’État et entre sur la facture d’énergie.",
+   "v": {
+    "type": "vs",
+    "title": "Qui finance quoi en 2027",
+    "a": {
+     "t": "Geste isolé",
+     "l": [
+      "Financé par les CEE seuls",
+      "Guichet d’État fermé le 9 décembre",
+      "Bonus CEE pour les pompes à chaleur"
+     ]
+    },
+    "b": {
+     "t": "Rénovation d’ampleur",
+     "l": [
+      "MaPrimeRénov’ maintenue",
+      "Accompagnement obligatoire",
+      "Budget en baisse de 1,1 Md€"
+     ]
+    }
+   },
+   "q": "Depuis décembre 2026, qui finance un geste isolé comme une pompe à chaleur ?",
+   "a": "Les certificats d’économies d’énergie seulement. MaPrimeRénov’ est réservée aux rénovations d’ampleur.",
+   "u": "https://www.batirama.com/article/cee-pompes-a-chaleur-changements-decembre-2026",
+   "s": "Batirama, décembre 2026"
+  }
+ ]
+}

@@ -1,3 +1,5 @@
 # Carnet
 
-Carnet personnel d’entraînement et de veille. Page statique : `index.html`. Une édition de veille par jour dans `veille/`, listée dans `veille/index.json`.
+Carnet personnel d’entraînement et de veille. Page statique : `index.html`.
+
+La veille du jour est lue dans `veille/AAAA-MM-JJ.actu.json`, `.energie.json` et `.offres.json`.
