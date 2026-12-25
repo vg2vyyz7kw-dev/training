@@ -264,12 +264,31 @@ html.pl,html.pl body{overflow:hidden}
 @media (max-height:700px){.pfg svg{max-height:24vh}.prg{width:124px;height:124px}.prg b{font-size:48px}#pl h2{font-size:25px}.pcm{width:68px;height:68px}}
 nav [aria-current]{text-decoration:none}
 .sh button{border-radius:50%;border:0;background:var(--card);box-shadow:var(--sh1)}.stp button{border-radius:14px;border-color:var(--line);background:var(--card)}.eb>*{border-radius:9px}.seg{border-radius:14px;overflow:hidden}.va button{border-radius:12px}.bg,.xb .bg svg{border-radius:14px}.go>button{border-radius:50%}footer button{border-radius:22px}.tag{border-radius:20px}.cal i{border-radius:5px}.tm,.th,.te svg{border-radius:12px}.ic{border-radius:13px}
+
+/* en-tête compact, page Exos en deux onglets */
+header{overflow:hidden}#ridge{display:none!important}html[data-v=jour] #ridge{display:block!important;margin:-12px 0 -30px}
+.top{padding-bottom:10px}html[data-v=jour] .top{padding-bottom:0}
+.xms{margin:12px 0 2px;max-width:none}.xms button{min-height:42px}.xhint{font-size:14px;margin-top:12px}
+.sqc{display:block;text-align:left;padding:0 0 14px;-webkit-appearance:none}.sqi{position:relative}.sqi svg{-webkit-transform:scale(1.45);transform:scale(1.45)}
+.sqp{position:absolute;right:10px;bottom:10px;width:36px;height:36px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(30,36,34,.25)}.sqp::after{content:'';border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.sqc b{display:block;font:600 16px/1.25 var(--sans);padding:11px 14px 0}.sqc>span{display:block;font:13px/1.4 var(--sans);color:var(--mut);padding:3px 14px 0}.sqc>.sqe{font-size:12.5px;color:#7d8078}
+.xfr{display:flex;align-items:center;margin:10px -16px 0;padding-left:16px}.xfr>span{flex:none;width:72px;font:600 13px var(--sans);color:var(--mut)}
+.xsc{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:2px 16px 2px 0;flex:1 1 auto}.xsc::-webkit-scrollbar{display:none}
+.xsc button{flex:none;white-space:nowrap;font:500 14px var(--sans);border:1px solid var(--line);background:var(--card);border-radius:20px;min-height:38px;padding:0 13px;margin-right:6px}.xsc [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.xcnt{margin:16px 2px 4px;font-size:14px}.xcnt b{color:var(--ink)}
+.xgh{display:flex;align-items:center;width:100%;text-align:left;background:var(--card);border-radius:var(--r);box-shadow:var(--sh1);padding:0 14px;min-height:58px;margin-top:10px}.xgh b{flex:1 1 auto;font:600 17px var(--sans)}.xgh span{font:500 13px var(--sans);background:var(--soft);border-radius:20px;padding:4px 9px;color:var(--mut)}
+.xgh[aria-expanded=true] .cv::before{-webkit-transform:rotate(-90deg);transform:rotate(-90deg)}.xgh:first-of-type{margin-top:16px}
+.xll{margin:4px 2px 6px}details.xl{border-bottom:1px solid var(--line)}details.xl>summary{display:flex;align-items:center;min-height:72px;list-style:none;padding:6px 0;font-style:normal;color:var(--ink)}details.xl>summary::-webkit-details-marker{display:none}
+.xln{flex:1 1 auto;display:block}.xln b{display:block;font:600 16px/1.25 var(--sans)}.xln span{display:block;font:13px/1.3 var(--sans);color:var(--mut);margin-top:2px}.xh{color:var(--bloc);font-style:normal}
+.xlb{padding:2px 0 18px}.xlb:empty{display:none}.xlm{font-size:14px;color:var(--mut);margin-top:8px}.xlm b{color:var(--ink)}
+.xfv{margin:10px 0 4px;min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:20px;font:600 14px var(--sans)}.xfv[aria-pressed=true]{color:var(--bloc);border-color:var(--bloc)}
+.pfi{display:block;margin-top:12px}
 </style>
 <header><div class="top"><h1>Cap sur Oléron</h1><p id="left"></p></div><svg id="ridge" aria-hidden="true"></svg></header>
 <nav><div id="nav"><button data-v="jour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><span>Aujourd’hui</span></button><button data-v="sem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Plan</span></button><button data-v="exos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8v8M4 10v4M17 8v8M20 10v4M7 12h10"/></svg><span>Exos</span></button><button data-v="veille"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.5-4.5-2-8-2v13c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V5c-3.5 0-6 .5-8 2zM12 7v13"/></svg><span>Veille</span></button><button data-v="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Guide</span></button></div></nav>
 <main id="main"><p>Chargement du plan. Si rien ne s’affiche, ouvre cette page dans Safari avec son lien, pas depuis un fichier téléchargé.</p></main>
 <div id="pl" style="display:none" role="region" aria-label="Lecteur de séance"></div>
-<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 17 h 59</p></footer>
+<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 18 h 22</p></footer>
 <script>
 {
   const D0 = [2026, 11, 21], day = (i) => new Date(D0[0], D0[1], D0[2] + i, 12), N = 105, RACE = 103;
@@ -1496,8 +1515,21 @@ nav [aria-current]{text-decoration:none}
   };
   const seqRows = () => FAMS.map((f, fi) => {
     const K = f[1].filter((k) => SETS[k]);
-    return K.length ? '<p class="fam">'.concat(f[0], '</p><div class="sqr">').concat(K.map((k) => '<div class="sqc f'.concat(fi).concat(k === grp ? " on" : "", '"><button class="sqt" data-grp="').concat(k, '"><i class="sqi">').concat(thumb(SETS[k][0], lv(SETS[k][0])), "</i><b>").concat(plN(k), "</b><span>").concat(seqEst(k), " min · ").concat(seqMat(k), '</span><span class="sqe">').concat(SETS[k].map((x) => X[x].n).join(" · "), '</span></button><button class="sqg" data-pl="').concat(k, '" data-plf="1">Lancer</button></div>')).join(""), "</div>") : "";
+    return K.length ? '<p class="fam">'.concat(f[0], '</p><div class="sqr">').concat(K.map((k) => '<button class="sqc f'.concat(fi, '" data-pl="').concat(k, '" data-plf="1"><i class="sqi">').concat(thumb(SETS[k][0], lv(SETS[k][0])), '<em class="sqp"></em></i><b>').concat(plN(k), "</b><span>").concat(seqEst(k), " min · ").concat(seqMat(k), '</span><span class="sqe">').concat(SETS[k].map((x) => X[x].n).join(" · "), "</span></button>")).join(""), "</div>") : "";
   }).join("");
+  let XM = "seq", XS = "", XG = "";
+  const xFam = (k) => {
+    for (let i = 1; i < FAMS.length; i++) if (FAMS[i][1].some((s) => SETS[s] && SETS[s].includes(k))) return FAMS[i][0];
+    return STR[k] || /^r(mol|qua|fes|tho)$/.test(k) ? "Étirements et rouleau" : "Autres exercices";
+  };
+  const xlBody = (k) => {
+    const x = gx(k, lv(k)), w = P[clamp(today)].w, inS = GR.filter((g) => SETS[g[0]] && g[0] !== "fav" && SETS[g[0]].includes(k)).map((g) => plN(g[0]));
+    return '<div class="bg">'.concat(big(k, lv(k)), "</div>").concat(legend(k), '<p class="how">').concat(lv(k) ? "<i>".concat(x.t, ".</i> ") : "").concat(x.s, '</p><p class="xlm"><b>').concat(dose(k, w), "</b>").concat(inS.length ? " · dans " + inS.slice(0, 3).join(", ") : "", '</p><button class="xfv" data-fv="').concat(k, '" aria-pressed="').concat(!!ST.fv[k], '">').concat(ST.fv[k] ? "♥ Dans mes préférés" : "♡ Ajouter à mes préférés", '</button><details data-dk="XA').concat(k, '"').concat(OP["XA" + k] ? " open" : "", "><summary>Anatomie, variantes</summary>").concat(fiche(k)).concat(vseg(k), "</details>");
+  };
+  const xlRow = (k) => {
+    const o = !!OP["XL" + k], N2 = { ela: "élastique", pot: "poteau", cha: "chaise", rou: "rouleau", sal: "barre", sol: "sans matériel" };
+    return '<details class="xl" data-dk="XL'.concat(k, '" data-xk="').concat(k, '"').concat(o ? " open" : "", '><summary><span class="pth">').concat(thumb(k, lv(k)), '</span><span class="xln"><b>').concat(X[k].n).concat(ST.fv[k] ? ' <i class="xh">♥</i>' : "", "</b><span>").concat(((TG[k] || {}).m || []).map((z) => N2[z] || z).join(", "), '</span></span><i class="cv"></i></summary><div class="xlb">').concat(o ? xlBody(k) : "", "</div></details>");
+  };
   const rest = (k) => k === "jambes" ? 120 : /^tir/.test(k) ? 90 : /^jam|^pou|^mx|^fav/.test(k) ? 45 : k === "abA" || k === "abC" ? 30 : /^ab/.test(k) ? 20 : 0;
   const setsOf = (s) => /etir|tests/.test(s.k) ? 1 : s.n || 2;
   const NV = { f: "Plus facile", "": "Normal", d: "Plus dur" };
@@ -1642,7 +1674,7 @@ nav [aria-current]{text-decoration:none}
     }
   };
   const vox = (t) => {
-    if (!PO.v) return;
+    return;
     try {
       const S2 = window.speechSynthesis;
       if (!S2 || !window.SpeechSynthesisUtterance) return;
@@ -1871,7 +1903,7 @@ nav [aria-current]{text-decoration:none}
       }));
       const sec = PY.st.reduce((s, b) => s + (b.d || 45), 0), res = !PY.free && PY.st.some((a2) => (DN[PY.d + "." + PY.sk + "." + a2.k] || 0) > a2.j), et = /^etir/.test(PY.sk), ob = (k, t) => '<button class="pob" data-pl="t'.concat(k, '" aria-pressed="').concat(!!PO[k], '">').concat(t, "</button>");
       e.className = "p-intro";
-      e.innerHTML = '<div class="pw"><div class="ptb"><button data-pl="x" aria-label="Fermer">'.concat(pi("x"), "</button><span>").concat(PY.free ? "Hors plan" : "Séance du jour", '</span><i></i></div><div class="psc"><h2>').concat(ttl, '</h2><p class="pm"><b>').concat(Math.max(1, Math.round(sec / 60)), " min</b> environ · ").concat(L.length, " exercices").concat(PY.n > 1 ? " · " + PY.n + " séries" : "", '</p><p class="pmat">').concat((mat.length ? mat : ["sol"]).map((m) => "<span>".concat((MAT.filter((x) => x[0] === m)[0] || [0, m])[1], "</span>")).join(""), "</p>").concat(PY.free && !et ? '<div class="pnn"><span>Séries</span>'.concat([1, 2, 3].map((n) => '<button data-pl="n'.concat(n, '" aria-pressed="').concat(PY.n === n, '">').concat(n, "</button>")).join(""), "</div>") : "", '<ol class="pls">').concat(L.map((k) => '<li><span class="pth">'.concat(thumb(k, lv(k)), "</span><div><b>").concat(X[k].n, "</b><span>").concat(PY.n > 1 ? PY.n + " × " : "").concat(dose(k, w), "</span></div></li>")).join(""), '</ol><div class="pop">').concat(ob("b", "Bips")).concat(ob("v", "Voix")).concat(ob("k", "Écran allumé"), '</div><p class="pti">Pas de son ? Monte le volume et vérifie le bouton silencieux sur le côté du téléphone.</p></div><div class="pft"><button class="pgo" data-pl="go">').concat(pi("go")).concat(res ? "Reprendre la séance" : "Démarrer", "</button></div></div>");
+      e.innerHTML = '<div class="pw"><div class="ptb"><button data-pl="x" aria-label="Fermer">'.concat(pi("x"), "</button><span>").concat(PY.free ? "Hors plan" : "Séance du jour", '</span><i></i></div><div class="psc"><h2>').concat(ttl, '</h2><p class="pm"><b>').concat(Math.max(1, Math.round(sec / 60)), " min</b> environ · ").concat(L.length, " exercices").concat(PY.n > 1 ? " · " + PY.n + " séries" : "", '</p><p class="pmat">').concat((mat.length ? mat : ["sol"]).map((m) => "<span>".concat((MAT.filter((x) => x[0] === m)[0] || [0, m])[1], "</span>")).join(""), "</p>").concat(PY.free && !et ? '<div class="pnn"><span>Séries</span>'.concat([1, 2, 3].map((n) => '<button data-pl="n'.concat(n, '" aria-pressed="').concat(PY.n === n, '">').concat(n, "</button>")).join(""), "</div>") : "", '<ol class="pls">').concat(L.map((k) => '<li><span class="pth">'.concat(thumb(k, lv(k)), "</span><div><b>").concat(X[k].n, "</b><span>").concat(PY.n > 1 ? PY.n + " × " : "").concat(dose(k, w), "</span></div></li>")).join(""), '</ol><button class="lnk pfi" data-pl="fiches">Voir les fiches de ces exercices</button><div class="pop">').concat(ob("b", "Bips")).concat(ob("k", "Écran allumé"), '</div><p class="pti">Pas de son ? Monte le volume et vérifie le bouton silencieux sur le côté du téléphone.</p></div><div class="pft"><button class="pgo" data-pl="go">').concat(pi("go")).concat(res ? "Reprendre la séance" : "Démarrer", "</button></div></div>");
       return;
     }
     if (PY.ph === "fin") {
@@ -1922,6 +1954,18 @@ nav [aria-current]{text-decoration:none}
       return;
     }
     if (PY.ph === "intro") {
+      if (a === "fiches") {
+        const k = PY.sk;
+        plClose();
+        XM = "ex";
+        XS = k;
+        FQ = "";
+        FW = "";
+        v = "exos";
+        draw();
+        scrollTo(0, 0);
+        return;
+      }
       if (a === "go") plBegin();
       else if (/^n[123]$/.test(a)) plOpen(PY.sk, 1, +a[1]);
       else if (SETS[a]) plOpen(a, f);
@@ -2389,7 +2433,7 @@ nav [aria-current]{text-decoration:none}
       const sec = (s, q) => {
         const l2 = lo(cur, s.k), L = SETS[s.k] || [], li = s.c === "renfo" || s.c === "calm" && L.length ? s.li.slice(0, 1) : s.li.slice(0, p.lg ? 5 : 3).concat(p.lg && s.c === "run" ? ["60 g de glucides par heure, dès la première demi-heure"] : []), on = PY && !PY.fin && PY.sk === s.k && PY.d === cur;
         const g = q > 0 && !s.free && !p.s[q - 1].free ? GAP(p.s[q - 1], s) : "";
-        return (g ? '<p class="gap"><b>Délai conseillé.</b> '.concat(g, "</p>") : "") + fold("S" + cur + "-" + s.k, ico(s.c), s.b, s.m ? hm(s.m) : "", (s.c === "run" && s.m && !s.free ? prof(s, p.w) : "") + (li.length ? '<ul class="li">'.concat(li.map((z) => "<li>".concat(z, "</li>")).join(""), "</ul>") : "") + (s.c === "bloc" && (s.b === "Bloc en dévers" || s.b === "Bloc technique") ? tech(TE[(TI(p.w) + (s.b === "Bloc en dévers" ? 0 : 2)) % 4], 1) : "") + (s.k === "tests" ? tests() : "") + (L.length && s.k !== "tests" ? '<button class="cta" data-pl="'.concat(s.k, '">').concat(on ? "Séance en cours" : "Lancer la séance", '</button><p class="m pli">En plein écran : décompte, bips, voix et aperçu de l’exercice suivant.</p>') : "") + L.map((k, z) => exB(k, s, z, cur)).join("") + (s.m && cur <= today ? '<div class="nt">'.concat(l2 ? '<p class="m">Noté : '.concat(hm(l2.d), ", effort ").concat(l2.e || "?", " sur 10").concat(l2.p ? ", douleur " + PN[l2.p].toLowerCase() : "", ".</p>") : "", '<button class="cta alt" data-open="').concat(s.k, '">').concat(l2 ? "Modifier la note" : "Séance finie : noter", '</button><button class="lnk qd" data-qd="').concat(s.k, '">').concat(sDn(cur, s) ? "Marquer comme pas faite" : "Juste cocher comme faite", "</button></div>") : "") + swUI(s) + mvUI(s, l2), s.m ? sDn(cur, s) : null, "s-b-" + s.k, q === first || on || MV === cur + "." + s.k);
+        return (g ? '<p class="gap"><b>Délai conseillé.</b> '.concat(g, "</p>") : "") + fold("S" + cur + "-" + s.k, ico(s.c), s.b, s.m ? hm(s.m) : "", (s.c === "run" && s.m && !s.free ? prof(s, p.w) : "") + (li.length ? '<ul class="li">'.concat(li.map((z) => "<li>".concat(z, "</li>")).join(""), "</ul>") : "") + (s.c === "bloc" && (s.b === "Bloc en dévers" || s.b === "Bloc technique") ? tech(TE[(TI(p.w) + (s.b === "Bloc en dévers" ? 0 : 2)) % 4], 1) : "") + (s.k === "tests" ? tests() : "") + (L.length && s.k !== "tests" ? '<button class="cta" data-pl="'.concat(s.k, '">').concat(on ? "Séance en cours" : "Lancer la séance", '</button><p class="m pli">En plein écran : décompte, bips et aperçu de l’exercice suivant.</p>') : "") + L.map((k, z) => exB(k, s, z, cur)).join("") + (s.m && cur <= today ? '<div class="nt">'.concat(l2 ? '<p class="m">Noté : '.concat(hm(l2.d), ", effort ").concat(l2.e || "?", " sur 10").concat(l2.p ? ", douleur " + PN[l2.p].toLowerCase() : "", ".</p>") : "", '<button class="cta alt" data-open="').concat(s.k, '">').concat(l2 ? "Modifier la note" : "Séance finie : noter", '</button><button class="lnk qd" data-qd="').concat(s.k, '">').concat(sDn(cur, s) ? "Marquer comme pas faite" : "Juste cocher comme faite", "</button></div>") : "") + swUI(s) + mvUI(s, l2), s.m ? sDn(cur, s) : null, "s-b-" + s.k, q === first || on || MV === cur + "." + s.k);
       };
       const tp = tipsOf(cur);
       return go(cap(J[d.getDay()]) + " " + d.getDate() + " " + M[d.getMonth()].replace("décembre", "déc.").replace("janvier", "janv.").replace("février", "févr."), (r ? r + ", " : "") + "semaine " + p.w + ", " + phase(p.w)) + '<div class="wkp"><p>Semaine '.concat(p.w, " : <b>").concat(hm(W[p.w - 1].ok), "</b> faites sur ").concat(hm(W[p.w - 1].tot), '</p><div class="vbar"><i style="width:').concat(Math.min(100, W[p.w - 1].tot ? W[p.w - 1].ok / W[p.w - 1].tot * 100 : 0).toFixed(0), '%"></i></div></div>') + (W8.length > 1 ? '<p class="sum">'.concat(hm(x.tot), " de sport en ").concat(W8.length, " séances. Touche une ligne pour l’ouvrir.</p>") : "") + (sj(cur).m === "fatigue" || sj(cur).m === "douleur" ? '<p class="no">'.concat(p.note, "</p>") : "") + '<h3 class="dh">Corps</h3>' + (WN[p.w - 1] || []).filter((x2) => x2[0] === cur).map((x2) => '<p class="al wn">'.concat(x2[1], "</p>")).join("") + p.s.map(sec).join("") + fxUI() + '<h3 class="dh">Esprit</h3>' + fold("V" + cur, icx("news"), "Veille du jour", veSub(cur), veBrief(cur), veAll(cur)) + '<h3 class="dh">Autour</h3>' + fold("T" + cur, icx("tip"), "Conseils du jour", tp.length + " astuces", '<ul class="tp">'.concat(tp.map((t) => "<li><b>".concat(t[0], ".</b> ").concat(t[1], "</li>")).join(""), "</ul>")) + fold("E" + cur, icx("eat"), "Repas et recettes", food(cur)[1], meal(cur) + (p.lg ? fuel(150) : "") + '<p style="margin-top:14px"><b>Idées pour aujourd’hui</b></p>' + recDay(cur) + '<button class="lnk" data-goto="eat">Toutes les recettes</button>') + fold("Z" + cur, icx("zzz"), "Sommeil de ce soir", "", zz(cur)) + '<p class="ft2"><button class="lnk" data-v="sem">Fatigué, une douleur, ou un jour à déplacer ?</button></p>';
@@ -2449,22 +2493,27 @@ nav [aria-current]{text-decoration:none}
     },
     exos() {
       favSeq();
-      if (!SETS[grp]) grp = "jambes";
-      const g = GR.filter((x) => x[0] === grp)[0], e = /etir/.test(grp), s = { k: grp, b: g[1], n: e ? 1 : 3 };
-      const fl = '<div class="fl"><p class="m">Je cherche</p><div class="ch">'.concat(OBJ.map((o) => '<button data-fo="'.concat(o[0], '" aria-pressed="').concat(FQ === o[0], '">').concat(o[1], "</button>")).join(""), '</div><p class="m">Avec</p><div class="ch">').concat(MAT.map((o) => '<button data-fm="'.concat(o[0], '" aria-pressed="').concat(FW === o[0], '">').concat(o[1], "</button>")).join(""), "</div></div>");
-      if (FQ || FW) {
-        const L = Object.keys(X).filter((k) => TG[k] && (!FQ || (FQ === "fav" ? ST.fv[k] : TG[k].o.includes(FQ))) && (!FW || TG[k].m.includes(FW))), A2 = L.filter((k) => !STR[k]), B = L.filter((k) => STR[k]), inG = (k) => GR.filter((x) => SETS[x[0]] && SETS[x[0]].includes(k)).map((x) => x[1]), one = (k, q) => {
-          const n = inG(k);
-          return '<p class="ing">'.concat(n.length ? "Dans : " + n.join(", ") : "Hors séances : à ajouter quand tu veux", "</p>") + exB(k, { k: "xf", b: "", n: STR[k] ? 1 : 3 }, q, -1, 1);
-        };
-        return "<h2>Exercices</h2>".concat(play ? "" : '<button class="lnk" data-play="1">Animer les planches</button>').concat(fl, '<p class="m">').concat(L.length, " exercice").concat(L.length > 1 ? "s" : "", '. <button class="lnk" data-fo="" data-fm="">Tout effacer</button></p>').concat(A2.length ? '<h3 class="fh">Renfo</h3>' + A2.map(one).join("") : "").concat(B.length ? '<h3 class="fh">Étirements et rouleau</h3>' + B.map((k, q) => one(k, q + A2.length)).join("") : "");
+      const seg2 = '<div class="seg xms"><button data-xm="seq" aria-pressed="'.concat(XM === "seq", '">Enchaînements</button><button data-xm="ex" aria-pressed="').concat(XM === "ex", '">Exercices</button></div>');
+      if (XM === "seq") return "<h2>Exercices</h2>".concat(seg2, '<p class="m xhint">Touche une carte : tu vois le détail, puis tu lances.</p>').concat(seqRows());
+      const all = Object.keys(X).filter((k) => TG[k]), L = all.filter((k) => (!FQ || (FQ === "fav" ? ST.fv[k] : TG[k].o.includes(FQ))) && (!FW || TG[k].m.includes(FW)) && (!XS || (SETS[XS] || []).includes(k)));
+      const row2 = (t, A2, key, val) => '<div class="xfr"><span>'.concat(t, '</span><div class="xsc">').concat(A2.map((o) => "<button data-".concat(key, '="').concat(o[0], '" aria-pressed="').concat(val === o[0], '">').concat(o[1], "</button>")).join(""), "</div></div>");
+      const head = "<h2>Exercices</h2>".concat(seg2).concat(row2("Objectif", OBJ, "fo", FQ)).concat(row2("Matériel", MAT, "fm", FW));
+      if (FQ || FW || XS) {
+        if (XS && SETS[XS]) L.sort((a, b) => SETS[XS].indexOf(a) - SETS[XS].indexOf(b));
+        return head + '<p class="m xcnt">'.concat(XS && SETS[XS] ? "<b>".concat(plN(XS), "</b> · ") : "").concat(L.length, " exercice").concat(L.length > 1 ? "s" : "", ' · <button class="lnk" data-fo="" data-fm="">Tout afficher</button></p><div class="xll">').concat(L.map(xlRow).join("") || '<p class="m">Aucun exercice avec ces critères.</p>', "</div>");
       }
-      return "<h2>Exercices</h2>".concat(play ? "" : '<button class="lnk" data-play="1">Animer les planches</button>').concat(fl, '<h3 class="dh">Enchaînements prêts à lancer</h3>').concat(seqRows(), '<div id="sql"></div><h3 class="sqh">').concat(plN(grp), '</h3><p class="m">').concat(g[2], '</p><button class="cta" data-pl="').concat(grp, '" data-plf="1">Lancer cet enchaînement</button>').concat(SETS[grp].map((k, q) => exB(k, s, q, -1, 1)).join(""));
+      const F = {};
+      all.forEach((k) => {
+        const f = xFam(k);
+        (F[f] = F[f] || []).push(k);
+      });
+      return head + FAMS.slice(1).map((f) => f[0]).concat(["Autres exercices"]).filter((f) => F[f]).map((f) => '<button class="xgh" data-xg="'.concat(f, '" aria-expanded="').concat(XG === f, '"><b>').concat(f, "</b><span>").concat(F[f].length, '</span><i class="cv"></i></button>').concat(XG === f ? '<div class="xll">'.concat(F[f].map(xlRow).join(""), "</div>") : "")).join("");
     }
   };
   const PV = ["sem", "mois", "vol", "prog"];
   const draw = () => {
     const f = v === "seance" || v === "exo";
+    document.documentElement.setAttribute("data-v", v);
     $("main").innerHTML = V[v]();
     document.body.className = v === "seance" || v === "exo" ? "focus" : "";
     $("anim").textContent = play ? "Arrêter les animations" : "Animer les planches";
@@ -2933,10 +2982,28 @@ nav [aria-current]{text-decoration:none}
       top(1);
       return;
     }
+    if (t.xm) {
+      XM = t.xm;
+      XS = "";
+      draw();
+      return;
+    }
+    if (t.xg) {
+      const y = scrollY;
+      XG = XG === t.xg ? "" : t.xg;
+      draw();
+      scrollTo(0, y);
+      return;
+    }
     if (t.fo !== void 0 || t.fm !== void 0) {
+      const SL = [].map.call(document.querySelectorAll(".xsc"), (e2) => e2.scrollLeft);
+      setTimeout(() => [].forEach.call(document.querySelectorAll(".xsc"), (e2, i) => {
+        e2.scrollLeft = SL[i] || 0;
+      }), 0);
       if (t.fo !== void 0 && t.fm !== void 0) {
         FQ = "";
         FW = "";
+        XS = "";
       } else if (t.fo !== void 0) FQ = FQ === t.fo ? "" : t.fo;
       else FW = FW === t.fm ? "" : t.fm;
       draw();
@@ -3194,7 +3261,7 @@ nav [aria-current]{text-decoration:none}
     try {
       fetch("version.txt?" + Date.now(), { cache: "no-store" }).then((r) => r.ok ? r.text() : "").then((t) => {
         t = (t || "").trim();
-        if (/^\d{9,11}$/.test(t) && +t > 1798217963 && sessionStorage.getItem("cap-ver") !== t) {
+        if (/^\d{9,11}$/.test(t) && +t > 1798219376 && sessionStorage.getItem("cap-ver") !== t) {
           sessionStorage.setItem("cap-ver", t);
           location.replace(location.pathname + "?v=" + t);
         }
@@ -3376,8 +3443,12 @@ nav [aria-current]{text-decoration:none}
   }
   tw = Math.max(0, TW.filter((w) => w <= P[clamp(today)].w).length - 1);
   addEventListener("toggle", (e) => {
-    const k = e.target.dataset && e.target.dataset.dk;
+    const d = e.target.dataset, k = d && d.dk;
     if (k) OP[k] = e.target.open;
+    if (d && d.xk && e.target.open) {
+      const b = e.target.querySelector(".xlb");
+      if (b && !b.innerHTML) b.innerHTML = xlBody(d.xk);
+    }
   }, true);
   draw();
   ridge();
