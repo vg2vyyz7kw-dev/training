@@ -185,7 +185,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
 <nav><div id="nav"><button data-v="jour">Aujourd’hui</button><button data-v="sem">Plan</button><button data-v="exos">Exos</button><button data-v="veille">Veille</button><button data-v="guide">Guide</button></div></nav>
 <main id="main"><p>Chargement du plan. Si rien ne s’affiche, ouvre cette page dans Safari avec son lien, pas depuis un fichier téléchargé.</p></main>
 <div id="pl" style="display:none" role="region" aria-label="Lecteur de séance"></div>
-<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 15 h 43</p></footer>
+<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 17 h 07</p></footer>
 <script>
 {
   const D0 = [2026, 11, 21], day = (i) => new Date(D0[0], D0[1], D0[2] + i, 12), N = 105, RACE = 103;
@@ -2900,6 +2900,17 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     if (!/^https?:$/.test(location.protocol)) {
       syn(0);
       return;
+    }
+    try {
+      fetch("version.txt?" + Date.now(), { cache: "no-store" }).then((r) => r.ok ? r.text() : "").then((t) => {
+        t = (t || "").trim();
+        if (/^\d{9,11}$/.test(t) && +t > 1798214838 && sessionStorage.getItem("cap-ver") !== t) {
+          sessionStorage.setItem("cap-ver", t);
+          location.replace(location.pathname + "?v=" + t);
+        }
+      }).catch(() => {
+      });
+    } catch (e) {
     }
     syn(2);
     const bust = "?" + Math.floor(Date.now() / 3e5), G2 = (u) => fetch(u + bust, { cache: "no-store" }).then((r) => r.ok ? r.json() : null).catch(() => null), T2 = fmtD(today), D = [];
