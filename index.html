@@ -161,7 +161,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
 .vkp{border-left:3px solid var(--c);padding-left:10px;margin:14px 0}.vkp>b{display:block;font-size:18px;line-height:1.25}.vkp p{font-size:16px;margin-top:2px}
 .ved button{display:flex;justify-content:space-between;width:100%;padding:0;border-top:1px solid var(--line);font-size:17px;text-align:left}.ved span:last-child{color:var(--mut);font-style:italic;font-size:15px}.ved [aria-current]{font-weight:700}
 .vhow{margin-top:24px}.go>button:disabled{opacity:.3}
-#syn2{margin-bottom:6px}.c-offres{--c:#6a4c6e}
+#syn2{margin-bottom:6px}.wkp{margin:-6px 0 14px}.wkp p{font-size:16px;color:var(--mut);text-align:center}.wkp b{color:var(--ink)}.wkp .vbar{margin:6px 0 0}.fam{font-style:italic;color:var(--mut);font-size:16px;margin:14px 0 0}.fam+.jump{margin-top:4px}.fvb{flex:none;width:44px;font-size:24px;line-height:1;color:var(--bloc);margin-left:auto}.hx{align-items:center}.swq{margin-top:14px;border-top:1px solid var(--line)}.swq>summary{display:block;min-height:0;padding:10px 0;font-style:normal;color:var(--ink);font-size:17px;font-weight:700;text-decoration:underline}.swl button{display:block;width:100%;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:3px;margin-bottom:8px}.swl b{display:block;font-size:17px}.swl span{display:block;font-size:15px;color:var(--mut);line-height:1.3}.swl [aria-pressed=true]{border-color:var(--ink);background:var(--soft)}.gx>summary b{color:var(--ink);font-size:19px}.gxb{padding-bottom:10px}.gxb dt{margin-top:12px}.c-offres{--c:#6a4c6e}
 .vi2{position:relative;display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;flex:none;margin-right:8px;color:var(--c)}.vi2::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;background:var(--c);opacity:.17}.vi2 svg{position:relative;width:21px;height:21px}
 .vh{align-items:center}.vh>span:first-child:not(.vi2){flex:1 1 auto}.vh .vi2+span{flex:1 1 auto;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.vh>span:last-child{flex:none;white-space:nowrap}
 .vsg{margin-top:14px}.vsk{font-size:16px;color:var(--mut);margin:8px 0 0;text-align:center;font-style:italic}.vsk b{color:var(--ink)}
@@ -185,7 +185,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
 <nav><div id="nav"><button data-v="jour">Aujourd’hui</button><button data-v="sem">Plan</button><button data-v="exos">Exos</button><button data-v="veille">Veille</button><button data-v="guide">Guide</button></div></nav>
 <main id="main"><p>Chargement du plan. Si rien ne s’affiche, ouvre cette page dans Safari avec son lien, pas depuis un fichier téléchargé.</p></main>
 <div id="pl" style="display:none" role="region" aria-label="Lecteur de séance"></div>
-<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 14 h 27</p></footer>
+<footer><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 15 h 43</p></footer>
 <script>
 {
   const D0 = [2026, 11, 21], day = (i) => new Date(D0[0], D0[1], D0[2] + i, 12), N = 105, RACE = 103;
@@ -864,6 +864,58 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     const a = TG0[k].split("|");
     TG[k] = { o: a[0].split(" "), m: a[1].split(" ") };
   });
+  const QP = { h: [34, 71], t: 101, hd: 108, A: [17, 88, 1, -90], B: [18, 88, 1, -90], a: [59, 89, 1], b: [61, 89, 1] };
+  const PH = { h: [48, 72.5], t: 107, hd: 112, A: [16, 85, 1, 70], B: [16, 85, 1, 70], a: [74, 89, -1], b: [75, 89, -1] };
+  const STD = (o) => Object.assign({ h: [50, 56], t: 180, A: [53, 88, 1, 90], B: [46, 88, 1, 90] }, o);
+  NS("bird", { n: "Chien d’arrêt", q: "8 par côté", w: "bas du dos, fessiers, gainage", bg: G, p: [["À quatre pattes", QP], ["Bras et jambe opposés", Object.assign({}, QP, { hd: 102, B: [2, 71, 1, -70], b: [83, 63, 1] })]], sp: 4500, s: "À quatre pattes, dos plat. Tends un bras devant et la jambe opposée derrière, tiens 2 s, reviens sans poser. Change de côté.", e: "Le bassin ne tourne pas : imagine un verre d’eau posé sur tes reins." }, [["er", "gA"], ["de"], ["ab"]], ["Hanche : extension. Épaule opposée : flexion. Tronc immobile.", "Tenu 2 s en haut, retour lent.", "Cambrer pour lever la jambe plus haut.", "Laisser le bassin s’ouvrir sur le côté."], "Le gainage du coureur : le tronc reste fixe pendant qu’un bras et une jambe opposés travaillent, comme à chaque foulée.");
+  NS("ours", { n: "Planche de l’ours", q: "20 s", w: "abdos, quadriceps, épaules", bg: G, p: [["Genoux au sol", QP], ["Genoux à 3 cm du sol", { h: [34, 69], t: 101, hd: 108, A: [15, 88, 1, 60], B: [16, 88, 1, 60], a: [59, 89, 1], b: [61, 89, 1] }]], sp: 5e3, s: "À quatre pattes, orteils crochetés. Décolle les genoux de 3 cm et tiens, dos plat, sans bouger.", e: "Les genoux restent sous les hanches. Respire lentement." }, [["ab", "qA"], ["de"], ["tr"]], ["Aucun mouvement : hanches et genoux à 90°, tronc gainé.", "Isométrique.", "Monter les fesses.", "Retenir sa respiration."], "Un gainage court et intense, bras devant : proche de la position du dévers, sans barre.");
+  NS("shtp", { n: "Planche, touche d’épaule", q: "8 par côté", w: "abdos, épaules", bg: G, p: [["Planche bras tendus", PH], ["Touche l’épaule opposée", Object.assign({}, PH, { b: [66, 64, 1] })]], sp: 3500, s: "En planche sur les mains, pieds écartés. Lève une main, touche l’épaule opposée, repose. Alterne lentement.", e: "Le bassin ne balance pas. Écarte plus les pieds si ça tourne." }, [["ab"], ["de", "tr"], ["gA"]], ["Tronc : résiste à la rotation quand un appui se lève.", "Isométrique du tronc, appui alterné.", "Bassin qui tourne.", "Aller vite."], "En dévers, tu lâches une main à chaque mouvement : ici tu apprends à ne pas tourner quand un appui disparaît.");
+  NS("cope", { n: "Planche de Copenhague", q: "15 s par côté", w: "intérieur des cuisses, côtés du ventre", bg: G + box(2, 70, 20), p: [["Bassin bas", { h: [46, 84], t: 112, A: [13, 66, 1, 70], B: [20, 86, 1, 70], a: [80, 89, -1], b: [70, 52, 1] }], ["Monte et tiens", { h: [46, 74], t: 106, A: [13, 66, 1, 70], B: [22, 78, 1, 70], a: [80, 89, -1], b: [70, 44, 1] }]], sp: 5e3, s: "Sur le côté, avant-bras au sol, le pied du dessus posé sur une chaise. Monte le bassin en serrant la jambe du dessus contre la chaise. La jambe du dessous la rejoint.", e: "Commence genou sur la chaise si le pied est trop dur. Arrête si l’aine tire fort." }, [["ad", "ab"], ["gA"], ["de"]], ["Hanche : adduction contre le poids du corps. Tronc gainé de côté.", "Isométrique.", "Bassin qui recule.", "Épaule qui s’affaisse."], "L’exercice le mieux étudié pour protéger les adducteurs. Utile quand le volume de course monte et dans le sable.");
+  NS("flut", { n: "Battements de jambes", q: "20 s", w: "bas des abdos, hanches", bg: G, p: [["Une jambe haute", { h: [48, 88], t: -90, A: [80, 68, 1, 120], B: [81, 81, 1, 120], a: [44, 89, 1] }], ["Puis l’autre", { h: [48, 88], t: -90, A: [81, 81, 1, 120], B: [80, 68, 1, 120], a: [44, 89, 1] }]], sp: 1400, s: "Sur le dos, mains sous les fesses, jambes tendues décollées. Bats des jambes de haut en bas, petits mouvements.", e: "Le bas du dos reste collé au sol. Monte les jambes plus haut s’il se creuse." }, [["ab"], ["qA", "qB"], []], ["Hanche : petite flexion alternée. Tronc gainé en position creuse.", "Isométrique des abdos, dynamique des hanches.", "Dos qui se creuse.", "Menton levé, nuque crispée."], "Version dynamique du gainage creux : même position, avec les jambes qui bougent comme en course.");
+  NS("russ", { n: "Rotation assise", q: "10 par côté", w: "obliques", bg: G, p: [["Mains d’un côté", { h: [40, 86], t: 207, hd: 190, A: [68, 88, 1, 120], B: [69, 88, 1, 120], a: [52, 70, -1], b: [53, 71, -1] }], ["Passe de l’autre côté", { h: [40, 86], t: 207, hd: 190, A: [68, 88, 1, 120], B: [69, 88, 1, 120], a: [44, 82, -1], b: [45, 83, -1] }]], sp: 2600, s: "Assis, buste penché en arrière, dos droit, talons au sol. Tourne les épaules et amène les mains d’un côté des hanches, puis de l’autre.", e: "Ce sont les épaules qui tournent, pas seulement les bras. Dos long, pas arrondi." }, [["ab"], [], ["qA"]], ["Tronc : rotation, buste incliné.", "Dynamique lent, sans élan.", "Arrondir le dos.", "Agiter les bras sans tourner le buste."], "Les obliques font tourner les hanches vers le mur en dévers et stabilisent le bassin en course.");
+  NS("ptir", { n: "Planche et tirage élastique", q: "8 par bras", w: "abdos, dos", bg: G + POT, p: [["Bras tendu vers le poteau", { h: [38, 72.5], t: 107, hd: 112, A: [6, 85, 1, 70], B: [6, 85, 1, 70], a: [80, 82, 1], b: [65, 89, -1], bd: [93, 84] }], ["Tire le coude en arrière", { h: [38, 72.5], t: 107, hd: 112, A: [6, 85, 1, 70], B: [6, 85, 1, 70], a: [56, 72, -1], b: [65, 89, -1], bd: [93, 84] }]], sp: 3600, s: "En planche sur les mains face au poteau, élastique accroché en bas. Une main tire l’élastique vers les côtes, l’autre reste au sol.", e: "Pieds écartés. Le bassin reste face au sol pendant le tirage." }, [["ab", "la"], ["bi", "tz"], ["de"]], ["Épaule : extension. Coude : flexion. Tronc : résiste à la rotation.", "Concentrique au tirage, retour lent.", "Bassin qui tourne.", "Hausser l’épaule."], "Tirer d’un bras en restant gainé : c’est exactement le geste du dévers.");
+  NS("pall", { n: "Presse anti-rotation", q: "8 par côté", w: "obliques, gainage", bg: G, p: [["Mains à la poitrine", STD({ a: [57, 38, -1], b: [58, 38, -1] })], ["Tends les bras, tiens 2 s", STD({ a: [75, 35, 1], b: [76, 35, 1] })]], sp: 4200, s: "Debout, de profil au poteau, élastique tenu à deux mains contre la poitrine. Tends les bras droit devant, tiens 2 s, reviens. L’élastique tire sur le côté : ne tourne pas.", e: "Genoux souples, bassin de face. Éloigne-toi du poteau pour durcir." }, [["ab"], ["de"], ["gA"]], ["Tronc : résiste à la rotation pendant que les bras s’éloignent.", "Isométrique du tronc.", "Se laisser tourner vers le poteau.", "Se pencher à l’opposé."], "Le gainage anti-rotation de référence : il apprend au tronc à rester de face quand une force le tire de côté.");
+  NS("esqu", { n: "Squat à l’élastique", q: "12", w: "cuisses, fessiers", bg: G, p: [["Debout", STD({ a: [58, 35, -1], bf: 1 })], ["Cuisses à l’horizontale", { h: [42, 70], t: 152, A: [53, 88, 1, 90], B: [46, 88, 1, 90], a: [58, 50, -1], bf: 1 }]], sp: 3800, s: "Élastique sous les pieds, tenu aux épaules. Descends en reculant les fesses, cuisses à l’horizontale, puis remonte en poussant le sol.", e: "Genoux dans l’axe des pieds, talons au sol." }, [["qA", "gA"], ["hA"], ["ab", "er"]], ["Hanche et genou : flexion puis extension.", "Excentrique en descendant, concentrique en remontant.", "Genoux qui rentrent.", "Talons qui décollent."], "Le squat de base, avec une résistance qui augmente en haut : idéal pour apprendre le geste avant de charger.");
+  NS("emon", { n: "Pas de côté à l’élastique", q: "10 pas par côté", w: "côté des hanches", bg: G, p: [["Pieds largeur de hanches", { h: [50, 60], t: 180, sw: 7, sd: 0, a: [41, 62, 1], b: [59, 62, -1], A: [45, 88, -1, 0], B: [55, 88, 1, 0], bl: 1 }], ["Un pas sur le côté", { h: [53, 60], t: 180, sw: 7, sd: 0, a: [44, 62, 1], b: [62, 62, -1], A: [44, 88, -1, 0], B: [70, 88, 1, 0], bl: 1 }]], sp: 2600, s: "Élastique autour des chevilles, genoux un peu pliés. Fais un pas sur le côté, ramène l’autre pied sans relâcher l’élastique.", e: "Les genoux ne rentrent pas, le buste ne balance pas. Élastique au-dessus des genoux si c’est trop dur." }, [["gA"], ["qA"], ["ab"]], ["Hanche : abduction, genoux fléchis.", "Dynamique lent, tension constante.", "Genoux qui rentrent.", "Se dandiner du buste."], "Le moyen fessier tient le bassin et aligne le genou à chaque appui : c’est la protection numéro un du genou du coureur.");
+  NS("ekic", { n: "Extension de hanche à l’élastique", q: "12 par jambe", w: "fessiers", bg: G + POT, p: [["Pied près du poteau", { h: [66, 56], t: 176, A: [70, 88, 1, 90], B: [64, 88, 1, 90], a: [90, 46, 1], ba: [93, 84] }], ["Pousse la jambe derrière", { h: [66, 56], t: 172, A: [43, 78, 1, 60], B: [64, 88, 1, 90], a: [90, 46, 1], ba: [93, 84] }]], sp: 3400, s: "Face au poteau, mains dessus, élastique accroché en bas et passé à la cheville. Pousse la jambe tendue vers l’arrière, serre la fesse 1 s, reviens lentement.", e: "Le dos ne se cambre pas : le mouvement vient de la hanche." }, [["gA"], ["hA"], ["ab", "er"]], ["Hanche : extension, genou tendu.", "Concentrique, tenu 1 s, retour lent.", "Cambrer le bas du dos.", "Balancer la jambe avec de l’élan."], "La poussée de la foulée, isolée : un fessier qui pousse soulage le genou et le tendon.");
+  NS("ehfl", { n: "Montée de genou à l’élastique", q: "10 par jambe", w: "fléchisseurs de hanche, abdos", bg: G, p: [["Debout", STD({ a: [57, 58, -1], bl: 1 })], ["Monte le genou", { h: [50, 56], t: 180, A: [65, 68, 1, 70], B: [46, 88, 1, 90], a: [57, 58, -1], bl: 1 }]], sp: 3200, s: "Élastique autour des deux pieds. Debout sur une jambe, monte l’autre genou à hauteur de hanche contre l’élastique, tiens 1 s, redescends lentement.", e: "Reste grand, sans te pencher en arrière. Une main au mur si l’équilibre gêne." }, [["qA"], ["ab"], ["gA", "cB"]], ["Hanche : flexion contre résistance.", "Concentrique, tenu 1 s, excentrique lent.", "Se pencher en arrière.", "Laisser le bassin basculer."], "Les fléchisseurs de hanche ramènent la jambe à chaque foulée. Les renforcer aide à garder la foulée en fin de course.");
+  NS("ebrt", { n: "Tirage bras tendus", q: "10", w: "grand dorsal, abdos", bg: G + POT, p: [["Mains hautes", STD({ t: 176, aa: 128, bd: [93, 8] })], ["Mains aux cuisses", STD({ t: 176, aa: 22, bd: [93, 8] })]], sp: 4e3, s: "Face au poteau, élastique accroché en haut. Bras tendus, amène les mains jusqu’aux cuisses en serrant le ventre, remonte en 3 s.", e: "Les coudes ne plient pas, les côtes ne s’ouvrent pas." }, [["la"], ["tr", "ab"], ["tz"]], ["Épaule : extension, coude tendu.", "Concentrique, puis excentrique lent.", "Plier les coudes.", "Cambrer en fin de mouvement."], "Le geste qui ramène les hanches au mur en dévers, debout et sans barre.");
+  NS("epre", { n: "Développé épaules à l’élastique", q: "10", w: "épaules, triceps", bg: G, p: [["Mains aux épaules", STD({ a: [58, 33, -1], bf: 1 })], ["Bras tendus au-dessus", STD({ a: [53, 8, -1], bf: 1 })]], sp: 3600, s: "Élastique sous les pieds, mains aux épaules. Pousse au-dessus de la tête, bras près des oreilles, redescends en 3 s.", e: "Ventre serré, sans cambrer. Fais-le à genoux si le dos se creuse." }, [["de", "tr"], ["tz"], ["ab"]], ["Épaule : flexion et abduction. Coude : extension.", "Concentrique, puis excentrique lent.", "Cambrer le dos.", "Hausser les épaules vers les oreilles."], "Pousser vers le haut équilibre tout ce que le grimpeur tire vers le bas.");
+  NS("epec", { n: "Développé pectoraux à l’élastique", q: "12", w: "pectoraux, triceps", bg: G + POL, p: [["Mains à la poitrine", { h: [40, 56], t: 176, A: [52, 88, 1, 90], B: [30, 88, 1, 90], a: [52, 38, -1], bd: [4, 37] }], ["Pousse devant", { h: [40, 56], t: 174, A: [52, 88, 1, 90], B: [30, 88, 1, 90], a: [68, 36, 1], bd: [4, 37] }]], sp: 3600, s: "Dos au poteau, élastique accroché à hauteur de poitrine et passé derrière toi, une jambe devant. Pousse les mains droit devant, reviens en 3 s.", e: "Les épaules restent basses, le buste ne part pas en avant." }, [["pe", "tr"], ["de"], ["ab"]], ["Épaule : flexion horizontale. Coude : extension.", "Concentrique, puis excentrique lent.", "Épaules qui montent.", "Se pencher pour tricher."], "La poussée horizontale, comme une pompe debout : facile à doser avec la distance au poteau.");
+  NS("etri", { n: "Extension des triceps", q: "12", w: "triceps", bg: G, p: [["Mains derrière la tête", STD({ a: [45, 24, 1], bf: 1 })], ["Bras tendus", STD({ a: [51, 7, 1], bf: 1 })]], sp: 3400, s: "Élastique sous un pied, passé dans le dos, tenu à deux mains derrière la tête. Tends les bras vers le plafond, coudes serrés, redescends lentement.", e: "Seuls les avant-bras bougent. Les coudes pointent vers le haut." }, [["tr"], ["de"], ["ab"]], ["Coude : extension, bras levé.", "Concentrique, puis excentrique lent.", "Écarter les coudes.", "Cambrer."], "Le triceps est l’antagoniste direct du biceps du grimpeur : le renforcer protège le coude.");
+  NS("dips", { n: "Dips sur chaise", q: "8", w: "triceps, pectoraux, épaules", bg: G + box(18, 60, 28), p: [["Bras tendus", { h: [51, 61], t: 181, A: [80, 88, 1, 90], B: [81, 88, 1, 90], a: [44, 60, 1], b: [43, 60, 1] }], ["Coudes à 90°", { h: [51, 72], t: 183, A: [80, 88, 1, 90], B: [81, 88, 1, 90], a: [44, 60, 1], b: [43, 60, 1] }]], sp: 3600, s: "Mains sur le bord d’une chaise stable, dos tout près de la chaise, pieds au sol devant. Plie les coudes vers l’arrière jusqu’à 90°, puis repousse.", e: "Ne descends pas plus bas que 90° : l’avant de l’épaule n’aime pas ça. Douleur à l’épaule : passe aux pompes." }, [["tr", "pe"], ["de"], ["ab"]], ["Coude : flexion puis extension. Épaule : extension.", "Excentrique en descendant, concentrique en poussant.", "Descendre trop bas.", "S’éloigner de la chaise."], "Une poussée verticale vers le bas, simple à faire chez soi, pour équilibrer les tirages.");
+  NS("pike", { n: "Pompe piquée", q: "6", w: "épaules, triceps", bg: G, p: [["Fesses hautes", { h: [50, 58], t: 52, hd: 60, A: [35, 88, 1], B: [36, 88, 1], a: [89, 89, 1], b: [88, 89, 1] }], ["Tête vers le sol", { h: [56, 61], t: 47, hd: 52, A: [35, 88, 1], B: [36, 88, 1], a: [89, 89, -1], b: [88, 89, -1] }]], sp: 3800, s: "En V inversé, mains au sol, fesses hautes. Plie les coudes pour amener le haut du crâne vers le sol, entre les mains, puis repousse.", e: "Les coudes partent en arrière, pas sur les côtés. Jambes pliées si l’arrière des cuisses tire." }, [["de", "tr"], ["pe"], ["ab"]], ["Épaule : flexion sous charge. Coude : extension.", "Excentrique en descendant, concentrique en poussant.", "Coudes écartés.", "Regarder devant, nuque cassée."], "Un développé épaules au poids du corps : la poussée verticale sans matériel.");
+  Object.assign(VA, {
+    bird: { f: vt("Jambe seule", "Tends seulement la jambe, les deux mains au sol."), d: vt("Coude au genou", "Entre deux extensions, ramène le coude et le genou l’un vers l’autre sous le ventre.") },
+    ours: { f: vt("Dix secondes", "Tiens 10 s, repose, recommence."), d: vt("Pas de l’ours", "Avance d’un pas main et pied opposés, puis recule, sans monter les fesses.") },
+    shtp: { f: vt("Sur les genoux", "Même geste, genoux au sol."), d: vt("Pieds serrés", "Rapproche les pieds : le bassin veut tourner davantage.") },
+    cope: { f: vt("Genou sur la chaise", "Pose le genou du dessus sur la chaise : le levier est plus court."), d: vt("Jambe du bas qui bat", "En haut, écarte et ramène la jambe du dessous 5 fois.") },
+    flut: { f: vt("Jambes plus hautes", "Bats des jambes à 45° du sol."), d: vt("Bras derrière la tête", "Bras tendus derrière la tête, épaules décollées.") },
+    russ: { f: vt("Sans pencher le buste", "Reste presque droit, petites rotations."), d: vt("Pieds décollés", "Lève les pieds : l’équilibre s’ajoute à la rotation.") },
+    ptir: { f: vt("Sur les genoux", "Planche sur les genoux, même tirage."), d: vt("Élastique fort, pieds serrés", "Élastique plus dur et pieds rapprochés.") },
+    pall: { f: vt("Plus près du poteau", "Moins de tension dans l’élastique."), d: vt("À genoux sur un genou", "Genou côté poteau au sol : le bassin ne peut plus tricher.") },
+    esqu: { f: vt("Sans élastique", "Au poids du corps, jusqu’à une chaise."), d: vt("Pause 2 s en bas", "Même élastique, arrêt de 2 s cuisses à l’horizontale.") },
+    emon: { f: vt("Élastique au-dessus des genoux", "Le levier raccourcit, c’est plus facile."), d: vt("Élastique aux avant-pieds", "Autour des avant-pieds : la hanche travaille aussi en rotation.") },
+    ekic: { f: vt("Élastique fin", "Même geste, élastique plus souple."), d: vt("Tenu 3 s", "Tiens 3 s jambe derrière à chaque répétition.") },
+    ehfl: { f: vt("Sans élastique", "Même geste, lent, sans résistance."), d: vt("Tenu 3 s en haut", "Tiens 3 s genou haut, sans te pencher.") },
+    ebrt: { f: vt("Élastique fin", "Même geste, élastique plus souple."), d: vt("Un bras à la fois", "Un seul bras tire : le tronc doit résister à la rotation.") },
+    epre: { f: vt("À genoux", "À genoux, élastique sous les genoux : moins de tension."), d: vt("Un bras à la fois", "Un seul bras pousse, l’autre reste à l’épaule.") },
+    epec: { f: vt("Plus près du poteau", "Moins de tension dans l’élastique."), d: vt("Un bras à la fois", "Un seul bras pousse : le tronc résiste à la rotation.") },
+    etri: { f: vt("Élastique fin", "Même geste, élastique plus souple."), d: vt("Descente en 4 s", "Freine la descente sur 4 s.") },
+    dips: { f: vt("Genoux pliés", "Pieds près de la chaise : les jambes aident."), d: vt("Jambes tendues", "Talons loin devant, jambes tendues.") },
+    pike: { f: vt("Mains sur une marche", "Mains surélevées : moins de poids sur les épaules."), d: vt("Pieds sur une chaise", "Pieds surélevés : presque tout le poids passe par les épaules.") }
+  });
+  Object.assign(AX, { bird: "le nombre de membres en mouvement", ours: "le temps tenu, puis le déplacement", shtp: "les appuis : genoux, pieds écartés, pieds serrés", cope: "le levier : genou, pied, pied avec battements", flut: "le levier des jambes et des bras", russ: "l’inclinaison du buste, puis l’équilibre", ptir: "les appuis, puis la tension", pall: "la tension, puis la stabilité du bassin", esqu: "la résistance, puis le temps en bas", emon: "la place de l’élastique : genoux, chevilles, avant-pieds", ekic: "la tension, puis le temps tenu", ehfl: "la résistance, puis le temps tenu", ebrt: "la tension, puis un bras à la fois", epre: "la tension, puis un bras à la fois", epec: "la tension, puis un bras à la fois", etri: "la tension, puis le tempo", dips: "le levier des jambes", pike: "la part du poids portée par les épaules" });
+  Object.assign(DO, { bird: ["8 par côté", "10 par côté", "8 par côté"], ours: ["20 s", "30 s", "20 s"], shtp: ["8 par côté", "10 par côté", "8 par côté"], cope: ["15 s par côté", "20 s par côté", "15 s par côté"], flut: ["20 s", "30 s", "20 s"], russ: ["10 par côté", "12 par côté", "10 par côté"], ptir: ["8 par bras", "10 par bras", "8 par bras"], pall: ["8 par côté", "10 par côté", "8 par côté"], esqu: ["12", "15", "12"], emon: ["10 pas par côté", "12 pas par côté", "10 pas par côté"], ekic: ["12 par jambe", "15 par jambe", "12 par jambe"], ehfl: ["10 par jambe", "12 par jambe", "10 par jambe"], ebrt: ["12", "10", "10"], epre: ["10", "8", "8"], epec: ["12", "10", "10"], etri: ["12", "10", "10"], dips: ["8", "10", "8"], pike: ["6", "8", "6"] });
+  {
+    const T2 = { bird: "gain course dos|sol", ours: "gain dev|sol", shtp: "gain dev epau|sol", cope: "gain course genou|cha sol", flut: "gain|sol", russ: "gain dev|sol", ptir: "gain dev|ela pot", pall: "gain|ela pot", esqu: "course genou|ela", emon: "genou course|ela", ekic: "course genou|ela pot", ehfl: "course|ela", ebrt: "dev|ela pot", epre: "epau|ela", epec: "epau|ela pot", etri: "epau|ela", dips: "epau|cha", pike: "epau|sol" };
+    Object.keys(T2).forEach((k) => {
+      const a = T2[k].split("|");
+      TG[k] = { o: a[0].split(" "), m: a[1].split(" ") };
+    });
+  }
+  Object.assign(SETS, { abC: ["bird", "shtp", "cope", "pall"], abD: ["ours", "flut", "russ", "ptir"], tirC: ["ebrt", "rowa", "pull", "efac"], jamD: ["emon", "ekic", "ehfl", "esqu"], pouA: ["pomp", "dips", "epre"], pouB: ["pike", "epec", "etri"] });
+  OBJ.push(["fav", "Mes préférés"]);
   const S = (c, sh, t, m, li, ex, n) => ({ k: ex || (c === "calm" ? "repos" : c), c, sh, b: t, t: m && !/\d (h|min)/.test(t) ? t + ", " + hm(m) : t, m, li, ex, n });
   const eGri = () => S("calm", "Étir.", "Étirements du grimpeur", 8, ["Avant-bras, dos, poitrine : tout ce que le bloc raccourcit."], "etirG");
   const eRou = () => S("calm", "Rouleau", "Rouleau et haut du dos", 10, ["1 min par zone, lentement. Douleur 5 sur 10 maximum."], "etirO");
@@ -886,14 +938,51 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
   const food = (i) => FO[P[i].f];
   const fists = (n) => [1, 2, 3].map((k) => '<i class="fi'.concat(k <= n ? " y" : "", '"></i>')).join("");
   const TW = [2, 6, 10, 14];
+  const SEQ = {
+    abA: ["Abdos et gainage A", ["30 s de repos entre les séries. Le bas du dos ne creuse jamais."]],
+    abB: ["Abdos et gainage B", ["En circuit : enchaîne les 4 exercices, puis 45 s de repos."]],
+    abC: ["Abdos et gainage C", ["Anti-rotation : le bassin reste de face du début à la fin.", "30 s de repos entre les séries."]],
+    abD: ["Abdos et gainage D", ["En circuit : enchaîne les 4 exercices, puis 45 s de repos.", "Le dernier se fait à l’élastique, face au poteau."]],
+    tirB: ["Force dévers B", ["À la salle, juste après le bloc. 1 min 30 à 2 min de repos entre les séries."]],
+    tirC: ["Force dévers C", ["Tout à l’élastique sur le poteau, chez toi ou à la salle.", "1 min 30 de repos entre les séries. Freine chaque retour sur 3 s."]],
+    jamB: ["Jambes, séance courte", ["2 séries. Les bonds d’abord, tant que tu es frais."]],
+    jamD: ["Hanches et genoux", ["2 séries, sans se presser. L’élastique reste tendu du début à la fin.", "C’est le moyen fessier qui tient ton genou à chaque foulée."]],
+    pouA: ["Poussée A", ["2 séries. Tu tires toute la semaine en grimpe : ici tu pousses, pour équilibrer les épaules.", "Douleur à l’avant de l’épaule : remplace par des pompes mains surélevées."]],
+    pouB: ["Poussée B", ["2 séries. Même but que la poussée A, avec d’autres angles.", "Garde 2 répétitions en réserve : ce n’est pas une séance à l’échec."]]
+  };
+  const SWF = { abA: "ab", abB: "ab", abC: "ab", abD: "ab", tirB: "tr", tirC: "tr", jamB: "jb", jamD: "jb", pouA: "po", pouB: "po" };
+  const FAMS = [["Jambes", ["jambes", "jamB", "jamD"]], ["Dévers et tirage", ["tirA", "tirB", "tirC"]], ["Gainage", ["abA", "abB", "abC", "abD"]], ["Poussée", ["pouA", "pouB"]], ["Étirements et rouleau", ["etirR", "etirG", "etirB", "etirO", "etirS"]]];
+  const applySw = () => {
+    for (let i = 0; i < N; i++) {
+      const sw = sj(i).sw;
+      if (!sw) continue;
+      P[i].s.forEach((s) => {
+        const t = sw[s.k];
+        if (t && t !== s.k && SWF[t] && SWF[t] === SWF[s.k] && SETS[t]) {
+          s.k0 = s.k;
+          s.k = t;
+          s.ex = t;
+          s.b = SEQ[t][0];
+          s.t = s.m ? s.b + ", " + hm(s.m) : s.b;
+          s.li = SEQ[t][1];
+        }
+      });
+    }
+  };
+  const swUI = (s) => {
+    const o = s.k0 || s.k, f = SWF[o];
+    if (!f) return "";
+    const A2 = Object.keys(SWF).filter((k) => SWF[k] === f), key = "SW" + cur + o;
+    return '<details class="swq" data-dk="'.concat(key, '"').concat(OP[key] ? " open" : "", '><summary>Changer d’enchaînement</summary><div class="swl">').concat(A2.map((k) => '<button data-sq="'.concat(o, '" data-sv="').concat(k, '" aria-pressed="').concat(k === s.k, '"><b>').concat(SEQ[k][0]).concat(k === o ? " · prévu" : "", "</b><span>").concat(SETS[k].map((z) => X[z].n).join(", "), "</span></button>")).join(""), "</div></details>");
+  };
   const plan = (i, E2) => {
     const w = Math.floor(i / 7) + 1, d = i % 7, L = EASY.includes(w), light = L || w > 12, n = w === 1 || light ? 2 : 3, lg = E2[w - 1], s = [];
     let f = "repos", note = "";
     const dev = () => S("bloc", "Bloc", "Bloc en dévers", light ? 70 : 90, ["Échauffement 15 min : mobilité puis blocs faciles", (light ? "4" : "6") + " blocs en dévers, un niveau sous ton maximum, 3 essais chacun, 3 min de repos", DRILL[(w - 1) % 4], "Arrête avant d’être cuit"]);
-    const tir = (k, t) => S("renfo", "Renfo", t, n === 3 ? 25 : 15, ["À la salle, juste après le bloc. 1 min 30 à 2 min de repos entre les séries."].concat(k === "tirB" ? ["Tirage vertical et tirage visage : à l’élastique sur le poteau, chez toi si tu préfères."] : []), k, n);
+    const tir = (k, t) => S("renfo", "Renfo", t, n === 3 ? 25 : 15, k === "tirC" ? SEQ.tirC[1] : ["À la salle, juste après le bloc. 1 min 30 à 2 min de repos entre les séries."].concat(k === "tirB" ? ["Tirage vertical et tirage visage : à l’élastique sur le poteau, chez toi si tu préfères."] : []), k, n);
     const jam = () => S("renfo", "Renfo", "Jambes, séance forte", n === 3 ? 35 : 25, ["Idéalement à 3 h ou plus du footing. Sinon, fais le renfo juste avant.", "2 min de repos entre les séries dures. Arrête quand il te reste 1 ou 2 répétitions propres.", "La charge compte plus que le nombre : élastique plus dur et sac à dos chargé (bouteilles d’eau), jusqu’à ce que les 2 dernières répétitions soient dures.", "Gêne au genou qui dépasse 3 sur 10 : arrête l’exercice."], "jambes", n);
     const tst = () => S("renfo", "Tests", "Tests de force", 15, ["À la place du renfo dévers, bien échauffé.", "Un seul essai propre par test. Arrête avant de te crisper."], "tests", 1);
-    const abA = () => S("renfo", "Abdos", "Abdos et gainage A", n === 3 ? 15 : 10, ["30 s de repos entre les séries. Le bas du dos ne creuse jamais."], "abA", n);
+    const abA = () => w % 2 ? S("renfo", "Abdos", "Abdos et gainage A", n === 3 ? 15 : 10, ["30 s de repos entre les séries. Le bas du dos ne creuse jamais."], "abA", n) : S("renfo", "Abdos", "Abdos et gainage C", n === 3 ? 15 : 10, SEQ.abC[1], "abC", n);
     const abB = () => S("renfo", "Abdos", "Abdos et gainage B", n === 3 ? 15 : 10, ["En circuit : enchaîne les 4 exercices, puis 45 s de repos.", "Ou à la place : la vidéo abdos de 10 min d’Emil Abrahamsson, au niveau que tu veux."], "abB", n);
     if (w === 15) {
       if (d === 0) s.push(S("run", "Course", "Footing facile", 30, ["Très tranquille."]), eRun());
@@ -943,14 +1032,14 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     }
     if (d === 2) {
       s.push(S("run", "Course", QUAL[w][0], QM[w], QUAL[w][1]));
-      if (!light) s.push(S("renfo", "Renfo", "Jambes, séance courte", 12, ["2 séries. Les bonds d’abord, tant que tu es frais."], "jamB", 2));
+      if (!light) s.push(w % 2 ? S("renfo", "Renfo", "Jambes, séance courte", 12, ["2 séries. Les bonds d’abord, tant que tu es frais."], "jamB", 2) : S("renfo", "Renfo", "Hanches et genoux", 12, SEQ.jamD[1], "jamD", 2));
       s.push(abA(), eRun());
       f = "run";
     }
     if (d === 3) {
       s.push(S("bloc", "Bloc", "Bloc technique", light ? 50 : 60, ["Échauffement 15 min", "10 blocs faciles à moyens, dont 4 en dévers facile", "Consigne : pieds silencieux, bras tendus, un crochet de talon dès que possible"]));
       if (w > 1) s.unshift(S("run", "Course", "Petit footing", TH[w], ["Le matin, le midi ou en rentrant du travail. Très facile.", "C’est lui qui fait monter ton volume sans te fatiguer."]));
-      s.push(w === 14 ? eBloc() : tir("tirB", "Force dévers B"));
+      s.push(w === 14 ? eBloc() : w % 2 ? tir("tirB", "Force dévers B") : tir("tirC", "Force dévers C"));
       if (w !== 14) s.push(eBloc());
       f = "bloc";
     }
@@ -980,14 +1069,15 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
         s.push(S("bloc", "Bloc", "Bloc facile", 60, ["Plaisir et mouvement, loin de ton maximum", "Ou 30 min de nage si les jambes sont lourdes"]));
         f = "bloc";
       }
-      if (w !== 14) s.push(abB());
+      if (w !== 14) s.push(w % 2 ? abB() : S("renfo", "Abdos", "Abdos et gainage D", n === 3 ? 15 : 10, SEQ.abD[1], "abD", n));
+      if (w < 13) s.push(w % 2 ? S("renfo", "Renfo", "Poussée A", 10, SEQ.pouA[1], "pouA", 2) : S("renfo", "Renfo", "Poussée B", 10, SEQ.pouB[1], "pouB", 2));
       s.push(SUN[w] ? eRun() : eBloc());
     }
     if (L && d === 0) note = "Semaine allégée : tu fais moins, exprès. C’est là que tu progresses.";
     if ((w === 13 || w === 14) && d === 0) note = "Affûtage : le volume baisse pour arriver frais. Pas de séance de rattrapage.";
     return { w, s, f, note };
   };
-  const ST = { j: {}, lv: {}, nv: {}, te: {}, es: { lu: {}, kp: [], sr: {} } };
+  const ST = { j: {}, lv: {}, nv: {}, te: {}, fv: {}, es: { lu: {}, kp: [], sr: {} } };
   const lo = (i, k) => (sj(i).lo || {})[k];
   const sj = (i) => ST.j[i] || {};
   const org = (i) => {
@@ -1168,6 +1258,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
   const rebuild = () => {
     E = longs();
     P = [...Array(N)].map((_, i) => build(i, E));
+    applySw();
     applyMv();
     adjust();
     W = LONG.map((_, k) => {
@@ -1300,7 +1391,9 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     return (y ? '<section class="pil hot"><p><b>Hier, tu as noté une douleur : '.concat(PN[y].toLowerCase(), '.</b></p><p>Teste en marchant et dans l’escalier. Si ça fait encore mal, adapte la journée.</p><button class="lnk" data-set="m" data-val="douleur">Adapter aujourd’hui</button></section>') : "") + (a || b || c ? '<section class="pil">'.concat(a ? "<p><b>Tu te sens comment ?</b></p>".concat(seg("m", sj(i).m, [["ok", "En forme"], ["fatigue", "Fatigué"], ["douleur", "Douleur"]])) : "").concat(b ? "<p><b>Journée</b></p>".concat(seg("k", kOf(i), [["y", "Tout fait"], ["n", "Pas fait"]])) : "").concat(c ? '<button class="lnk" data-swap="'.concat(i, '">Échanger avec ').concat(i === today ? "demain" : "le lendemain", "</button>") : "").concat(tired() ? '<p class="al">Trois jours durs sur quatre. <button class="lnk" data-set="lv" data-val="0.8">Passer en charge allégée</button></p>' : "", '<p class="m" id="sync">').concat(SY, "</p></section>") : "");
   };
   const GR = [["jambes", "Jambes fortes", "Le lundi. Peu de répétitions, mais dures."], ["jamB", "Jambes, rappel", "Le mercredi. Bonds en premier."], ["tirA", "Dévers A", "Le mardi à la salle, après le bloc."], ["tirB", "Dévers B", "Le jeudi, à la salle ou chez toi."], ["abA", "Abdos A", "Le mercredi."], ["abB", "Abdos B", "Le dimanche, ou la vidéo de 10 min d’Emil Abrahamsson."], ["etirR", "Étirements jambes", "Après chaque course et le vendredi."], ["etirG", "Du grimpeur", "Après le bloc en dévers : avant-bras, dos, poitrine."], ["etirB", "Dos et hanches", "Après le bloc technique et le dimanche."], ["etirO", "Rouleau", "Les jours de repos et les soirs de courbatures : 1 min par zone, lentement."], ["etirS", "Du soir", "Le vendredi, le samedi après la sortie longue, et chaque soir où tu en as envie."]];
-  const rest = (k) => k === "jambes" ? 120 : /tir/.test(k) ? 90 : k === "jamB" ? 45 : k === "abA" ? 30 : k === "abB" ? 20 : 0;
+  GR.splice(2, 0, ["jamD", "Hanches et genoux", "Une semaine sur deux le mercredi, à la place du rappel jambes. Tout à l’élastique."]);
+  GR.push(["tirC", "Dévers C", "Une semaine sur deux le jeudi : tout à l’élastique, chez toi ou à la salle."], ["abC", "Abdos C", "Une semaine sur deux le mercredi : anti-rotation et hanches."], ["abD", "Abdos D", "Une semaine sur deux le dimanche : dynamique, avec l’élastique."], ["pouA", "Poussée A", "Le dimanche après le bloc : pompes, dips, développé épaules."], ["pouB", "Poussée B", "Une semaine sur deux : pompe piquée, pectoraux, triceps."]);
+  const rest = (k) => k === "jambes" ? 120 : /^tir/.test(k) ? 90 : /^jam|^pou/.test(k) ? 45 : k === "abA" || k === "abC" ? 30 : /^ab/.test(k) ? 20 : 0;
   const setsOf = (s) => /etir|tests/.test(s.k) ? 1 : s.n || 2;
   const NV = { f: "Plus facile", "": "Normal", d: "Plus dur" };
   const lv = (k) => VA[k] && VA[k][ST.nv[k]] ? ST.nv[k] : "";
@@ -1318,7 +1411,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
   const exB = (k, s, q, i, full) => {
     const w = P[clamp(i < 0 ? today : i)].w, n = setsOf(s), ds = dose(k, w), t = secs(ds), two = /côté|jambe|bras/.test(ds), d = DN[i + "." + s.k + "." + k] || 0, act2 = i >= 0, x = gx(k, lv(k)), key = s.k + "-" + k;
     const tmd = '<div id="tm-'.concat(s.k, "-").concat(k, '">').concat(T && T.x === k && T.sk === s.k ? tmV() : "", "</div>"), hold = "", tools = act2 ? (n > 1 ? dots(n, d, k, s.k) : "") + tmd : "";
-    return '<article class="xb'.concat(!full && act2 && PY && !PY.fin && PY.d === i && PY.sk === s.k && PY.st[PY.i].k === k ? " now" : "", '"').concat(full ? "" : ' id="x-'.concat(s.k, "-").concat(k, '"'), '><div class="hx"><h3>').concat(q + 1, ". ").concat(X[k].n, "</h3><strong>").concat(n > 1 ? n + " × " : "").concat(ds, '</strong></div><div class="bg">').concat(big(k, lv(k)), "</div>").concat(legend(k), '<p class="how">').concat(lv(k) ? "<i>".concat(x.t, ".</i> ") : "").concat(x.s, "</p>").concat(hold).concat(full ? "" : tools).concat(full ? fiche(k) + vseg(k) : '<details data-dk="'.concat(key, '"').concat(OP[key] ? " open" : "", "><summary>Anatomie, variantes</summary>").concat(fiche(k)).concat(vseg(k), "</details>"), "</article>");
+    return '<article class="xb'.concat(!full && act2 && PY && !PY.fin && PY.d === i && PY.sk === s.k && PY.st[PY.i].k === k ? " now" : "", '"').concat(full ? "" : ' id="x-'.concat(s.k, "-").concat(k, '"'), '><div class="hx"><h3>').concat(q + 1, ". ").concat(X[k].n, '</h3><button class="fvb" data-fv="').concat(k, '" aria-pressed="').concat(!!ST.fv[k], '" aria-label="').concat(ST.fv[k] ? "Retirer de mes préférés" : "Ajouter à mes préférés", '">').concat(ST.fv[k] ? "♥" : "♡", "</button><strong>").concat(n > 1 ? n + " × " : "").concat(ds, '</strong></div><div class="bg">').concat(big(k, lv(k)), "</div>").concat(legend(k), '<p class="how">').concat(lv(k) ? "<i>".concat(x.t, ".</i> ") : "").concat(x.s, "</p>").concat(hold).concat(full ? "" : tools).concat(full ? fiche(k) + vseg(k) : '<details data-dk="'.concat(key, '"').concat(OP[key] ? " open" : "", "><summary>Anatomie, variantes</summary>").concat(fiche(k)).concat(vseg(k), "</details>"), "</article>");
   };
   const sesV = () => {
     const s = curS();
@@ -1668,7 +1761,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
   };
   const recAll = () => '<p style="margin-top:22px"><b>Exemples de recettes</b></p><p class="m">Végétariennes, sans poudre. Quantités pour une personne, protéines approximatives.</p>' + Object.keys(RM).map((k) => '<h4 class="rh">'.concat(RM[k], "</h4>") + RCP.filter((r) => r[0] === k).map(recV).join("")).join("");
   const GAP = (a, b) => {
-    const le = (k) => k === "jambes" || k === "jamB", et = (s) => /^etir/.test(s.k);
+    const le = (k) => /^jam/.test(k), et = (s) => /^etir/.test(s.k);
     if (a.c === "calm" && !et(a)) return "";
     if (b.k === "etirS") return "Dans l’heure avant le coucher.";
     if (et(b)) return et(a) ? "" : "Juste après, encore chaud. Ou plus tard, au calme.";
@@ -1993,6 +2086,17 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     eff: () => eff(1, 10, "") + zones([["a", "1 à 4 : facile", "Tu parles en phrases complètes. Footings et sorties longues."], ["b", "5 à 7 : soutenu", "Une phrase courte à la fois. Allure soutenue du mercredi."], ["c", "8 à 10 : dur", "Quelques mots. Côtes seulement."]]),
     oler: () => '<div class="ra">'.concat([["0 à 25 km", "Marais, forêt, plages", "sa", 25.2, "Départ de nuit, frontale. Pars trop lentement."], ["25 à 48 km", "Plages de sable mou, dunes, vignes", "sb", 22.7, "Marche dans le sable mou. Base de vie au km 48 : chaussettes, repas."], ["48 à 75 km", "Sable, champs, route, phare de Chassiron", "sc", 28.5, "Le passage le plus dur au moral. Mange même sans faim."], ["75 à 100 km", "Marais et surtout route", "sd", 24.5, "Ça roule : petits pas, marche régulière."]].map((x) => '<div><i class="'.concat(x[2], '" style="height:').concat(x[3] * 3.6, 'px"></i><p><b>').concat(x[0], "</b><br>").concat(x[1], '<br><span class="m">').concat(x[4], "</span></p></div>")).join(""), '</div><p class="m">D’après le parcours 2026. Barrières 2026 : 14 h au km 48, 18 h au km 75.</p>')
   };
+  GU.push(
+    ["courb", "J’ai des courbatures", [["C’est normal ?", "Oui après une séance nouvelle ou plus dure. Elles culminent entre 24 et 72 h, puis passent. La même séance refaite fait beaucoup moins mal dès la deuxième fois."], ["Je m’entraîne quand même ?", "Oui, en facile : footing où tu peux parler, bloc sans saut ni essai maximal. Reporte seulement le renfo des muscles qui font mal."], ["Ce qui soulage", "Marcher ou pédaler 20 à 30 min, le rouleau en douceur, bien dormir, des protéines à chaque repas. Les étirements soulagent peu."], ["Ce qui n’est plus une courbature", "Une douleur vive d’un seul côté apparue d’un coup, une douleur qui descend dans la jambe avec des fourmis, ou qui ne baisse pas après 5 à 7 jours : vois un médecin. Urines très foncées avec muscles gonflés : le jour même."]]],
+    ["temps", "Je manque de temps, ou j’ai raté une séance", [["Ce qui passe en premier", "Dans l’ordre : la sortie longue, le bloc en dévers, les jambes fortes. Le reste se raccourcit ou saute sans dégât."], ["J’ai 20 minutes", "Un enchaînement de gainage et les étirements du jour. Ou seulement les jambes fortes, 2 séries."], ["J’ai raté une séance", "Elle est perdue, et ce n’est pas grave. Ne la rattrape pas le lendemain en doublant : c’est comme ça qu’on se blesse."], ["Je veux la déplacer", "Dans Aujourd’hui, ouvre la séance puis « Déplacer cette séance ». La page te prévient si deux séances dures se retrouvent trop proches."]]],
+    ["prog", "Faire progresser le renfo", [["Les trois périodes", "Semaines 1 à 4 : apprendre les gestes, charge modérée. Semaines 5 à 11 : forcer, moins de répétitions et plus lourd. Semaines 12 à 14 : entretenir, puis alléger avant la course."], ["Quand monter d’un niveau", "Quand toutes les séries passent proprement avec 2 répétitions en réserve, deux séances de suite. Un seul changement à la fois."], ["Pourquoi les enchaînements changent", "Le gainage, le tirage à l’élastique, le rappel jambes et la poussée alternent une semaine sur deux : tu apprends de nouveaux gestes sans perdre le fil. Les jambes fortes du lundi ne changent pas, parce que progresser en force demande de répéter les mêmes mouvements."], ["Choisir toi-même", "Dans une séance, « Changer d’enchaînement » montre les autres possibilités. Le cœur à côté d’un exercice le range dans « Mes préférés », dans l’onglet Exos."], ["Pourquoi pousser quand on grimpe", "La grimpe ne fait que tirer. Dix minutes de poussée par semaine équilibrent l’épaule. Les preuves sont minces, mais le risque est nul et la plupart des entraîneurs de grimpe le recommandent."]]],
+    ["port", "Les portions, en grammes", [["Protéines", "Vise 40 à 45 g par repas. Repères : 150 g de tofu ferme font environ 20 g, 120 g de tempeh 22 g, 40 g de protéines de soja sèches 20 g, 3 œufs 19 g, 150 g de skyr 15 g, 130 g de pois chiches égouttés 9 g, 80 g de lentilles sèches 20 g."], ["Féculents, jour calme", "Poids cru : 60 à 70 g de riz ou de pâtes. Ou 60 g de pain, ou 250 g de pommes de terre."], ["Féculents, gros jour", "Poids cru : 100 à 120 g de riz ou de pâtes. Ou 120 g de pain, ou 400 g de pommes de terre. Veille de sortie longue : jusqu’à 150 g de pâtes."], ["Légumes", "La moitié de l’assiette les jours calmes, soit environ 300 g. Un tiers les gros jours."], ["Le bon rythme de perte", "0,3 à 0,5 kg par semaine au maximum, et seulement jusqu’à fin janvier. Ensuite tu manges à ta faim : la récupération passe avant la balance."], ["Limite", "Ce sont des repères généraux, pas un avis médical ni un plan personnalisé."]]],
+    ["evit", "À éviter", [["À l’entraînement", "Allonger la sortie longue de plus de 10 % d’un coup. Rattraper une séance ratée. Enchaîner deux séances dures à moins de 48 h. Faire les jambes fortes la veille de la sortie longue. Grimper à fond quand les doigts sont fatigués. Courir sur une douleur à 5 sur 10 ou plus."], ["Avant la course", "Tout ce qui est nouveau la dernière semaine : chaussures, ravitos, exercice, étirement."], ["Dans l’assiette", "Sauter les protéines à un repas. Rester en déficit pendant les grosses semaines. Partir pour plus de 90 min sans avoir mangé. Tester un ravito le jour de la course. Boire trop peu sur les sorties longues."], ["Le soir", "Une séance dure moins de 2 à 3 h avant le coucher, l’alcool les veilles de sortie longue, le téléphone au lit."]]],
+    ["dos", "J’ai le milieu du dos raide", [["D’où ça vient", "Bureau, vélo et dévers te gardent tous les trois le dos rond et les épaules en avant."], ["Cinq minutes le soir", "L’ouverture du milieu du dos sur le rouleau, 1 min. Couché sur le côté, 8 rotations du bras du dessus de chaque côté. La posture de l’enfant, 1 min."], ["Dans la semaine", "Le tirage visage et la planche de l’ours renforcent ce qui te redresse. Ils sont dans les enchaînements Dévers et Gainage."], ["Quand consulter", "Si la douleur dure plus de quelques semaines ou te réveille la nuit. Appelle le 15 ou le 112 si elle vient avec une oppression dans la poitrine ou un essoufflement."]]]
+  );
+  GV.prog = () => cyc(P[clamp(today)].w);
+  const GT = { tri: "Je suis fatigué, ou j’ai mal", gap: "Combien de temps entre deux séances", eat: "Quoi manger, et quand", zzz: "Mieux dormir", grimp: "Progresser en dévers", eff: "À quel effort courir", oler: "Le parcours d’Oléron, tronçon par tronçon", why: "Pourquoi ces exercices", risk: "Ce qui peut faire rater le plan" };
+  const GP = [["Aujourd’hui, je…", ["tri", "courb", "temps", "dos"]], ["Comprendre le plan", ["eff", "gap", "prog", "grimp", "why", "risk"]], ["Manger et dormir", ["eat", "port", "evit", "zzz"]], ["La course", ["oler"]]];
   const GN = ["Risques", "Fatigue et douleur", "Espacer", "Manger", "Dormir", "Dévers", "Effort", "Oléron", "Pourquoi"];
   const V = {
     jour() {
@@ -2005,10 +2109,10 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
       const sec = (s, q) => {
         const l2 = lo(cur, s.k), L = SETS[s.k] || [], li = s.c === "renfo" || s.c === "calm" && L.length ? s.li.slice(0, 1) : s.li.slice(0, p.lg ? 5 : 3).concat(p.lg && s.c === "run" ? ["60 g de glucides par heure, dès la première demi-heure"] : []), on = PY && !PY.fin && PY.sk === s.k && PY.d === cur;
         const g = q > 0 && !s.free && !p.s[q - 1].free ? GAP(p.s[q - 1], s) : "";
-        return (g ? '<p class="gap"><b>Délai conseillé.</b> '.concat(g, "</p>") : "") + fold("S" + cur + "-" + s.k, ico(s.c), s.b, s.m ? hm(s.m) : "", (s.c === "run" && s.m && !s.free ? prof(s, p.w) : "") + (li.length ? '<ul class="li">'.concat(li.map((z) => "<li>".concat(z, "</li>")).join(""), "</ul>") : "") + (s.c === "bloc" && (s.b === "Bloc en dévers" || s.b === "Bloc technique") ? tech(TE[(TI(p.w) + (s.b === "Bloc en dévers" ? 0 : 2)) % 4], 1) : "") + (s.k === "tests" ? tests() : "") + (L.length && s.k !== "tests" ? '<button class="cta" data-pl="'.concat(s.k, '">').concat(on ? "Séance en cours" : "Lancer la séance", '</button><p class="m pli">Tout s’enchaîne avec des bips. Monte le son et garde l’écran allumé.</p>') : "") + L.map((k, z) => exB(k, s, z, cur)).join("") + (s.m && cur <= today ? '<div class="nt">'.concat(l2 ? '<p class="m">Noté : '.concat(hm(l2.d), ", effort ").concat(l2.e || "?", " sur 10").concat(l2.p ? ", douleur " + PN[l2.p].toLowerCase() : "", ".</p>") : "", '<button class="cta alt" data-open="').concat(s.k, '">').concat(l2 ? "Modifier la note" : "Séance finie : noter", '</button><button class="lnk qd" data-qd="').concat(s.k, '">').concat(sDn(cur, s) ? "Marquer comme pas faite" : "Juste cocher comme faite", "</button></div>") : "") + mvUI(s, l2), s.m ? sDn(cur, s) : null, "s-b-" + s.k, q === first || on || MV === cur + "." + s.k);
+        return (g ? '<p class="gap"><b>Délai conseillé.</b> '.concat(g, "</p>") : "") + fold("S" + cur + "-" + s.k, ico(s.c), s.b, s.m ? hm(s.m) : "", (s.c === "run" && s.m && !s.free ? prof(s, p.w) : "") + (li.length ? '<ul class="li">'.concat(li.map((z) => "<li>".concat(z, "</li>")).join(""), "</ul>") : "") + (s.c === "bloc" && (s.b === "Bloc en dévers" || s.b === "Bloc technique") ? tech(TE[(TI(p.w) + (s.b === "Bloc en dévers" ? 0 : 2)) % 4], 1) : "") + (s.k === "tests" ? tests() : "") + (L.length && s.k !== "tests" ? '<button class="cta" data-pl="'.concat(s.k, '">').concat(on ? "Séance en cours" : "Lancer la séance", '</button><p class="m pli">Tout s’enchaîne avec des bips. Monte le son et garde l’écran allumé.</p>') : "") + L.map((k, z) => exB(k, s, z, cur)).join("") + (s.m && cur <= today ? '<div class="nt">'.concat(l2 ? '<p class="m">Noté : '.concat(hm(l2.d), ", effort ").concat(l2.e || "?", " sur 10").concat(l2.p ? ", douleur " + PN[l2.p].toLowerCase() : "", ".</p>") : "", '<button class="cta alt" data-open="').concat(s.k, '">').concat(l2 ? "Modifier la note" : "Séance finie : noter", '</button><button class="lnk qd" data-qd="').concat(s.k, '">').concat(sDn(cur, s) ? "Marquer comme pas faite" : "Juste cocher comme faite", "</button></div>") : "") + swUI(s) + mvUI(s, l2), s.m ? sDn(cur, s) : null, "s-b-" + s.k, q === first || on || MV === cur + "." + s.k);
       };
       const tp = tipsOf(cur);
-      return go(cap(J[d.getDay()]) + " " + d.getDate() + " " + M[d.getMonth()].replace("décembre", "déc.").replace("janvier", "janv.").replace("février", "févr."), (r ? r + ", " : "") + "semaine " + p.w + ", " + phase(p.w)) + (W8.length > 1 ? '<p class="sum">'.concat(hm(x.tot), " de sport en ").concat(W8.length, " séances. Touche une ligne pour l’ouvrir.</p>") : "") + (sj(cur).m === "fatigue" || sj(cur).m === "douleur" ? '<p class="no">'.concat(p.note, "</p>") : "") + '<h3 class="dh">Corps</h3>' + (WN[p.w - 1] || []).filter((x2) => x2[0] === cur).map((x2) => '<p class="al wn">'.concat(x2[1], "</p>")).join("") + p.s.map(sec).join("") + fxUI() + '<h3 class="dh">Esprit</h3>' + fold("V" + cur, icx("news"), "Veille du jour", veSub(cur), veBrief(cur), veAll(cur)) + '<h3 class="dh">Autour</h3>' + fold("T" + cur, icx("tip"), "Conseils du jour", tp.length + " astuces", '<ul class="tp">'.concat(tp.map((t) => "<li><b>".concat(t[0], ".</b> ").concat(t[1], "</li>")).join(""), "</ul>")) + fold("E" + cur, icx("eat"), "Repas et recettes", food(cur)[1], meal(cur) + (p.lg ? fuel(150) : "") + '<p style="margin-top:14px"><b>Idées pour aujourd’hui</b></p>' + recDay(cur) + '<button class="lnk" data-goto="eat">Toutes les recettes</button>') + fold("Z" + cur, icx("zzz"), "Sommeil de ce soir", "", zz(cur)) + '<p class="ft2"><button class="lnk" data-v="sem">Fatigué, une douleur, ou un jour à déplacer ?</button></p>';
+      return go(cap(J[d.getDay()]) + " " + d.getDate() + " " + M[d.getMonth()].replace("décembre", "déc.").replace("janvier", "janv.").replace("février", "févr."), (r ? r + ", " : "") + "semaine " + p.w + ", " + phase(p.w)) + '<div class="wkp"><p>Semaine '.concat(p.w, " : <b>").concat(hm(W[p.w - 1].ok), "</b> faites sur ").concat(hm(W[p.w - 1].tot), '</p><div class="vbar"><i style="width:').concat(Math.min(100, W[p.w - 1].tot ? W[p.w - 1].ok / W[p.w - 1].tot * 100 : 0).toFixed(0), '%"></i></div></div>') + (W8.length > 1 ? '<p class="sum">'.concat(hm(x.tot), " de sport en ").concat(W8.length, " séances. Touche une ligne pour l’ouvrir.</p>") : "") + (sj(cur).m === "fatigue" || sj(cur).m === "douleur" ? '<p class="no">'.concat(p.note, "</p>") : "") + '<h3 class="dh">Corps</h3>' + (WN[p.w - 1] || []).filter((x2) => x2[0] === cur).map((x2) => '<p class="al wn">'.concat(x2[1], "</p>")).join("") + p.s.map(sec).join("") + fxUI() + '<h3 class="dh">Esprit</h3>' + fold("V" + cur, icx("news"), "Veille du jour", veSub(cur), veBrief(cur), veAll(cur)) + '<h3 class="dh">Autour</h3>' + fold("T" + cur, icx("tip"), "Conseils du jour", tp.length + " astuces", '<ul class="tp">'.concat(tp.map((t) => "<li><b>".concat(t[0], ".</b> ").concat(t[1], "</li>")).join(""), "</ul>")) + fold("E" + cur, icx("eat"), "Repas et recettes", food(cur)[1], meal(cur) + (p.lg ? fuel(150) : "") + '<p style="margin-top:14px"><b>Idées pour aujourd’hui</b></p>' + recDay(cur) + '<button class="lnk" data-goto="eat">Toutes les recettes</button>') + fold("Z" + cur, icx("zzz"), "Sommeil de ce soir", "", zz(cur)) + '<p class="ft2"><button class="lnk" data-v="sem">Fatigué, une douleur, ou un jour à déplacer ?</button></p>';
     },
     veille() {
       return veTab();
@@ -2052,19 +2156,28 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
       return sub() + "<h2>Tes progrès</h2><h3>Ton cycle de force</h3>".concat(cyc(P[clamp(today)].w), '<h3>Tests, toutes les 4 semaines</h3><p class="m">Le mardi des semaines 2, 6, 10 et 14, à la place du renfo dévers.</p>').concat(tests(), "<h3>Dernières séances</h3>").concat(L.length ? '<div class="lo">'.concat(L.map((x) => "<div><span>".concat(day(x[0]).getDate(), "/").concat(day(x[0]).getMonth() + 1, "</span><span><b>").concat(x[1], "</b>").concat(x[2].p ? '<br><span class="pn">Douleur : '.concat(PN[x[2].p].toLowerCase(), "</span>") : "", "</span><span>").concat(hm(x[2].d), '</span><i class="z').concat(x[2].e < 5 ? 1 : x[2].e < 8 ? 2 : 3, '">').concat(x[2].e || "?", "</i></div>")).join(""), "</div>") : '<p class="m">Rien pour l’instant. Termine une séance et note l’effort : elle apparaîtra ici.</p>');
     },
     guide() {
-      return '<h2>Guide</h2><div class="jump">'.concat(GU.map((x, i) => '<button data-j="'.concat(x[0], '">').concat(GN[i], "</button>")).join(""), "</div>") + GU.map((x) => '<section class="sec why" id="s-'.concat(x[0], '"><h3>').concat(x[1], "</h3>").concat(GV[x[0]] ? '<div class="gv">'.concat(GV[x[0]](), "</div>") : "", "<dl>").concat(x[2].map((q) => "<dt>".concat(q[0], "</dt><dd>").concat(q[1], "</dd>")).join(""), "</dl></section>")).join("");
+      const by = {};
+      GU.forEach((x) => {
+        by[x[0]] = x;
+      });
+      const one = (id) => {
+        const x = by[id];
+        if (!x) return "";
+        return '<details class="sx gx" id="s-'.concat(id, '" data-dk="G').concat(id, '"').concat(OP["G" + id] ? " open" : "", "><summary><b>").concat(GT[id] || x[1], '</b><i class="cv"></i></summary><div class="sxb gxb sec why">').concat(GV[id] ? '<div class="gv">'.concat(GV[id](), "</div>") : "", "<dl>").concat(x[2].map((q) => "<dt>".concat(q[0], "</dt><dd>").concat(q[1], "</dd>")).join(""), "</dl></div></details>");
+      };
+      return '<h2>Guide</h2><p class="m">Rangé par situation. Touche une ligne pour l’ouvrir.</p>' + GP.map((g) => '<h3 class="dh">'.concat(g[0], "</h3>") + g[1].map(one).join("")).join("");
     },
     exos() {
       const g = GR.filter((x) => x[0] === grp)[0], e = /etir/.test(grp), s = { k: grp, b: g[1], n: e ? 1 : 3 };
       const fl = '<div class="fl"><p class="m">Je cherche</p><div class="ch">'.concat(OBJ.map((o) => '<button data-fo="'.concat(o[0], '" aria-pressed="').concat(FQ === o[0], '">').concat(o[1], "</button>")).join(""), '</div><p class="m">Avec</p><div class="ch">').concat(MAT.map((o) => '<button data-fm="'.concat(o[0], '" aria-pressed="').concat(FW === o[0], '">').concat(o[1], "</button>")).join(""), "</div></div>");
       if (FQ || FW) {
-        const L = Object.keys(X).filter((k) => TG[k] && (!FQ || TG[k].o.includes(FQ)) && (!FW || TG[k].m.includes(FW))), A2 = L.filter((k) => !STR[k]), B = L.filter((k) => STR[k]), inG = (k) => GR.filter((x) => SETS[x[0]] && SETS[x[0]].includes(k)).map((x) => x[1]), one = (k, q) => {
+        const L = Object.keys(X).filter((k) => TG[k] && (!FQ || (FQ === "fav" ? ST.fv[k] : TG[k].o.includes(FQ))) && (!FW || TG[k].m.includes(FW))), A2 = L.filter((k) => !STR[k]), B = L.filter((k) => STR[k]), inG = (k) => GR.filter((x) => SETS[x[0]] && SETS[x[0]].includes(k)).map((x) => x[1]), one = (k, q) => {
           const n = inG(k);
           return '<p class="ing">'.concat(n.length ? "Dans : " + n.join(", ") : "Hors séances : à ajouter quand tu veux", "</p>") + exB(k, { k: "xf", b: "", n: STR[k] ? 1 : 3 }, q, -1, 1);
         };
         return "<h2>Exercices</h2>".concat(play ? "" : '<button class="lnk" data-play="1">Animer les planches</button>').concat(fl, '<p class="m">').concat(L.length, " exercice").concat(L.length > 1 ? "s" : "", '. <button class="lnk" data-fo="" data-fm="">Tout effacer</button></p>').concat(A2.length ? '<h3 class="fh">Renfo</h3>' + A2.map(one).join("") : "").concat(B.length ? '<h3 class="fh">Étirements et rouleau</h3>' + B.map((k, q) => one(k, q + A2.length)).join("") : "");
       }
-      return "<h2>Exercices</h2>".concat(play ? "" : '<button class="lnk" data-play="1">Animer les planches</button>').concat(fl, '<div class="jump">').concat(GR.map((x) => '<button data-grp="'.concat(x[0], '" aria-pressed="').concat(x[0] === grp, '">').concat(x[1], "</button>")).join(""), '</div><p class="m">').concat(g[2], "</p>").concat(SETS[grp].map((k, q) => exB(k, s, q, -1, 1)).join(""));
+      return "<h2>Exercices</h2>".concat(play ? "" : '<button class="lnk" data-play="1">Animer les planches</button>').concat(fl).concat(FAMS.map((f) => '<p class="fam">'.concat(f[0], '</p><div class="jump">').concat(f[1].map((k) => GR.filter((x) => x[0] === k)[0]).map((x) => '<button data-grp="'.concat(x[0], '" aria-pressed="').concat(x[0] === grp, '">').concat(x[1], "</button>")).join(""), "</div>")).join(""), '<p class="m">').concat(g[2], "</p>").concat(SETS[grp].map((k, q) => exB(k, s, q, -1, 1)).join(""));
     }
   };
   const PV = ["sem", "mois", "vol", "prog"];
@@ -2351,12 +2464,64 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     }
     if (t.goto) {
       v = "guide";
+      OP["G" + t.goto] = true;
       draw();
-      $("s-" + t.goto).scrollIntoView();
+      const e2 = $("s-" + t.goto);
+      if (e2) e2.scrollIntoView();
       return;
     }
     if (b.id === "bil") {
       copy(bilan(), b);
+      return;
+    }
+    if (b.id === "rst") {
+      const z = prompt("Colle ici un bilan copié avec « Copier mon bilan ».");
+      if (!z) return;
+      try {
+        const o = JSON.parse(z.slice(z.indexOf("{")));
+        Object.keys(o.jours || {}).forEach((d) => {
+          const i = Math.round((/* @__PURE__ */ new Date(d + "T12:00:00") - day(0)) / 864e5);
+          if (i >= 0 && i < N) {
+            ST.j[i] = okJ(o.jours[d]);
+            touch(i);
+          }
+        });
+        if (o.charge) ST.lv = okL(o.charge);
+        if (o.niveaux) ST.nv = okN(o.niveaux);
+        if (o.tests) ST.te = okT(o.tests);
+        if (o.favoris) ST.fv = okF(o.favoris);
+        if (o.esprit) ST.es = okE(o.esprit);
+        done();
+        b.textContent = "Bilan restauré.";
+      } catch (e2) {
+        b.textContent = "Bilan illisible.";
+      }
+      return;
+    }
+    if (t.fv) {
+      ST.fv = Object.assign({}, ST.fv);
+      if (ST.fv[t.fv]) delete ST.fv[t.fv];
+      else ST.fv[t.fv] = 1;
+      touch("fv");
+      const y = scrollY;
+      store();
+      draw();
+      scrollTo(0, y);
+      push();
+      return;
+    }
+    if (t.sq) {
+      const n = Object.assign({}, sj(cur)), m = Object.assign({}, n.sw);
+      if (t.sv === t.sq) delete m[t.sq];
+      else m[t.sq] = t.sv;
+      if (Object.keys(m).length) n.sw = m;
+      else delete n.sw;
+      ST.j[cur] = n;
+      touch(cur);
+      OP["S" + cur + "-" + t.sv] = true;
+      const y = scrollY;
+      done();
+      scrollTo(0, y);
       return;
     }
     if (b.id === "anim" || t.play) {
@@ -2561,7 +2726,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
   let db = null, pend = {};
   const store = () => {
     try {
-      localStorage.setItem(LS, JSON.stringify({ j: ST.j, lv: ST.lv, nv: ST.nv, te: ST.te, es: ST.es, pend }));
+      localStorage.setItem(LS, JSON.stringify({ j: ST.j, lv: ST.lv, nv: ST.nv, te: ST.te, es: ST.es, fv: ST.fv, pend }));
     } catch (e) {
     }
   };
@@ -2591,6 +2756,13 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
         if (/^[a-zA-Z]{2,8}$/.test(k) && typeof t === "number" && t >= 0 && t < N && t === Math.round(t)) m[k] = t;
       });
       if (Object.keys(m).length) r.mv = m;
+    }
+    if (d.sw && typeof d.sw === "object") {
+      const m = {};
+      Object.keys(d.sw).sort().slice(0, 6).forEach((k) => {
+        if (SWF[k] && SWF[d.sw[k]] === SWF[k] && d.sw[k] !== k) m[k] = d.sw[k];
+      });
+      if (Object.keys(m).length) r.sw = m;
     }
     if (Array.isArray(d.fx)) {
       const f = [];
@@ -2622,7 +2794,14 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     });
     return r;
   };
-  const RG = { lv: ["charge", (d) => okL(d)], nv: ["niveaux", okN], te: ["tests", okT], es: ["esprit", (d) => okE(d)] };
+  const okF = (d) => {
+    const r = {};
+    Object.keys(d || {}).sort().forEach((k) => {
+      if (X[k] && d[k] === 1) r[k] = 1;
+    });
+    return r;
+  };
+  const RG = { lv: ["charge", (d) => okL(d)], nv: ["niveaux", okN], te: ["tests", okT], es: ["esprit", (d) => okE(d)], fv: ["favoris", (d) => okF(d)] };
   const okL = (d) => {
     const r = {};
     for (const q in d || {}) if (+q >= 1 && +q <= 15 && (d[q] === 1 || d[q] === 0.8)) r[+q] = d[q];
@@ -2697,8 +2876,20 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     ST.nv = okN(s.nv);
     ST.te = okT(s.te);
     ST.es = okE(s.es);
+    ST.fv = okF(s.fv);
     pend = s.pend || {};
     rebuild();
+  } catch (e) {
+  }
+  try {
+    if (!localStorage.getItem("cap-oleron-seed1")) {
+      const E0 = (q) => !ST.j[q] || !Object.keys(ST.j[q]).length;
+      if (E0(1)) ST.j[1] = okJ({ fx: [{ c: "run", d: 30 }], lo: { fxa: { d: 30, e: 0, p: "" } } });
+      if (E0(2)) ST.j[2] = okJ({ mv: { run: 3 }, lo: { jambes: { d: 25, e: 0, p: "" } } });
+      localStorage.setItem("cap-oleron-seed1", "1");
+      store();
+      rebuild();
+    }
   } catch (e) {
   }
   const syn = (o) => {
@@ -2760,7 +2951,7 @@ details.rc{margin-top:8px;border:1px solid var(--line);border-radius:10px;paddin
     });
   };
   const bilan = () => {
-    const o = { version: $("ver") ? $("ver").textContent : "", copie: (/* @__PURE__ */ new Date()).toISOString().slice(0, 16), jours: {}, charge: ST.lv, niveaux: ST.nv, tests: ST.te, veille: { lus: Object.keys(ST.es.lu).reduce((t, k) => t + ST.es.lu[k].length, 0), gardes: ST.es.kp.length, questions: Object.keys(ST.es.sr).length } };
+    const o = { version: $("ver") ? $("ver").textContent : "", copie: (/* @__PURE__ */ new Date()).toISOString().slice(0, 16), jours: {}, charge: ST.lv, niveaux: ST.nv, tests: ST.te, favoris: ST.fv, esprit: ST.es, veille: { lus: Object.keys(ST.es.lu).reduce((t, k) => t + ST.es.lu[k].length, 0), gardes: ST.es.kp.length, questions: Object.keys(ST.es.sr).length } };
     Object.keys(ST.j).forEach((q) => {
       if (Object.keys(ST.j[q]).length) o.jours[fmtD(+q)] = ST.j[q];
     });
