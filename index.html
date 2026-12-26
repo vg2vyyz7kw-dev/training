@@ -351,12 +351,21 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
 .vch{font:500 19px/1.42 var(--ser);margin-top:16px;padding-left:13px;border-left:3px solid var(--c)}
 .vart .vn{margin-top:18px}.vart .vt{margin-top:16px}.vart .vt p{font-size:17px;line-height:1.62}.vart .vmn,.vart .vp{margin-top:14px}
 .vaf{margin-top:16px}.vaf .cta{margin-top:0}.vaf .vx{margin-top:12px}
+
+/* suivi de la veille et des offres */
+.vsb{overflow-x:auto;-webkit-overflow-scrolling:touch;flex-wrap:nowrap}.vsb::-webkit-scrollbar{display:none}.vsb button{white-space:nowrap;flex:none}
+.vec{color:var(--bloc);font-weight:600}
+.vsu{background:var(--card);border-radius:var(--r);box-shadow:var(--sh1);padding:14px 12px 12px;margin:14px 0 4px}.vsut{display:flex;justify-content:space-between;align-items:baseline;margin:0 4px 10px}.vsut b{font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.vsut span{font-size:13px;color:var(--mut)}
+.vtis{display:flex}.vti{flex:1 1 0;padding:8px 2px;border-radius:12px;text-align:center}.vti b{display:block;font:700 24px/1 var(--sans);color:var(--ink)}.vti span{display:block;font:500 11.5px/1.2 var(--sans);color:var(--mut);margin-top:5px}.vti.on{background:var(--soft)}.vti.on b{color:var(--bloc)}.vti:disabled{opacity:.45}
+.vof{margin:12px -16px 8px}.vof .xsc b{font-weight:700;margin-left:3px}
+.vob{font:700 11px/1 var(--sans);font-style:normal;letter-spacing:.03em;border-radius:20px;padding:4px 8px;background:var(--soft);color:var(--mut)}.vob.s-i{background:#f3e2b3;color:#5a3d00}.vob.s-p{background:#cfe3e6;color:#123c47}.vob.s-e{background:#d6e8cf;color:#1f4a17}.vob.s-x{background:none;border:1px solid var(--line);text-decoration:line-through}
+.vit.s-x>summary b{color:var(--mut);font-weight:500}.vos{margin-top:14px!important;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}.vosc{margin-top:6px}.vosc button{min-height:38px;padding:0 12px;font-size:13.5px}
 </style>
 <header><div class="top"><h1>Cap sur Oléron</h1><button id="thb" aria-label="Passer en mode clair ou sombre"><svg class="su" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.500 10.500z"/></svg><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600L7 7M17 17l1.400 1.400M5.600 18.400L7 17M17 7l1.400-1.400"/></svg></button><p id="left"></p></div><svg id="ridge" aria-hidden="true"></svg></header>
 <nav><div id="nav"><button data-v="jour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><span>Aujourd’hui</span></button><button data-v="sem"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Plan</span></button><button data-v="exos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8v8M4 10v4M17 8v8M20 10v4M7 12h10"/></svg><span>Exos</span></button><button data-v="veille"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.5-4.5-2-8-2v13c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V5c-3.5 0-6 .5-8 2zM12 7v13"/></svg><span>Veille</span></button><button data-v="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Guide</span></button></div></nav>
 <main id="main"><p>Chargement du plan. Si rien ne s’affiche, ouvre cette page dans Safari avec son lien, pas depuis un fichier téléchargé.</p></main>
 <div id="pl" style="display:none" role="region" aria-label="Lecteur de séance"></div>
-<footer><p class="thl">Apparence</p><div class="seg ths"><button data-th="auto">Auto</button><button data-th="light">Clair</button><button data-th="dark">Sombre</button></div><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 25 décembre, 22 h 22</p></footer>
+<footer><p class="thl">Apparence</p><div class="seg ths"><button data-th="auto">Auto</button><button data-th="light">Clair</button><button data-th="dark">Sombre</button></div><button id="anim"></button> <button id="bil">Copier mon bilan</button> <button id="rst">Restaurer un bilan</button><p id="syn2"></p><p id="ver">Version du 26 décembre, 9 h 49</p></footer>
 <script>
 {
   const D0 = [2026, 11, 21], day = (i) => new Date(D0[0], D0[1], D0[2] + i, 12), N = 105, RACE = 103;
@@ -1248,7 +1257,7 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     if ((w === 13 || w === 14) && d === 0) note = "Affûtage : le volume baisse pour arriver frais. Pas de séance de rattrapage.";
     return { w, s, f, note };
   };
-  const ST = { j: {}, lv: {}, nv: {}, te: {}, fv: {}, es: { lu: {}, kp: [], sr: {} } };
+  const ST = { j: {}, lv: {}, nv: {}, te: {}, fv: {}, es: { lu: {}, kp: [], sr: {}, vu: {}, of: {} } };
   const lo = (i, k) => (sj(i).lo || {})[k];
   const sj = (i) => ST.j[i] || {};
   const org = (i) => {
@@ -2319,8 +2328,15 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
   };
   const DK = /^\d{4}-\d\d-\d\d$/, DI = /^\d{4}-\d\d-\d\d\|[a-z0-9]{1,8}$/;
   const okE = (d) => {
-    const r = { lu: {}, kp: [], sr: {} };
+    const r = { lu: {}, kp: [], sr: {}, vu: {}, of: {} };
     if (!d || typeof d !== "object") return r;
+    Object.keys(d.vu || {}).filter((k) => DK.test(k)).sort().slice(-30).forEach((k) => {
+      const a = (Array.isArray(d.vu[k]) ? d.vu[k] : []).filter((x, q, A2) => /^[a-z0-9]{1,8}$/.test(x) && A2.indexOf(x) === q).slice(0, 40).sort();
+      if (a.length) r.vu[k] = a;
+    });
+    Object.keys(d.of || {}).filter((k) => DI.test(k)).sort().slice(-300).forEach((k) => {
+      if (/^[ipex]$/.test(d.of[k])) r.of[k] = d.of[k];
+    });
     Object.keys(d.lu || {}).filter((k) => DK.test(k)).sort().slice(-30).forEach((k) => {
       const a = (Array.isArray(d.lu[k]) ? d.lu[k] : []).filter((x, q, A2) => /^[a-z0-9]{1,8}$/.test(x) && A2.indexOf(x) === q).slice(0, 40).sort();
       if (a.length) r.lu[k] = a;
@@ -2422,9 +2438,24 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     const key = "IT" + k + x.i, lu = vLu(k, x.i);
     return '<details class="vit c-'.concat(x.c).concat(lu ? " lu" : "", '" data-dk="').concat(key, '"').concat(OP[key] ? " open" : "", '><summary><span class="vk">').concat(vTag(x), "<span>").concat(lu ? "✓ lu" : vTime(x), "</span></span><b>").concat(esc(x.t), "</b>").concat(x.r ? '<span class="vsr">'.concat(esc(x.r), "</span>") : "", '</summary><div class="vib">') + (x.n ? '<p class="vn">'.concat(esc(x.n), "</p>") : "") + vViz(x.v) + '<div class="vt">'.concat(vBody(x), "</div>") + (x.r ? '<p class="vr"><b>À retenir</b>'.concat(esc(x.r), "</p>") : "") + (x.m ? '<p class="vmn"><b>Pour t’en souvenir</b>'.concat(esc(x.m), "</p>") : "") + (x.p ? '<p class="vp"><b>Prendre du recul</b>'.concat(esc(x.p), "</p>") : "") + (x.q ? vOp("vq", "Q" + k + x.i, "<b>Teste-toi.</b> ".concat(esc(x.q)), "<p>".concat(esc(x.a), "</p>")) : "") + vSrc(x) + vAct(k, x) + "</div></details>";
   };
+  let VOF = "t";
+  const VOS = { a: "À voir", i: "Intéressante", p: "Postulé", e: "Entretien", x: "Écartée" };
+  const vOfAll = () => {
+    const T2 = fmtD(today), S2 = {}, o = [];
+    veK().forEach((k) => {
+      if (k >= vAdd(T2, -30) || Object.keys(ST.es.of).some((z) => z.indexOf(k + "|") === 0)) vOf(k).forEach((x) => {
+        const id = k + "|" + x.i, dk = (x.t || "").toLowerCase();
+        if (S2[dk] || k < vAdd(T2, -30) && !ST.es.of[id]) return;
+        S2[dk] = 1;
+        o.push({ k, x });
+      });
+    });
+    const R = { e: 0, p: 1, i: 2, a: 3, x: 4 };
+    return o.sort((a, b) => R[ST.es.of[a.k + "|" + a.x.i] || "a"] - R[ST.es.of[b.k + "|" + b.x.i] || "a"] || (a.k < b.k ? 1 : a.k > b.k ? -1 : 0));
+  };
   const vOffer = (k, x) => {
-    const key = "IT" + k + x.i, lu = vLu(k, x.i);
-    return '<details class="vit c-offres'.concat(lu ? " lu" : "", '" data-dk="').concat(key, '"').concat(OP[key] ? " open" : "", '><summary><span class="vk">').concat(vTag(x), "<span>").concat(lu ? "✓ vue" : "", "</span></span><b>").concat(esc(x.t), "</b>").concat(x.n ? '<span class="vsr">'.concat(esc(x.n), "</span>") : "", '</summary><div class="vib"><div class="vt">').concat(vBody(x), "</div>").concat(x.u ? '<a class="vol" href="'.concat(esc(x.u), '" target="_blank" rel="noopener noreferrer">Voir l’offre</a>') : "").concat(x.s ? '<p class="vs2">Repérée sur : '.concat(esc(x.s), "</p>") : "").concat(vAct(k, x), "</div></details>");
+    const key = "IT" + k + x.i, id = k + "|" + x.i, s = ST.es.of[id] || "a";
+    return '<details class="vit c-offres s-'.concat(s, '" data-dk="').concat(key, '"').concat(OP[key] ? " open" : "", '><summary><span class="vk">').concat(vTag(x), '<span class="vob s-').concat(s, '">').concat(VOS[s], "</span></span><b>").concat(esc(x.t), "</b>").concat(x.n ? '<span class="vsr">'.concat(esc(x.n), "</span>") : "", '</summary><div class="vib"><div class="vt">').concat(vBody(x), "</div>").concat(x.u ? '<a class="vol" href="'.concat(esc(x.u), '" target="_blank" rel="noopener noreferrer">Voir l’offre</a>') : "", '<p class="vs2">').concat(x.s ? "Repérée sur : ".concat(esc(x.s), " · ") : "", "reçue le ").concat(frDL(k).toLowerCase(), '</p><p class="vos"><b>Où j’en suis</b></p><div class="ch vosc">').concat(["a", "i", "p", "e", "x"].map((c) => '<button data-vof="'.concat(id, '" data-vv="').concat(c, '" aria-pressed="').concat(s === c, '">').concat(VOS[c], "</button>")).join(""), "</div></div></details>");
   };
   const vQC = (k, x, old) => {
     const key = k + "|" + x.i, a = VQ[key];
@@ -2447,7 +2478,7 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
   };
   const vHow = () => '<p class="m vhow">Trois routines écrivent ici chaque matin : actualité, culture, esprit critique et notion data vers 6 h 15, métier énergie et bâtiment vers 6 h 45, offres d’emploi vers 7 h 15.</p>';
   const vSub = () => {
-    const due = vDue().length, T2 = fmtD(today), no = vOf(T2).filter((x) => !vLu(T2, x.i)).length;
+    const due = vDue().length, T2 = fmtD(today), no = vOfAll().filter((o) => !ST.es.of[o.k + "|" + o.x.i]).length;
     return '<div class="sub vsb">'.concat([["ed", "Édition"], ["of", "Carrière" + (no ? " · " + no : "")], ["quiz", "Quiz" + (due ? " · " + due : "")], ["kp", "Gardés"], ["arch", "Archives"]].map((x) => '<button data-vs="'.concat(x[0], '" ').concat(VS === x[0] ? 'aria-current="page"' : "", ">").concat(x[1], "</button>")).join(""), "</div>");
   };
   const vFold = (c, key, sum2, body, def) => {
@@ -2455,8 +2486,9 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     return '<details class="'.concat(c, '" data-dk="').concat(key, '"').concat(o ? " open" : "", "><summary>").concat(sum2, "</summary>").concat(body, "</details>");
   };
   let VAR9 = null;
+  const vVu = (k, id) => (ST.es.vu[k] || []).indexOf(id) >= 0 && !vLu(k, id);
   const vRow = (k, x, lead2) => {
-    const lu = vLu(k, x.i), hd = '<span class="vk">'.concat(vTag(x), "<span>").concat(lu ? "✓ lu" : vTime(x), "</span></span>");
+    const lu = vLu(k, x.i), hd = '<span class="vk">'.concat(vTag(x), "<span").concat(vVu(k, x.i) ? ' class="vec"' : "", ">").concat(lu ? "✓ lu" : vVu(k, x.i) ? "● en cours" : vTime(x), "</span></span>");
     return lead2 ? '<button class="va1 c-'.concat(x.c).concat(lu ? " lu" : "", '" data-va="').concat(x.i, '">').concat(hd, "<b>").concat(esc(x.t), "</b>").concat(x.r ? '<span class="vsr">'.concat(esc(x.r), "</span>") : "", '<i class="vgo2">Lire l’article ›</i></button>') : '<button class="va2 c-'.concat(x.c).concat(lu ? " lu" : "", '" data-va="').concat(x.i, '">').concat(hd, "<b>").concat(esc(x.t), "</b></button>");
   };
   const vArt = (k, x) => {
@@ -2466,8 +2498,11 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
   const veTab = () => {
     const K = veK(), T2 = fmtD(today);
     if (VS === "of") {
-      const D = K.filter((k2) => k2 >= vAdd(T2, -14) && vOf(k2).length), kept = ST.es.kp.map((z) => z.split("|")).map((z) => ({ k: z[0], x: vIt(z[0]).filter((x) => x.i === z[1] && x.c === "offres")[0] })).filter((o) => o.x), tn = vOf(T2).length;
-      return vSub() + '<h2>Carrière</h2><p class="m">Les offres repérées ces 14 derniers jours, notées sur 100. Touche une offre pour la déplier.</p><p class="vst">'.concat(tn ? "<b>".concat(tn, " offre").concat(tn > 1 ? "s" : "", "</b> ce matin.") : VE[T2] && VE[T2].of ? "Aucune nouvelle offre ce matin." : "La recherche de ce matin n’est pas encore arrivée. Elle tourne vers 7 h 15.", "</p>") + (kept.length ? '<h3 class="vh c-offres">'.concat(vIc("offres"), "<span>Mes offres gardées</span><span>").concat(kept.length, "</span></h3>") + kept.map((o) => vOffer(o.k, o.x)).join("") : "") + (D.length ? D.map((k2) => '<h3 class="vh c-offres">'.concat(vIc("offres"), "<span>").concat(k2 === T2 ? "Aujourd’hui" : frDL(k2), "</span><span>").concat(vOf(k2).length, "</span></h3>") + vOf(k2).map((x) => vOffer(k2, x)).join("")).join("") : '<p class="m" style="margin-top:18px">Aucune offre sur les 14 derniers jours.</p>') + (DBOK ? "" : VOFF);
+      const A2 = vOfAll(), n = (c) => A2.filter((o) => (ST.es.of[o.k + "|" + o.x.i] || "a") === c).length, tn = vOf(T2).length, F = [["t", "Toutes", A2.length - n("x")], ["a", "À voir", n("a")], ["i", "Intéressantes", n("i")], ["p", "Postulé", n("p")], ["e", "Entretien", n("e")], ["x", "Écartées", n("x")]], L2 = A2.filter((o) => {
+        const s = ST.es.of[o.k + "|" + o.x.i] || "a";
+        return VOF === "t" ? s !== "x" : s === VOF;
+      });
+      return vSub() + '<h2>Carrière</h2><p class="vst">'.concat(tn ? "<b>".concat(tn, " offre").concat(tn > 1 ? "s" : "", "</b> ce matin.") : VE[T2] && VE[T2].of ? "Aucune nouvelle offre ce matin." : "La recherche de ce matin n’est pas encore arrivée.", ' Donne un statut à chaque offre pour suivre où tu en es.</p><div class="xfr vof"><div class="xsc">').concat(F.map((f) => '<button data-vofl="'.concat(f[0], '" aria-pressed="').concat(VOF === f[0], '">').concat(f[1], " <b>").concat(f[2], "</b></button>")).join(""), "</div></div>") + (L2.length ? L2.map((o) => vOffer(o.k, o.x)).join("") : '<p class="m" style="margin-top:18px">Aucune offre dans cette liste.</p>') + (DBOK ? "" : VOFF);
     }
     if (!K.length) return vSub() + "<h2>Veille</h2>" + (DBOK ? '<p style="margin-top:14px">Pas encore d’édition. La première arrive demain matin.</p>' : VOFF) + vHow();
     if (!VE[VD] || !VE[VD].items.length) VD = K.filter((k2) => k2 <= T2)[0] || K[0];
@@ -2490,6 +2525,12 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
       const s = vStat(z);
       return '<button data-vday="'.concat(z, '"').concat(z === k ? ' aria-current="true"' : "", "><span>").concat(frDL(z), "</span><span>").concat(s.n && s.lu >= s.n ? "✓ lue" : s.lu ? s.lu + " sur " + s.n : s.n + " sujets", "</span></button>");
     }).join(""), "</div>") + vHow();
+    const W7 = K.filter((z) => z !== k && z >= vAdd(T2, -7)), late = W7.reduce((s, z) => s + vEd(z).filter((x) => !vLu(z, x.i)).length, 0), lateK = W7.filter((z) => vEd(z).some((x) => !vLu(z, x.i))).pop(), EC = [];
+    K.filter((z) => z >= vAdd(T2, -7)).forEach((z) => vEd(z).forEach((x) => {
+      if (vVu(z, x.i)) EC.push(z + "|" + x.i);
+    }));
+    const nov = vOfAll().filter((o) => !ST.es.of[o.k + "|" + o.x.i]).length, sk9 = vStreak(), tile = (n, t, at, on) => '<button class="vti'.concat(n && on ? " on" : "", '" ').concat(at).concat(n ? "" : " disabled", "><b>").concat(n, "</b><span>").concat(t, "</span></button>");
+    const suivi = '<section class="vsu"><p class="vsut"><b>Où j’en suis</b><span>'.concat(sk9 ? sk9 + " jour" + (sk9 > 1 ? "s" : "") + " d’affilée" : "Lis un sujet pour lancer ta série", '</span></p><div class="vtis">').concat(tile(EC.length, "en cours", EC.length ? 'data-vres="'.concat(EC[0], '"') : "", 1)).concat(tile(late, "à rattraper", lateK ? 'data-vday="'.concat(lateK, '"') : "")).concat(tile(due.length, "à réviser", 'data-vs="quiz"', 1)).concat(tile(nov, "offres à voir", 'data-vs="of"', 1), "</div></section>");
     const cs = VC.filter((c) => c[0] !== "offres" && all.some((x) => x.c === c[0])), nq2 = st.q + due.filter((o) => o.k !== k).length;
     const tools = '<div class="vtl">'.concat(vOp("vth", "VTH", "Mes rubriques", '<div class="ch">'.concat(cs.map((c) => '<button data-vt="'.concat(c[0], '" aria-pressed="').concat(!VT[c[0]], '">').concat(c[1], "</button>")).join(""), "</div>")), "</div>");
     const body = cs.filter((c) => !VT[c[0]]).map((c) => {
@@ -2498,7 +2539,7 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     }).join("") + (L.length ? "" : '<p class="m" style="margin-top:20px">Toutes les rubriques sont masquées. Touche « Mes rubriques ».</p>');
     const of = vOf(k).length, ofr = '<button class="vof c-offres" data-vs="of">'.concat(vIc("offres"), "<b>Offres d’emploi</b><span>").concat(of ? of + " ce jour-là" : "voir Carrière", " ›</span></button>");
     const R = L.filter((x) => x.r), rec = R.length ? vFold("vrb vrc2", "RC" + k, "<b>L’essentiel de l’édition</b><span>".concat(R.length, " phrases</span>"), '<ol class="vrl">'.concat(R.map((x) => "<li>".concat(esc(x.r), "</li>")).join(""), "</ol>"), false) : "";
-    return vSub() + hd + (sk > 1 ? '<p class="vsk">Série en cours : <b>'.concat(sk, " jours</b> d’affilée.</p>") : "") + tools + body + ofr + rec + '<div class="vend">'.concat(st.lu < st.n ? '<button class="cta alt" data-vall="'.concat(k, '">Tout marquer comme lu</button>') : '<p class="vsc"><b>Édition lue.</b></p>').concat(nq2 ? '<button class="cta" data-vs="quiz">Me tester : '.concat(nq2, " question").concat(nq2 > 1 ? "s" : "", "</button>") : "", "</div>");
+    return vSub() + hd + suivi + tools + body + ofr + rec + '<div class="vend">'.concat(st.lu < st.n ? '<button class="cta alt" data-vall="'.concat(k, '">Tout marquer comme lu</button>') : '<p class="vsc"><b>Édition lue.</b></p>').concat(nq2 ? '<button class="cta" data-vs="quiz">Me tester : '.concat(nq2, " question").concat(nq2 > 1 ? "s" : "", "</button>") : "", "</div>");
   };
   const veBrief = (i) => {
     const k = fmtD(i), L = vEd(k), O = vOf(k), due = i === today ? vDue() : [], nq = L.filter((x) => x.q).length + due.length, st = vStat(k);
@@ -2894,8 +2935,39 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     }
     if (t.va !== void 0) {
       VAR9 = t.va || null;
+      if (VAR9 && (ST.es.vu[VD] || []).indexOf(VAR9) < 0 && !vLu(VD, VAR9)) {
+        const k9 = VD, id9 = VAR9;
+        vSet((e2) => {
+          const a = (e2.vu[k9] || []).slice();
+          a.push(id9);
+          e2.vu[k9] = a;
+        });
+      } else draw();
+      top();
+      return;
+    }
+    if (t.vres) {
+      const z = t.vres.split("|");
+      VD = z[0];
+      VAR9 = z[1];
+      VS = "ed";
       draw();
       top();
+      return;
+    }
+    if (t.vofl) {
+      VOF = t.vofl;
+      const y = scrollY;
+      draw();
+      scrollTo(0, y);
+      return;
+    }
+    if (t.vof) {
+      const id9 = t.vof, c9 = t.vv;
+      vSet((e2) => {
+        if (c9 === "a") delete e2.of[id9];
+        else e2.of[id9] = c9;
+      });
       return;
     }
     if (t.vnx) {
@@ -3486,7 +3558,7 @@ nav button svg{box-sizing:content-box;padding:5px;margin:-5px 0 -2px;background-
     try {
       fetch("version.txt?" + Date.now(), { cache: "no-store" }).then((r) => r.ok ? r.text() : "").then((t) => {
         t = (t || "").trim();
-        if (/^\d{9,11}$/.test(t) && +t > 1798233742 && sessionStorage.getItem("cap-ver") !== t) {
+        if (/^\d{9,11}$/.test(t) && +t > 1798274971 && sessionStorage.getItem("cap-ver") !== t) {
           sessionStorage.setItem("cap-ver", t);
           location.replace(location.pathname + "?v=" + t);
         }
