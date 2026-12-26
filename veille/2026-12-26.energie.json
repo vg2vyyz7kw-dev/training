@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "DPE : le coefficient de l’électricité passe de 1,9 à 1,7 au 1er janvier 2027",
+   "n": "1,9 → 1,7 kWhEP/kWhEF au 1er janvier 2027",
+   "x": "Dans six jours, le facteur de conversion de l’électricité en énergie primaire du DPE et de l’audit énergétique baisse encore : 1,7 au lieu de 1,9. L’arrêté du 19 août 2026 (JO du 26 août) abroge celui d’août 2025, qui avait déjà ramené la valeur de 2,3 à 1,9 pour 2026.\nLa part électrique de l’énergie primaire recule d’environ 10,5 %. Le ministère estime qu’environ 300 000 logements, surtout chauffés à l’électricité, pourraient quitter les classes F ou G. Les DPE valides le restent ; une attestation de nouvelle étiquette sera téléchargeable gratuitement sur l’observatoire DPE-Audit de l’ADEME.\nPour un bureau d’études : rien ne change dans le bâtiment ni dans les kWh finals. Mais les étiquettes avant travaux et les sauts de classe sont à recalculer pour les dossiers à cheval sur le 1er janvier, et les séries de DPE ne se comparent plus d’une année à l’autre sans correction.",
+   "r": "Le DPE 2027 compte l’électricité à 1,7 en énergie primaire : environ 10,5 % de moins sur la part électrique, sans un kWh final économisé.",
+   "m": "Trois règles en trois ans : 2,3 jusqu’à fin 2025, 1,9 en 2026, 1,7 dès 2027.",
+   "p": "Le chiffre de 300 000 logements est une estimation ministérielle sur le parc au 1er janvier 2025, pas un comptage. La source lue ici est une synthèse privée de l’arrêté et de la FAQ officielle, vérifiée par son auteur fin août 2026.",
+   "q": "Quel coefficient d’énergie primaire le DPE applique-t-il à l’électricité à partir du 1er janvier 2027 ?",
+   "a": "1,7, contre 1,9 en 2026 et 2,3 jusqu’à fin 2025 (arrêté du 19 août 2026).",
+   "u": "https://www.megastructures.fr/coefficient-electrique-dpe-2027/",
+   "s": "Megastructures, d’après l’arrêté du 19 août 2026",
+   "v": {
+    "type": "bar",
+    "title": "Coefficient d’énergie primaire de l’électricité dans le DPE",
+    "unit": "kWhEP/kWhEF",
+    "data": [
+     [
+      "jusqu’à fin 2025",
+      2.3
+     ],
+     [
+      "2026",
+      1.9
+     ],
+     [
+      "dès 2027",
+      1.7
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "MaPrimeRénov’ 2027 : 2,1 Md€, plus de dépôt « par geste », relais par les CEE",
+   "n": "2,1 Md€ annoncés pour 2027, contre 3,2 Md€ en 2026",
+   "x": "Le 9 décembre, le ministre du Logement a annoncé que MaPrimeRénov’ ne financerait plus en 2027 que les rénovations d’ampleur, avec 2,1 Md€ contre 3,2 Md€ en 2026 (chiffres AFP). Le même jour, l’Anah a voté son budget : aucun nouveau dossier par geste, 133,5 M€ pour solder ceux de 2026, et plus de 112 000 rénovations d’ampleur visées, dont environ 41 000 maisons et 71 000 logements en copropriété.\nLe geste isolé bascule vers les CEE. Un arrêté du 8 décembre (JO du 10) ajoute au Coup de pouce chauffage un forfait pour la pompe à chaleur qui remplace une chaudière : 358 000 kWh cumac pour les ménages modestes et très modestes, 690 000 pour les revenus intermédiaires, rien au-delà.\nPour un bureau d’études : l’audit se concentre sur la rénovation globale et la copropriété, et le financement d’un geste seul dépend désormais du cours du CEE, pas d’un barème public.",
+   "r": "En 2027, l’Anah ne finance plus que la rénovation d’ampleur ; la pompe à chaleur seule passe par une prime CEE bonifiée depuis le 11 décembre 2026.",
+   "m": "Le budget a été divisé par plus de deux en trois ans : 5 Md€ en 2024, 2,1 Md€ en 2027.",
+   "p": "Les montants viennent d’annonces et d’une délibération de l’Anah relayées par la presse ; la loi de finances, adoptée le 18 décembre, attend encore le Conseil constitutionnel. La valeur en euros du forfait CEE dépend du prix que chaque obligé accepte de payer.",
+   "q": "Que finance encore MaPrimeRénov’ en 2027, et par quoi passe désormais le geste isolé ?",
+   "a": "Uniquement les rénovations d’ampleur (objectif : plus de 112 000). Le geste isolé, pompe à chaleur comprise, passe par les primes CEE.",
+   "u": "https://www.audit-diagnostics.fr/2026/12/10/maprimerenov-2027-budget-travaux-par-geste-cee/",
+   "s": "Audit Diagnostics Immobilier, 10 décembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Budget annuel de MaPrimeRénov’ (chiffres AFP du 9 décembre 2026)",
+    "unit": "Md€",
+    "data": [
+     [
+      "2024",
+      5
+     ],
+     [
+      "2025",
+      3.6
+     ],
+     [
+      "2026",
+      3.2
+     ],
+     [
+      "2027",
+      2.1
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Autoconsommation collective : la loi de finances 2027 supprime l’exonération d’accise",
+   "n": "30,62 €/MWh HT d’accise, soit 3,67 c€/kWh TTC",
+   "x": "Le budget 2027, adopté définitivement le 18 décembre par 49.3, conserve la mesure votée au Sénat le 27 novembre : le tarif nul d’accise ne vaut plus que pour l’électricité consommée sur le site de production, sans passer par le réseau public. Toute opération collective transitant par le réseau d’Enedis, l’électricité partagée redevient taxée, boucles existantes comprises, sans transition.\nAu tarif ménages actuel (30,62 €/MWh hors TVA), le surcoût est d’environ 3,67 c€/kWh TTC, près de 18 % du tarif réglementé Base. La filière comptait 2 620 opérations et 29 757 participants en septembre 2026 selon Enedis, contre 1 625 opérations fin 2025.\nPour un bureau d’études : tout bilan économique d’opération collective est à refaire avec l’accise. L’autoconsommation individuelle garde son avantage, ce qui pousse à dimensionner au plus près de la consommation du bâtiment porteur.",
+   "r": "Dès l’entrée en vigueur de la loi de finances 2027, le kWh partagé via le réseau public paie l’accise : environ 3,67 c€ TTC de plus.",
+   "m": "Pour 2 000 kWh partagés par an, compter environ 73 € de plus sur la facture.",
+   "p": "Au 18 décembre, le Conseil constitutionnel restait à saisir et la loi n’était pas promulguée ; le tarif d’accise de 2027 peut encore changer. L’article lu vient d’un média spécialisé favorable à la filière solaire.",
+   "q": "Pourquoi presque toutes les opérations d’autoconsommation collective perdent-elles le tarif nul d’accise ?",
+   "a": "Parce que le tarif nul est réservé à l’électricité qui ne transite pas par le réseau public, alors qu’une opération collective passe par le réseau d’Enedis.",
+   "u": "https://www.les-energies-renouvelables.eu/article/actualites/reglementations/budget-2027-adopte-photovoltaique-s06-s10-2982/",
+   "s": "ECOinfos Énergies renouvelables, 18 décembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Opérations d’autoconsommation collective actives en France (Enedis)",
+    "unit": "opérations",
+    "data": [
+     [
+      "fin 2025",
+      1625
+     ],
+     [
+      "mars 2026",
+      1945
+     ],
+     [
+      "juin 2026",
+      2276
+     ],
+     [
+      "sept. 2026",
+      2620
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Réseaux de chaleur et de froid « efficaces » : l’arrêté de calcul est paru",
+   "n": "50 % d’EnR&R jusqu’en 2039, 75 % dès 2040",
+   "x": "Un arrêté du 10 décembre 2026, publié au Journal officiel du 16, fixe le calcul de la performance des réseaux de chaleur et de froid. Il complète le décret du 29 décembre 2025 qui a posé les seuils : un réseau de chaleur est efficace avec au moins 50 % d’énergies renouvelables et de récupération jusqu’en 2039, 75 % dès 2040, 100 % en 2050. Pour le froid, le critère est un plafond de 150 gCO2e par kWh livré en 2026, ramené à zéro en 2050.\nLes réseaux existants sont évalués sur l’enquête annuelle des exploitants ; un réseau neuf ou une extension peut l’être sur ses performances attendues, si les investissements sont engagés. Les réseaux non efficaces de 5 MW et plus doivent établir un plan d’amélioration avant le 1er janvier 2028.\nPour un bureau d’études : ce statut commande le classement du réseau, donc l’obligation de raccordement. À intégrer aux études d’approvisionnement de quartier.",
+   "r": "Un réseau de chaleur est dit efficace à partir de 50 % d’EnR&R aujourd’hui, 75 % en 2040 et 100 % en 2050 ; le froid se juge en gCO2e/kWh.",
+   "m": "Chaud : on compte la part d’énergie vertueuse. Froid : on compte les grammes de CO2.",
+   "p": "La source lue est un média généraliste résumant l’arrêté ; elle ne donne ni le seuil de rendement des pompes à chaleur ni le détail du calcul. L’entrée en vigueur annoncée au 1er janvier 2026, antérieure à la publication, reste à vérifier dans le texte.",
+   "q": "Quel critère définit un réseau de froid efficace en 2026 ?",
+   "a": "Un plafond d’émissions de 150 gCO2e par kWh distribué, qui baisse progressivement jusqu’à zéro en 2050.",
+   "u": "https://ecolobizz.fr/2026/12/18/reseaux-de-chaleur-et-de-froid-de-nouvelles-regles-pour-mesurer-leur-efficacite/",
+   "s": "Ecolobizz, 18 décembre 2026",
+   "v": {
+    "type": "time",
+    "title": "Seuils d’un réseau efficace",
+    "data": [
+     [
+      "2026",
+      "Chaleur : 50 % d’EnR&R. Froid : 150 gCO2e/kWh au plus"
+     ],
+     [
+      "1er janv. 2028",
+      "Plan d’amélioration des réseaux non efficaces de 5 MW et plus"
+     ],
+     [
+      "2040",
+      "Chaleur : 75 % d’EnR&R"
+     ],
+     [
+      "2050",
+      "Chaleur : 100 % d’EnR&R. Froid : zéro émission"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Allemagne : Bruxelles ouvre une procédure contre la nouvelle loi sur le chauffage",
+   "n": "Neuf sans émission dès 2030 selon la directive",
+   "x": "La Commission européenne a engagé à la mi-décembre une procédure d’infraction contre l’Allemagne au sujet du Gebäudemodernisierungsgesetz, la loi qui remplace le Gebäudeenergiegesetz.\nLe reproche : le texte permet d’installer des chaudières au gaz ou au fioul sans date de fin, en misant sur une part croissante de biogaz, alors que la directive sur la performance énergétique des bâtiments demande des bâtiments neufs sans chauffage émetteur de CO2 dès 2030 et un parc sans émission en 2050. La Commission douterait de la disponibilité de ces gaz « durables ». Berlin juge sa loi compatible ; faute d’accord, l’affaire peut aller devant la Cour de justice. L’association DUH a déposé un recours constitutionnel.\nPour un bureau d’études : la directive contraint aussi le choix des générateurs, pas seulement les plans nationaux. Toute comparaison avec l’Allemagne doit préciser la loi applicable.",
+   "r": "Bruxelles conteste la loi allemande qui autorise sans limite de durée de nouvelles chaudières fossiles, au nom de l’objectif de bâtiments neufs sans émission en 2030.",
+   "m": "L’Allemagne a troqué un seuil de 65 % de renouvelable contre un escalier de biocombustibles.",
+   "p": "Les sources lues sont un site d’actualité technique et un communiqué d’une association requérante, donc partie au débat ; aucune ne cite l’acte de la Commission, sa date exacte ni les articles visés. L’issue est ouverte.",
+   "q": "Que reproche la Commission européenne à la nouvelle loi allemande sur le chauffage des bâtiments ?",
+   "a": "D’autoriser sans date de fin de nouvelles chaudières au gaz ou au fioul, ce qui heurterait l’objectif de bâtiments neufs sans émission en 2030.",
+   "u": "https://winfuture.de/news,163419.html",
+   "s": "WinFuture, 18 décembre 2026"
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Retour terrain",
+   "t": "Neuf copropriétés rénovées : 36,3 % d’économies annoncées, 34,9 % mesurées",
+   "n": "34,9 % mesurés contre 36,3 % prévus, 730 logements",
+   "x": "Le maître d’œuvre Sénova a comparé, sur neuf copropriétés qu’il a rénovées (730 logements), le gain de chauffage promis par l’étude thermique et celui lu sur les factures. Critères : rénovation globale réceptionnée depuis au moins un an, chauffage collectif, factures avant et après travaux. Seul le chauffage est suivi, hors eau chaude, avec correction du climat.\nRésultat : 36,3 % d’économies annoncées en moyenne, 34,9 % mesurées, soit 1,4 point d’écart. Le meilleur immeuble atteint 42 %. La médiane représente environ 340 € de chauffage par logement et par an. À la résidence La Butte Blanche, le gain est de 33 %, soit 480 000 kWh par an. Les travaux ont coûté 6,2 % de moins que le budget voté.\nL’écart est attribué à l’effet rebond : une partie du gain part en confort, et la vigilance retombe quand le souvenir des anciennes charges s’efface.\nPour un bureau d’études : le chauffage collectif à facture unique est le cas le plus favorable pour vérifier un gain, car la mesure agrège tous les comportements. La méthode à retenir : même périmètre avant et après, correction climatique, un an de recul. Mais une moyenne ne dit rien de la dispersion entre immeubles, vrai sujet d’un engagement de performance.",
+   "r": "Sur neuf copropriétés à chauffage collectif, le gain de chauffage mesuré sur factures atteint 34,9 % pour 36,3 % prévus par l’étude thermique.",
+   "m": "Promis un bon tiers, tenu un bon tiers : 1,4 point d’écart sur la moyenne.",
+   "p": "Échantillon de neuf immeubles choisis par l’entreprise qui les a rénovés, publié dans une lettre commerciale : biais de sélection probable, aucune dispersion par immeuble, période de mesure non précisée. Ce n’est pas une statistique du parc.",
+   "q": "Quelles trois conditions rendent comparable un gain de chauffage avant et après travaux ?",
+   "a": "Le même périmètre de consommation (ici le chauffage seul), une correction du climat et au moins un an de mesures après réception.",
+   "u": "https://www.senova.fr/newsletter-coproprietes/renovation-globale-economies-denergie/",
+   "s": "Sénova, Lettre Réno Copro, septembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Économies de chauffage sur 9 copropriétés rénovées (Sénova)",
+    "unit": "%",
+    "data": [
+     [
+      "annoncées (étude)",
+      36.3
+     ],
+     [
+      "mesurées (factures)",
+      34.9
+     ],
+     [
+      "meilleur immeuble",
+      42
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Recherche",
+   "t": "Fenêtres automatisées ou double flux : la simulation tranche pour la qualité de l’air",
+   "n": "34 à 40 kWh/m².an en double flux, 43 à 83 en extraction",
+   "x": "La question : un immeuble de logements peut-il se passer de ventilation mécanique, comme dans le concept « 2226 » où des ouvrants motorisés pilotés au CO2 font le travail ? Quatre systèmes sont comparés : extraction simple, double flux à récupération sensible, double flux enthalpique, fenêtres automatisées.\nLa méthode : simulation dynamique multizone, pièce par pièce, d’un appartement de 100 m² dans un immeuble neuf de 16 logements, pour trois climats : Navis et Innsbruck (Autriche), Bologne (Italie). Le cas double flux est confronté au suivi d’appartements comparables à Innsbruck ; 112 cas de sensibilité portent sur l’infiltration, l’occupation et les portes. Un indice d’écart aux seuils combine CO2, composés organiques volatils et humidité.\nLes résultats : le besoin de chauffage va de 34 à 40 kWh/m².an en double flux sensible, contre 43 à 83 en extraction simple, selon le débit. Les fenêtres font à peine mieux que l’extraction : 49, 34 et 20 kWh/m².an selon le climat, contre 50, 35 et 21. Mais l’air entre à moins de 0 °C dans la chambre 750 heures par an à Innsbruck et 1 020 à Navis, jamais en double flux. En climat froid, c’est l’air trop sec qui dégrade le plus l’indice.\nPour la simulation : comparer des ventilations exige un indicateur d’air intérieur commun et un modèle par pièce.",
+   "r": "À qualité d’air comparable, la ventilation par fenêtres automatisées consomme autant que l’extraction simple et souffle de l’air sous 0 °C des centaines d’heures par an.",
+   "m": "Ouvrir la fenêtre à la place du caisson : même facture que la simple flux, le courant d’air en plus.",
+   "p": "Mélange parfait de l’air dans chaque pièce : ni stratification ni courant d’air près de l’ouvrant, donc une borne haute pour les fenêtres. Émission de polluants constante supposée, occupation constante, validation sur le seul cas double flux.",
+   "q": "Dans cette étude, quel besoin de chauffage sépare le double flux sensible de l’extraction simple ?",
+   "a": "34 à 40 kWh/m².an pour le double flux sensible, contre 43 à 83 pour l’extraction simple, selon le débit retenu.",
+   "u": "https://journals.sagepub.com/doi/10.1177/1420326X261492564",
+   "s": "Magni et al., Indoor and Built Environment, oct. 2026",
+   "v": {
+    "type": "bar",
+    "title": "Besoin de chauffage selon le climat, chauffage idéal",
+    "unit": "kWh/m².an",
+    "data": [
+     [
+      "Extraction, Navis",
+      50
+     ],
+     [
+      "Fenêtres, Navis",
+      49
+     ],
+     [
+      "Extraction, Innsbruck",
+      35
+     ],
+     [
+      "Fenêtres, Innsbruck",
+      34
+     ],
+     [
+      "Extraction, Bologne",
+      21
+     ],
+     [
+      "Fenêtres, Bologne",
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Jargon",
+   "t": "kWh cumac : l’unité des certificats d’économies d’énergie",
+   "n": "8,88 €/MWh cumac en novembre 2026 (prix moyen)",
+   "x": "Le kWh cumac est l’unité de compte des CEE : un certificat vaut un kWh cumac. On part de l’économie annuelle d’énergie finale attribuée à une opération, on la cumule sur la durée de vie conventionnelle de l’équipement, en actualisant à 4 % : chaque année vaut la précédente divisée par 1,04.\nAinsi, 30 ans d’économies comptent pour environ 18 années pleines. Ordres de grandeur : le nouveau forfait Coup de pouce pour une pompe à chaleur chez un ménage aux revenus intermédiaires est de 690 000 kWh cumac ; la cinquième période (2022-2025) imposait 3 100 TWh cumac ; le prix moyen était de 8,88 €/MWh cumac en novembre 2026.\nLa confusion à éviter : ce n’est ni une énergie mesurée ni une économie annuelle. Avant de comparer à une simulation, il faut revenir à l’économie annuelle. C’est une unité de financement, pas de performance.",
+   "r": "Un kWh cumac est un kWh d’énergie finale économisé, cumulé sur la durée de vie de l’opération et actualisé à 4 % par an.",
+   "m": "690 000 kWh cumac à 8,88 €/MWh cumac : environ 6 100 € de valeur de marché.",
+   "p": "Le prix cité est un prix moyen indicatif, et la prime versée au ménage est inférieure à cette valeur de marché. Les économies sont forfaitaires, tirées des fiches standardisées, jamais mesurées. Le coefficient de 18 années est recalculé ici, non tiré de la source.",
+   "q": "Que signifient « cumulé » et « actualisé » dans kWh cumac ?",
+   "a": "Cumulé : additionné sur la durée de vie conventionnelle de l’équipement. Actualisé : chaque année compte pour celle d’avant divisée par 1,04, soit 4 % par an.",
+   "u": "https://opera-energie.com/kwh-cumac",
+   "s": "Opéra Énergie, mis à jour le 8 décembre 2026",
+   "v": {
+    "type": "steps",
+    "title": "Du kWh économisé au kWh cumac",
+    "data": [
+     "Économie annuelle d’énergie finale de la fiche",
+     "Durée de vie conventionnelle de l’équipement",
+     "Actualisation : chaque année divisée par 1,04",
+     "Somme des années : volume en kWh cumac",
+     "Bonification éventuelle (Coup de pouce)"
+    ]
+   }
+  }
+ ]
+}
