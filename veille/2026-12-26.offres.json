@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 79",
+   "t": "Metroscope — Data scientist et software engineer, niveau intermédiaire",
+   "n": "Paris · contrat non précisé · 2 jours de télétravail · 55 à 65 k€",
+   "x": "Concevoir et améliorer les algorithmes et les composants data utilisés en production pour le diagnostic de centrales, et contribuer au produit web, côté front comme côté back, selon le profil. Mathématiques appliquées solides attendues ; outils non précisés.\nPoste qui mêle data science appliquée à des installations énergétiques et développement logiciel, avec un salaire affiché. À vérifier : annonce relayée le 28 septembre 2026, la page d’origine sur Welcome to the Jungle n’a pas pu être ouverte aujourd’hui, et le type de contrat n’est pas indiqué.",
+   "u": "https://www.the-intelligence-academy.com/job-board/offre/data-scientist-et-software-engineer-intermediate-metroscope-8598",
+   "s": "Intelligence Academy (relais WTTJ), 28 septembre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 75",
+   "t": "CSTB — Data scientist et analyste confirmé",
+   "n": "Champs-sur-Marne · CDI · télétravail non précisé",
+   "x": "Poste de data scientist et analyste confirmé à la Direction Énergie Environnement du CSTB. Mission détaillée et outils non précisés : la page de l’annonce n’a pas pu être ouverte aujourd’hui.\nPoste data au sein d’un centre de recherche sur la performance énergétique et environnementale des bâtiments. À vérifier : l’annonce circulait déjà en septembre 2026, avec une fourchette de 42 à 48 k€ sur un site relais ; date de publication, salaire et disponibilité restent à confirmer sur la page.",
+   "u": "https://www.emploi-environnement.com/offre/cstb-data-scientist-analyste-confirme-h-f-346601.html",
+   "s": "Emploi-Environnement, date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 73",
+   "t": "Metroscope — Modeling engineer",
+   "n": "Paris 8e · CDI · télétravail fréquent · salaire non précisé",
+   "x": "Construire les jumeaux numériques de centrales avec la bibliothèque de modélisation interne, créer des modèles statistiques de détection d’anomalies, mener des études de performance et contribuer à la R&D de la bibliothèque. Outils : Modelica, Python, statistiques ; anglais courant.\nPoste centré sur la modélisation thermodynamique et les statistiques, avec du travail sur site client. À vérifier : annonce publiée vers septembre 2026 et relue sur une copie du 2 novembre ; elle est peut-être pourvue.",
+   "u": "https://www.welcometothejungle.com/fr/companies/metroscope/jobs/modeling-engineer_paris_METRO_0dLYyRz",
+   "s": "Welcome to the Jungle, vers septembre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 66",
+   "t": "EDF R&D — Ingénieur R&D en neutronique sur les combustibles nucléaires",
+   "n": "Palaiseau · CDI · télétravail jusqu’à 50 % · 42 à 56 k€",
+   "x": "Au département PERICLES, modéliser les combustibles nucléaires et leur évolution sous irradiation : développer et maintenir les codes ECRIN et STRAPONTIN, constituer des bases de données neutroniques à partir d’APOLLO2, explorer l’IA et les métamodèles pour accélérer les calculs. Outils : Python, Fortran, C++.\nVrai poste de calcul scientifique et de développement de codes dans un grand centre de R&D, pour 2 à 5 ans d’expérience. À vérifier : le métier est le nucléaire, loin du bâtiment, et une spécialisation en neutronique ou physique des réacteurs est demandée.",
+   "u": "https://www.edf.fr/edf-recrute/offre/detail/2026-189868",
+   "s": "EDF recrute, 21 décembre 2026"
+  }
+ ]
+}
