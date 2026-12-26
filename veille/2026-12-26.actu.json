@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "t": "Grippe : toute la métropole en épidémie, la hausse devrait durer pendant les fêtes",
+   "n": "46,5 % des 65 ans et plus vaccinés (30 nov. 2026)",
+   "x": "Toutes les régions de métropole sont désormais en épidémie de grippe : la Corse a basculé la dernière, selon le bulletin de Santé publique France du 23 décembre, qui porte sur la semaine du 14 au 20 décembre. Le recours aux soins monte nettement, à tous les âges. L’agence s’attend à une nouvelle hausse dans les deux semaines, avec un effet possiblement important sur les hôpitaux.\nLe virus dominant est un A(H1N1). La trajectoire ressemble à celle des deux hivers précédents : ce n’est pas une vague hors norme à ce stade. Le Covid se stabilise, mais à un niveau plus haut à l’hôpital que les deux dernières années, surtout chez les 65 ans et plus. La bronchiolite reste faible, sous les saisons passées.\nPourquoi ça compte : le pic tombe quand les cabinets sont fermés et les familles réunies. Et moins d’un senior sur deux est vacciné contre la grippe.",
+   "r": "La grippe est en épidémie dans toute la métropole et doit encore monter début janvier ; moins d’un senior sur deux est vacciné.",
+   "m": "Une marée qui monte comme les deux hivers passés, mais pile au moment où la digue (les cabinets) est en congé.",
+   "p": "« Épidémie » veut dire qu’un seuil est franchi, pas que la vague est grave. Sa hauteur ne se connaît qu’après le pic. La couverture vaccinale est mesurée au 30 novembre sur le seul régime général : elle a monté depuis. La campagne court jusqu’au 31 janvier.",
+   "q": "La grippe de cet hiver est-elle, à ce stade, plus forte que les précédentes ?",
+   "a": "Non : sa trajectoire est proche de celle des deux hivers précédents. Mais toute la métropole est touchée et la hausse doit se poursuivre pendant les fêtes.",
+   "u": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf",
+   "s": "Santé publique France, bulletin du 23 décembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Part des personnes vaccinées au 30 novembre 2026",
+    "unit": "%",
+    "data": [
+     [
+      "Grippe, 65 ans et plus",
+      46.5
+     ],
+     [
+      "Grippe, moins de 65 ans à risque",
+      22.4
+     ],
+     [
+      "Covid, 65 ans et plus",
+      11.4
+     ],
+     [
+      "Covid, moins de 65 ans à risque",
+      4.4
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "t": "La Finlande dit avoir abattu un missile de croisière russe sur son sol",
+   "n": "35 minutes dans le ciel finlandais (23 déc. 2026)",
+   "x": "Mercredi 23 décembre, des avions de chasse finlandais ont abattu un engin au-dessus d’une forêt du centre du pays. Vendredi, le président Alexander Stubb a déclaré qu’il s’agissait « très probablement » d’un missile de croisière russe Kh-101, armé. Personne n’a été blessé. Helsinki a convoqué l’ambassadeur de Russie.\nSelon les garde-frontières, l’engin est entré depuis la Russie et a volé environ 35 minutes dans l’espace aérien finlandais. Des contrôleurs aériens de Saint-Pétersbourg avaient prévenu la Finlande de son approche. Stubb dit que rien n’indique un tir volontaire et que le pays ne fait pas face à une menace militaire directe. Le Kremlin attend l’enquête pour commenter.\nSi c’est confirmé, ce serait le premier missile de croisière russe intercepté dans la région nordique et balte depuis 2022. La Finlande, entrée dans l’OTAN en 2023, partage 1 340 km de frontière avec la Russie.",
+   "r": "La Finlande a abattu le 23 décembre un engin qu’elle juge très probablement être un missile russe Kh-101, sans y voir à ce stade un tir délibéré.",
+   "m": "Une balle perdue d’une guerre voisine, tombée chez un membre de l’OTAN.",
+   "p": "« Très probablement » n’est pas « prouvé » : l’analyse des débris est en cours. On ne sait pas pourquoi le missile a dévié (panne, brouillage, erreur de trajectoire). Deux lectures coexistent : accident lié à la guerre en Ukraine, ou test des défenses de l’OTAN. Rien ne tranche encore.",
+   "q": "Pourquoi la Finlande ne parle-t-elle pas d’attaque après avoir abattu un missile russe ?",
+   "a": "Parce que rien n’indique un tir volontaire : des contrôleurs russes ont même prévenu de l’approche de l’engin. Helsinki demande des explications et attend l’enquête.",
+   "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "s": "Al Jazeera, 25 décembre 2026",
+   "v": {
+    "type": "time",
+    "title": "Trois jours, de l’interception à la protestation",
+    "data": [
+     [
+      "23 déc.",
+      "Un engin venu de Russie est abattu au centre de la Finlande"
+     ],
+     [
+      "24 déc.",
+      "Le Kremlin dit attendre l’enquête avant de commenter"
+     ],
+     [
+      "25 déc.",
+      "Stubb : « très probablement » un Kh-101 ; ambassadeur russe convoqué"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Tech",
+   "t": "Pays-Bas : un juge suspend la vente des lunettes à caméra de Meta",
+   "n": "100 000 € par jour d’astreinte dès le 18 janvier 2027",
+   "x": "Le 24 décembre, le juge des référés du tribunal d’Amsterdam a interdit à Meta de proposer ses lunettes à caméra (marques Ray-Ban, Oakley et Meta) aux Pays-Bas, avec effet immédiat. Il lui interdit aussi de traiter les images et les sons de personnes situées dans le pays, y compris pour entraîner ses IA, tant qu’une base légale valable au sens du RGPD n’est pas établie.\nLe raisonnement : la monture est discrète et le voyant d’enregistrement trop peu visible. Vendre un tel objet pour un usage quotidien mène de façon prévisible à des atteintes massives à la vie privée des passants, qui ne peuvent pas tous consentir. Le fabricant porte donc sa propre responsabilité, en plus de celle de l’utilisateur. Les demandes visant le lunetier Luxottica sont rejetées.\nMeta fera appel, mais la décision s’applique en attendant. Ceux qui possèdent déjà ces lunettes peuvent les garder.",
+   "r": "Un juge néerlandais tient Meta responsable de la conception de ses lunettes à caméra, pas seulement ceux qui les portent, et en suspend la vente.",
+   "m": "Vendre une caméra déguisée en lunettes, c’est répondre aussi de ce qu’elle filme.",
+   "p": "C’est une décision provisoire, en urgence, limitée aux Pays-Bas : un appel ou un procès au fond peut la renverser. Meta répond qu’un voyant signale l’enregistrement, que l’abus relève de l’utilisateur et que c’est au législateur de fixer les règles. À suivre : d’autres pays de l’UE suivront-ils ?",
+   "q": "Quelle idée nouvelle porte la décision néerlandaise sur les lunettes de Meta ?",
+   "a": "Le fabricant répond lui-même d’un objet conçu pour filmer discrètement : les atteintes à la vie privée sont prévisibles, et les passants ne peuvent pas consentir.",
+   "u": "https://www.linformatique.org/pays-bas-justice-interdit-vente-lunettes-meta",
+   "s": "L’Informatique, 25 décembre 2026",
+   "v": {
+    "type": "time",
+    "title": "Le calendrier de la décision d’Amsterdam",
+    "data": [
+     [
+      "26 nov.",
+      "Audience en référé à la demande de deux fondations et d’une association"
+     ],
+     [
+      "24 déc.",
+      "Vente interdite aux Pays-Bas, avec effet immédiat"
+     ],
+     [
+      "17 janv.",
+      "Date limite pour confirmer par écrit la mise en conformité"
+     ],
+     [
+      "18 janv.",
+      "Astreinte de 100 000 € par jour, plafonnée à 10 M€ par volet"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Notion du jour",
+   "t": "La hiérarchie des normes : pourquoi un arrêté ne peut pas contredire une loi",
+   "x": "En droit, les règles ne se valent pas toutes : elles sont rangées en étages, et chaque texte doit respecter ceux du dessus. En France, on trouve en haut la Constitution et les traités (dont le droit de l’Union européenne), puis les lois votées par le Parlement, puis les règlements : décrets, et enfin arrêtés des ministres, préfets ou maires.\nPlus on descend, plus le texte est précis et facile à modifier. La loi pose le principe, le décret fixe les exigences, l’arrêté donne le détail technique. Un juge peut écarter ou annuler un texte qui contredit un texte supérieur.\nExemple concret : la RE2020. Le décret du 29 juillet 2021 fixe cinq exigences de résultat (besoin du bâti, énergie primaire, carbone, confort d’été). L’arrêté du 4 août 2021 approuve la méthode de calcul : environ 1 800 pages. Changer un seuil dans l’arrêté ne demande pas de vote au Parlement.",
+   "r": "Les règles de droit sont empilées : Constitution et traités, puis lois, décrets, arrêtés ; chaque étage doit respecter ceux du dessus.",
+   "m": "Des poupées russes : l’arrêté tient dans le décret, le décret dans la loi, la loi dans la Constitution.",
+   "p": "Le sommet est disputé. Les cours européennes font primer les traités sur toute règle nationale, Constitution comprise ; les juges français placent la Constitution au sommet de l’ordre interne. En pratique, on révise la Constitution avant de ratifier un traité qui la contredit.",
+   "q": "Devant un décret et un arrêté sur le même sujet, lequel l’emporte, et pourquoi ?",
+   "a": "Le décret : il est plus haut dans la hiérarchie des normes. L’arrêté ne peut que le préciser, pas le contredire, sinon un juge peut l’annuler.",
+   "u": "https://www.vie-publique.fr/fiches/19550-la-place-de-la-constitution-dans-la-hierarchie-des-normes-juridiques",
+   "s": "Vie-publique.fr, fiche sur la hiérarchie des normes",
+   "v": {
+    "type": "steps",
+    "title": "Du plus haut au plus précis",
+    "data": [
+     "Constitution, traités et droit de l’Union européenne",
+     "Lois votées par le Parlement",
+     "Décrets (président, Premier ministre)",
+     "Arrêtés (ministres, préfets, maires)"
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Le saviez-vous",
+   "t": "26 décembre 1898 : le radium est annoncé avant d’avoir été isolé",
+   "n": "900 fois plus actif que l’uranium (note de 1898)",
+   "x": "Le 26 décembre 1898, une note signée Pierre Curie, Marie Curie et Gustave Bémont est présentée à l’Académie des sciences. Elle annonce un nouvel élément, baptisé radium. Or personne ne l’a encore vu ni pesé : les auteurs écrivent eux-mêmes qu’ils sont arrêtés par le manque de matière.\nLeur preuve est indirecte. En traitant des résidus de pechblende, un minerai d’uranium, ils obtiennent un chlorure 60 fois plus actif que l’uranium métallique. À chaque nouvelle séparation, l’activité se concentre dans la même fraction : jusqu’à 900 fois celle de l’uranium. Quelque chose d’inconnu s’y cache donc, en quantité infime.\nC’est un des premiers éléments découverts par son rayonnement plutôt que par la chimie classique. Le carnet de laboratoire de 1898 est encore radioactif aujourd’hui : il est conservé dans une boîte en plomb.",
+   "r": "Le radium a été annoncé le 26 décembre 1898 sur la seule foi de son rayonnement, 900 fois celui de l’uranium, avant d’être isolé.",
+   "m": "Suivre une odeur de plus en plus forte dans une maison, sans jamais voir ce qui la produit.",
+   "p": "Annoncer un élément qu’on n’a pas isolé était risqué. Ce qui rend la preuve solide : une grandeur mesurable (l’activité) qui augmente à chaque purification, et que d’autres peuvent refaire. C’est un bon modèle de preuve indirecte, à distinguer d’une simple affirmation.",
+   "q": "Sur quelle preuve les Curie ont-ils annoncé le radium en 1898, sans l’avoir isolé ?",
+   "a": "Sur son rayonnement : à chaque séparation chimique, l’activité se concentrait dans la même fraction, jusqu’à 900 fois celle de l’uranium.",
+   "u": "https://history.aip.org/exhibits/curie/discover.htm",
+   "s": "American Institute of Physics, note de 1898 traduite",
+   "v": {
+    "type": "bar",
+    "title": "Activité mesurée, en multiples de celle de l’uranium métallique",
+    "unit": "×",
+    "data": [
+     [
+      "Uranium métallique",
+      1
+     ],
+     [
+      "Premier chlorure obtenu",
+      60
+     ],
+     [
+      "Après séparations répétées",
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "c": "esprit",
+   "w": "actu",
+   "g": "Esprit critique",
+   "t": "Le rasoir de Hanlon : avant de conclure à la malveillance, tester l’erreur",
+   "x": "Le rasoir de Hanlon tient en une phrase : n’attribue pas à la malveillance ce que l’erreur ou la maladresse suffit à expliquer. La formule apparaît en 1980 dans un recueil de « lois de Murphy » ; son nom imite le rasoir d’Occam. Ce n’est pas une loi, c’est un ordre de travail : examiner d’abord l’hypothèse banale.\nPourquoi ? Parce que nous voyons spontanément une intention derrière ce qui nous nuit. Le 15 novembre 2022, un missile tue deux personnes à Przewodów, en Pologne. Le soir même, le président ukrainien accuse la Russie. En septembre 2023, le parquet polonais conclut à un missile antiaérien ukrainien S-300 devenu incontrôlable, tiré pour intercepter un missile russe.\nL’actualité offre un cas d’école : après le missile abattu en Finlande, Helsinki dit que rien n’indique un tir volontaire, et attend l’enquête avant de qualifier l’acte.",
+   "r": "Devant un événement qui nuit, commence par tester l’accident ou l’erreur : l’intention hostile demande des preuves en plus.",
+   "m": "Le collègue qui n’a pas répondu à ton mail l’a plus souvent raté qu’ignoré exprès.",
+   "p": "Le rasoir fixe un point de départ, pas une conclusion. La malveillance existe, et un acteur habile peut se cacher derrière « l’accident ». La bonne question : quel indice distinguerait les deux hypothèses ? Tant qu’il manque, on suspend son jugement, sans accuser ni blanchir.",
+   "q": "Que demande le rasoir de Hanlon face à un événement qui semble hostile ?",
+   "a": "D’examiner d’abord l’explication par l’erreur ou l’accident, et de n’admettre l’intention de nuire que si des indices précis la soutiennent.",
+   "u": "https://en.wikipedia.org/wiki/Hanlon%27s_razor",
+   "s": "Wikipédia (en), Hanlon’s razor et Przewodów 2022",
+   "v": {
+    "type": "time",
+    "title": "Przewodów : dix mois entre l’accusation et la conclusion",
+    "data": [
+     [
+      "15 nov. 2022",
+      "Un missile tue deux personnes en Pologne, près de l’Ukraine"
+     ],
+     [
+      "Le soir même",
+      "Le président ukrainien accuse la Russie"
+     ],
+     [
+      "26 sept. 2023",
+      "Le parquet polonais conclut à un missile ukrainien S-300 égaré"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "t": "Fonctions fenêtrées SQL : calculer sur les lignes voisines sans perdre le détail",
+   "x": "Une fonction fenêtrée calcule une valeur à partir d’un ensemble de lignes liées à la ligne courante, sans les fusionner. C’est la différence avec GROUP BY : un agrégat classique rend une ligne par groupe, une fonction fenêtrée rend une ligne par ligne d’entrée. Dans OVER, PARTITION BY découpe les données en paquets, ORDER BY les ordonne.\nExemple : une table de relevés (compteur, horodatage, index en kWh), où l’index est cumulé. La consommation de chaque pas de temps est index moins LAG(index) OVER (PARTITION BY compteur ORDER BY horodatage) : LAG lit la ligne précédente du même compteur. Avec AVG(puissance) OVER (... ROWS BETWEEN 5 PRECEDING AND CURRENT ROW), on lisse la courbe par une moyenne glissante sur six pas.\nPiège : ces fonctions s’exécutent après WHERE et GROUP BY. Pour filtrer sur leur résultat (par exemple les sauts d’index négatifs), il faut une sous-requête.",
+   "r": "OVER (PARTITION BY … ORDER BY …) calcule sur les lignes voisines en gardant chaque ligne : différences, cumuls et moyennes glissantes.",
+   "m": "Une fenêtre qui glisse le long de la courbe de charge : on regarde les voisins sans rien tasser.",
+   "p": "Sans ORDER BY dans OVER, la fenêtre couvre tout le paquet ; avec, elle s’arrête par défaut à la ligne courante : même fonction, résultat différent. Et LAG suppose des pas réguliers : un relevé manquant fausse la différence. Vérifie donc l’écart de temps entre deux lignes avant de faire confiance au calcul.",
+   "q": "Quelle différence entre AVG avec GROUP BY et AVG avec OVER ?",
+   "a": "GROUP BY fusionne les lignes : une ligne par groupe. OVER garde chaque ligne et lui ajoute la moyenne calculée sur sa fenêtre de lignes voisines.",
+   "u": "https://www.postgresql.org/docs/18/tutorial-window.html",
+   "s": "Documentation PostgreSQL 18, Window Functions",
+   "v": {
+    "type": "vs",
+    "title": "Agrégat classique ou fonction fenêtrée",
+    "a": {
+     "t": "GROUP BY",
+     "l": [
+      "Une ligne par groupe",
+      "Le détail des relevés disparaît",
+      "Ex. : consommation totale par compteur",
+      "Filtrable avec HAVING"
+     ]
+    },
+    "b": {
+     "t": "OVER (…)",
+     "l": [
+      "Une ligne par ligne d’entrée",
+      "Chaque relevé reste visible",
+      "Ex. : écart avec le relevé précédent",
+      "Filtrable via une sous-requête"
+     ]
+    }
+   }
+  }
+ ]
+}
