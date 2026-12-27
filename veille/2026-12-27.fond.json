@@ -412,6 +412,379 @@
    "q": "Quel exemple Paul David a-t-il utilisé en 1985 pour illustrer la dépendance au sentier ?",
    "a": "Le clavier QWERTY : adopté tôt, il est resté la norme par effet d’entraînement. Ses critiques contestent toutefois qu’il soit nettement inférieur à ses concurrents.",
    "u": "https://eh.net/encyclopedia/path-dependence/"
+  },
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Fiche",
+   "h": "batiment",
+   "t": "L'aménagement urbain en France : qui décide, avec quels outils, pour quelle transition",
+   "r": "Les règles d'urbanisme se fixent au plus près du terrain (PLU, SCoT), mais sous des lois nationales qui imposent mixité sociale, sobriété foncière et baisse des émissions.",
+   "n": "40 % d'énergie fossile visée en 2030 (60 % en 2023)",
+   "x": "## De quoi parle-t-on\nL'aménagement urbain regroupe tout ce que la puissance publique fait pour organiser l'évolution d'un territoire : où l'on construit, quoi (logements, bureaux, équipements), comment on circule, ce qu'on protège (terres agricoles, forêts, zones inondables) et comment on chauffe et éclaire la ville. En France, ce pouvoir est très décentralisé depuis les lois de 1982-1983 : ce sont les communes et surtout les intercommunalités qui écrivent les règles, dans un cadre fixé par la loi.\n\n## Les grandes lois à connaître\n- Loi SRU (2000) : impose aux communes de plus de 3 500 habitants (1 500 en Île-de-France) situées dans une grande agglomération un taux minimal de logements sociaux, 20 ou 25 % selon les territoires, avec des pénalités pour les communes en retard.\n- Lois Grenelle (2009-2010) : font entrer l'énergie, le climat et la biodiversité dans les documents d'urbanisme.\n- Loi ALUR (2014) : pousse au plan local d'urbanisme intercommunal et durcit la lutte contre l'étalement.\n- Loi de transition énergétique (2015) : fixe des cibles nationales, dont 40 % d'électricité renouvelable en 2030 et une consommation d'énergie finale divisée par deux en 2050 par rapport à 2012.\n- Loi Climat et résilience (2021) : crée l'objectif « zéro artificialisation nette » en 2050, avec une première étape de division par deux de la consommation d'espaces naturels sur 2021-2031 par rapport à la décennie précédente.\n\n[schéma 1]\n\n## Les documents, du plus large au plus précis\n- Le SRADDET, à l'échelle de la région, fixe les grandes orientations (climat, transports, foncier).\n- Le SCoT (schéma de cohérence territoriale) organise un bassin de vie sur 15 à 20 ans : où densifier, où protéger, comment relier habitat, emploi et transports.\n- Le PLU ou PLUi (plan local d'urbanisme, intercommunal) est le document opposable : il dit, parcelle par parcelle, ce qu'on a le droit de construire. C'est lui qui instruit un permis de construire.\n- Le PCAET (plan climat-air-énergie territorial) est obligatoire pour les intercommunalités de plus de 20 000 habitants. Il comprend un diagnostic (consommations, émissions, polluants, vulnérabilités), une stratégie chiffrée, un programme d'actions et un dispositif de suivi, avec une évaluation à mi-parcours et une révision tous les six ans.\nPoint clé souvent mal compris : le PCAET ne crée pas de règle de construction ; il doit être pris en compte par le PLU, qui seul s'impose aux projets.\n\n## Qui paie la transition locale\n- Les collectivités sur leurs ressources propres (taxe foncière, dotations de l'État). La taxe d'habitation sur les résidences principales a disparu en 2023, ce qui a rendu les communes plus dépendantes des dotations et de la taxe foncière.\n- L'État et ses agences : ADEME (études, chaleur renouvelable via le Fonds chaleur), ANRU (renouvellement des quartiers prioritaires), Fonds vert (créé en 2023, dont l'enveloppe a été réduite dans les budgets suivants).\n- L'Union européenne (FEDER, programmes de recherche) et la Banque des territoires de la Caisse des dépôts (prêts de long terme).\n- Les opérateurs privés, par concession ou tiers-financement : un réseau de chaleur ou une centrale solaire sur des toits publics, financés puis exploités par une entreprise.\n\n## Le cap énergétique national\nLa troisième programmation pluriannuelle de l'énergie (PPE3), adoptée par décret le 12 février 2026, fixe la trajectoire 2026-2035. Son objectif central : faire passer la part des énergies fossiles dans la consommation finale de 60 % en 2023 à 40 % en 2030, puis 30 % en 2035, en électrifiant les usages (bâtiments, transports, industrie) et en s'appuyant à la fois sur le nucléaire et les renouvelables, avec par exemple 48 GW de solaire visés en 2030. Le choix d'un décret sans loi préalable est contesté, et des recours ont été annoncés.\n\n[schéma 2]\n\n## Les limites\n- Un millefeuille : région, département, intercommunalité, commune, État et agences interviennent sur un même projet, ce qui allonge les délais.\n- Des moyens inégaux : une métropole a des équipes d'ingénieurs ; une petite intercommunalité rurale, parfois une seule personne pour tout le PCAET.\n- L'acceptabilité : éolien, densification, réseaux de chaleur ou nouvelles lignes de transport suscitent des oppositions locales.\n- Le zéro artificialisation nette est disputé : des élus, surtout ruraux, le jugent trop rigide pour leur développement, quand des écologues et urbanistes rappellent que les sols artificialisés ne reviennent presque jamais à la nature. Le Parlement en a assoupli les modalités à plusieurs reprises.\n- L'écart entre objectifs et réalisations : beaucoup de PCAET affichent des ambitions sans budget ni indicateurs suivis.\n\n## À raconter\nUn PLU peut interdire une maison, jamais un PCAET : le plan climat donne le cap, mais c'est le plan d'urbanisme qui tient le crayon. C'est pour cela qu'un bon PCAET se mesure à ce qu'il a changé dans le PLU.\n\n## En une phrase simple\nL'État écrit les grandes règles du jeu, l'intercommunalité dessine le plateau (où bâtir, où protéger, comment se chauffer), et l'argent vient d'un patchwork de budgets locaux, d'aides nationales et européennes.",
+   "vv": [
+    {
+     "type": "time",
+     "title": "Cinq lois qui ont façonné l'urbanisme",
+     "data": [
+      [
+       "2000",
+       "SRU : logements sociaux"
+      ],
+      [
+       "2010",
+       "Grenelle II : climat dans les plans"
+      ],
+      [
+       "2014",
+       "ALUR : PLU intercommunal"
+      ],
+      [
+       "2015",
+       "Transition énergétique"
+      ],
+      [
+       "2021",
+       "Climat et résilience : ZAN"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Part des énergies fossiles dans la consommation finale (PPE3)",
+     "unit": "%",
+     "data": [
+      [
+       "2023",
+       60
+      ],
+      [
+       "2030",
+       40
+      ],
+      [
+       "2035",
+       30
+      ]
+     ]
+    }
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Du plus large au plus précis",
+    "data": [
+     "Région : SRADDET",
+     "Bassin de vie : SCoT",
+     "Intercommunalité : PCAET (cap climat)",
+     "Commune ou interco : PLU(i), opposable",
+     "Projet : permis de construire"
+    ]
+   },
+   "m": "Le PCAET est la boussole, le PLU est la carte : on ne construit qu'avec la carte.",
+   "p": "Le zéro artificialisation nette et la PPE3 tiendront-ils face aux alternances politiques et aux contentieux ? Les cibles nationales changent plus vite que les documents locaux, révisés tous les six à dix ans.",
+   "q": "Quel document d'urbanisme est opposable à un permis de construire : le PCAET ou le PLU ?",
+   "a": "Le PLU (ou PLUi). Le PCAET fixe une stratégie climat-énergie que le PLU doit prendre en compte.",
+   "u": "https://www.info.gouv.fr/actualite/ppe-3-la-nouvelle-feuille-de-route-energetique-de-la-france",
+   "s": "Gouvernement, PPE3, février 2026",
+   "l": [
+    [
+     "Connaissance des énergies : loi de transition énergétique",
+     "https://www.connaissancedesenergies.org/node/62009"
+    ],
+    [
+     "Connaissance des énergies : ce que contient la PPE3",
+     "https://www.connaissancedesenergies.org/ppe-3-ce-que-contient-la-feuille-de-route-tant-attendue"
+    ],
+    [
+     "Maire-info : PPE3 publiée",
+     "https://www.maire-info.com/%C3%89nergie/la-programmation-pluriannuelle-de-l'energie-enfin-publiee-le-soutien-aux-energies-renouvelables-maintenu-article-30480"
+    ],
+    [
+     "Seban Avocats : la PPE3 par décret",
+     "https://www.seban-associes.avocat.fr/la-feuille-de-route-energetique-nationale-2026-2035-enfin-devoilee-publication-de-la-troisieme-programmation-pluriannuelle-de-lenergie/"
+    ]
+   ]
+  },
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Fiche",
+   "h": "monde",
+   "t": "Le conflit israélo-palestinien : repères historiques et situation fin 2026",
+   "r": "Deux peuples revendiquent la même terre depuis plus d'un siècle ; fin 2026, Gaza est sous un cessez-le-feu fragile et Israël a changé de Premier ministre.",
+   "n": "Cessez-le-feu à Gaza depuis le 10 octobre 2025",
+   "x": "## De quoi parle-t-on\nLe conflit oppose deux mouvements nationaux sur un même territoire, entre la Méditerranée et le Jourdain : le sionisme, qui a abouti à la création d'Israël en 1948, et le nationalisme palestinien, qui réclame un État. Il mêle des questions de terre, de sécurité, de réfugiés, de lieux saints (Jérusalem) et de reconnaissance mutuelle.\n\n## Les repères historiques\n- 1947 : l'ONU vote un plan de partage de la Palestine mandataire en deux États. Il est accepté par les dirigeants juifs, rejeté par les États arabes et les représentants palestiniens.\n- 1948 : création d'Israël et première guerre israélo-arabe. Environ 700 000 Palestiniens fuient ou sont expulsés : c'est la Nakba (« catastrophe »), à l'origine de la question des réfugiés.\n- 1967 : guerre des Six Jours. Israël prend la Cisjordanie et Jérusalem-Est à la Jordanie, Gaza et le Sinaï à l'Égypte, le Golan à la Syrie. Commencent l'occupation et la colonisation, que l'essentiel de la communauté internationale juge contraires au droit international, ce que conteste Israël.\n- 1987 et 2000 : première et seconde intifadas (soulèvements palestiniens), la seconde marquée par des attentats-suicides et une forte répression.\n- 1993-1995 : accords d'Oslo. Reconnaissance mutuelle entre Israël et l'OLP, création de l'Autorité palestinienne, promesse d'un statut final qui n'arrivera jamais.\n- 2005-2007 : Israël se retire de Gaza ; le Hamas, qui refuse de reconnaître Israël, gagne les élections de 2006 puis prend le contrôle de Gaza en 2007. Israël et l'Égypte imposent un blocus.\n- 7 octobre 2023 : attaque du Hamas en Israël, environ 1 200 morts et 251 otages. Israël lance une guerre à Gaza d'une ampleur inédite : des dizaines de milliers de morts selon le ministère de la Santé de Gaza, une population presque entièrement déplacée, des destructions massives et une crise humanitaire grave.\n\n[schéma 1]\n\n## Où en est-on fin 2026\n- Un cessez-le-feu est en vigueur à Gaza depuis le 10 octobre 2025, dans le cadre du plan américain en vingt points. Sa première phase a permis la libération de tous les otages vivants et le retour de dépouilles, contre la libération de prisonniers palestiniens.\n- En janvier 2026, Washington a annoncé le passage à une deuxième phase : une administration palestinienne technocratique transitoire (le Comité national pour l'administration de Gaza), la démilitarisation et la reconstruction. Fin juillet 2026, un accord sur cette phase a lié le désarmement du Hamas à un retrait israélien progressif et au déploiement d'une force internationale.\n- Sur le terrain, en décembre 2026, de larges zones de Gaza restent sous contrôle de l'armée israélienne, autour d'une « ligne jaune » ; frappes et tirs continuent près de cette ligne, et la population vit dans des abris de fortune, exposée au froid et aux pluies.\n- En Israël, les élections du 27 octobre 2026 ont mis fin à l'ère Netanyahou : l'ancien chef d'état-major Gadi Eisenkot est devenu Premier ministre le 10 décembre, à la tête d'une coalition fragile qui a obtenu la confiance de la Knesset par 58 voix contre 50.\n\n[schéma 2]\n\n## Le débat\n- Pour une partie des Israéliens et leurs soutiens, la priorité est la sécurité : désarmer le Hamas, empêcher un nouveau 7 octobre, et ne pas créer d'État palestinien tant que ses dirigeants ne renoncent pas à la violence.\n- Pour les Palestiniens et leurs soutiens, rien ne sera stable sans la fin de l'occupation et de la colonisation, un État viable avec Jérusalem-Est pour capitale et une solution pour les réfugiés ; ils dénoncent un nombre de victimes civiles et des destructions qu'ils jugent disproportionnés.\n- Sur la guerre à Gaza, la Cour internationale de justice examine une requête pour génocide déposée par l'Afrique du Sud, et la Cour pénale internationale a émis des mandats d'arrêt visant des dirigeants israéliens et du Hamas. Israël rejette ces procédures, qu'il juge politiques.\n- La « solution à deux États » reste la référence de l'ONU et de l'Union européenne ; plusieurs pays européens, dont la France, ont reconnu l'État de Palestine en 2025. Mais la colonisation en Cisjordanie et la défiance mutuelle rendent sa mise en œuvre plus difficile que jamais.\n\n## Et demain ?\nTrois questions décideront de la suite : le désarmement effectif du Hamas et le retrait israélien de Gaza, qui donnera le pouvoir à Gaza (Autorité palestinienne réformée, technocrates, force internationale), et la politique du nouveau gouvernement israélien en Cisjordanie.\n\n## À raconter\nLes accords d'Oslo devaient aboutir à un statut final en cinq ans, donc vers 1999. Plus de vingt-cinq ans plus tard, les questions décisives (frontières, Jérusalem, réfugiés, colonies) n'ont toujours pas été tranchées.\n\n## En une phrase simple\nDeux peuples, une terre, et des décennies d'occasions manquées : chaque camp vit l'autre comme une menace existentielle, ce qui rend chaque compromis politiquement coûteux.",
+   "v": {
+    "type": "time",
+    "title": "Cinq dates clés",
+    "data": [
+     [
+      "1948",
+      "Création d'Israël, exode palestinien"
+     ],
+     [
+      "1967",
+      "Occupation de Cisjordanie et Gaza"
+     ],
+     [
+      "1993",
+      "Accords d'Oslo"
+     ],
+     [
+      "2007",
+      "Le Hamas prend Gaza"
+     ],
+     [
+      "7 oct. 2023",
+      "Attaque du Hamas, guerre à Gaza"
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "time",
+     "title": "Depuis le cessez-le-feu",
+     "data": [
+      [
+       "10 oct. 2025",
+       "Cessez-le-feu, phase 1"
+      ],
+      [
+       "janv. 2026",
+       "Annonce de la phase 2"
+      ],
+      [
+       "juil. 2026",
+       "Accord désarmement contre retrait"
+      ],
+      [
+       "déc. 2026",
+       "Eisenkot Premier ministre"
+      ]
+     ]
+    },
+    {
+     "type": "vs",
+     "title": "Deux lectures de la sécurité",
+     "a": {
+      "t": "Priorité israélienne",
+      "l": [
+       "Désarmer le Hamas",
+       "Contrôler les frontières",
+       "Pas d'État sans garanties",
+       "Empêcher un nouveau 7 octobre"
+      ]
+     },
+     "b": {
+      "t": "Priorité palestinienne",
+      "l": [
+       "Fin de l'occupation",
+       "Arrêt de la colonisation",
+       "Un État viable",
+       "Une solution pour les réfugiés"
+      ]
+     }
+    }
+   ],
+   "m": "Oslo promettait une réponse en cinq ans ; trente ans après, les quatre grandes questions attendent toujours.",
+   "p": "Les chiffres de victimes à Gaza viennent du ministère de la Santé local, contrôlé par le Hamas ; plusieurs études les jugent globalement fiables, Israël les conteste. Sur ce conflit, vérifier la source de chaque chiffre est indispensable.",
+   "q": "Quels sont les quatre grands sujets du « statut final » jamais réglés depuis Oslo ?",
+   "a": "Les frontières, Jérusalem, les réfugiés palestiniens et les colonies israéliennes.",
+   "u": "https://www.parismatch.be/actualites/monde/2026/12/11/gadi-eisenkot-devient-premier-ministre-disrael-et-met-fin-a-lere-netanyahu-RT5OSEBR4FBMNFRXVLI363VFIY/",
+   "s": "Paris Match Belgique (AFP), 11 décembre 2026",
+   "l": [
+    [
+     "Times of Israel : lancement de la phase 2",
+     "https://fr.timesofisrael.com/les-etats-unis-lancent-la-phase-2-du-plan-pour-gaza-le-comite-technocratique-palestinien-est-devoile/"
+    ],
+    [
+     "Le360 : accord sur la deuxième phase (juillet 2026)",
+     "https://fr.le360.ma/monde/gaza-le-hamas-annonce-un-accord-sur-la-deuxieme-phase-de-la-treve-avec-israel_NPPWWBD4XNCVBKZDPSG5CDBNSE/"
+    ],
+    [
+     "Al-Quds : Gaza en décembre 2026",
+     "https://alquds.com/en/posts/529624"
+    ],
+    [
+     "Euronews : Eisenkot forme un gouvernement",
+     "https://fr.euronews.com/2026/12/07/israel-gadi-eisenkot-dit-pouvoir-former-un-gouvernement-minoritaire-pour-remplacer-netanya"
+    ]
+   ]
+  },
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Fiche",
+   "h": "monde",
+   "t": "La guerre en Ukraine : origines, front et négociations fin 2026",
+   "r": "Près de cinq ans après l'invasion de 2022, la Russie contrôle environ un cinquième de l'Ukraine, le front bouge peu et les négociations butent sur le Donbass.",
+   "n": "Environ 19 % du territoire ukrainien sous contrôle russe (2026)",
+   "x": "## De quoi parle-t-on\nDepuis le 24 février 2022, la Russie mène une invasion à grande échelle de l'Ukraine, le plus grand conflit armé en Europe depuis 1945. Pour Kyiv et ses alliés, c'est une guerre de conquête contre un État souverain ; Moscou la présente comme une réponse à l'élargissement de l'OTAN et à la protection des russophones, des justifications rejetées par l'Assemblée générale de l'ONU, qui a condamné l'agression.\n\n## Les repères\n- 1991 : l'Ukraine devient indépendante à la dissolution de l'URSS ; en 1994, elle remet à la Russie l'arsenal nucléaire soviétique présent sur son sol contre des garanties de sécurité (mémorandum de Budapest).\n- 2014 : révolution de Maïdan, puis annexion de la Crimée par la Russie et guerre dans le Donbass avec des séparatistes soutenus par Moscou. Les accords de Minsk n'arrêtent pas les combats.\n- 2022 : invasion générale. L'offensive sur Kyiv échoue ; l'Ukraine reprend les régions de Kharkiv et de Kherson à l'automne. La Russie annexe, sans reconnaissance internationale, quatre régions qu'elle ne contrôle pas entièrement.\n- 2023-2025 : contre-offensive ukrainienne sans percée, puis guerre d'usure : la Russie avance lentement dans le Donbass au prix de pertes très lourdes, les drones transforment le champ de bataille.\n\n[schéma 1]\n\n## Le front fin 2026\n- Selon des cartes pro-ukrainiennes reprises par Reuters, la Russie contrôle un peu plus de 19 % du territoire ukrainien, Crimée comprise, et sa progression a nettement ralenti en 2026.\n- La guerre est devenue une guerre de drones : de part et d'autre, plusieurs centaines peuvent être lancés en une seule nuit, contre les positions, les infrastructures énergétiques et les villes.\n- Les deux armées manquent d'infanterie pour exploiter une percée ; la Russie avance surtout par infiltrations, l'Ukraine frappe les lignes de ravitaillement russes.\n\n[schéma 2]\n\n## Les négociations\n- Depuis fin 2025, les États-Unis portent un plan de paix, négocié par les émissaires Steve Witkoff et Jared Kushner avec Kyiv, Moscou et les Européens.\n- Des rencontres trilatérales Russie, États-Unis et Ukraine ont eu lieu à Abou Dhabi, en janvier puis les 10 et 11 novembre 2026. La dernière a produit un grand échange de prisonniers, mais aucun progrès sur un cessez-le-feu, les territoires ou les garanties de sécurité.\n- Le 7 décembre 2026, le Kremlin a indiqué qu'aucune nouvelle session n'était prévue avant la fin de l'année.\n- Le point de blocage principal : Moscou exige le retrait ukrainien de tout le Donbass ; Kyiv propose un cessez-le-feu sur la ligne de front actuelle avant de négocier, et réclame des garanties de sécurité solides. Côté européen, l'Union a décidé fin 2025 de financer l'effort ukrainien pendant au moins deux ans par un emprunt commun de 90 milliards d'euros.\n\n## Le débat\n- Les partisans d'un accord rapide, y compris en cédant des territoires, mettent en avant le coût humain et le risque d'épuisement de l'Ukraine et de ses soutiens.\n- Leurs opposants estiment qu'une paix qui récompense la conquête encouragerait de nouvelles agressions, et que sans garanties crédibles, un cessez-le-feu ne servirait qu'à préparer la prochaine offensive russe.\n- Le rôle des États-Unis divise : pression utile pour sortir de l'impasse pour les uns, risque d'accord imposé à Kyiv et aux Européens pour les autres.\n\n## Et demain ?\nLes signaux à suivre : la reprise ou non des pourparlers en 2027, la tenue du soutien financier et militaire européen et américain, l'économie de guerre russe sous sanctions, et la capacité ukrainienne à mobiliser et à produire ses propres armes, notamment ses drones.\n\n## À raconter\nEn 1994, l'Ukraine possédait sur son sol le troisième arsenal nucléaire du monde, hérité de l'URSS. Elle l'a cédé contre des garanties de sécurité signées notamment par la Russie : ce mémorandum de Budapest est souvent cité comme la grande leçon de la guerre.\n\n## En une phrase simple\nUn pays voisin a envahi l'Ukraine, la guerre s'est enlisée comme un bras de fer où personne ne recule, et toute la négociation revient à savoir qui garde quels territoires et qui garantira la paix.",
+   "v": {
+    "type": "part",
+    "title": "Territoire ukrainien sous contrôle russe",
+    "value": 19,
+    "total": 100,
+    "label": "% du territoire, Crimée comprise (cartes pro-ukrainiennes, 2026)"
+   },
+   "vv": [
+    {
+     "type": "time",
+     "title": "De l'indépendance à la guerre d'usure",
+     "data": [
+      [
+       "1991",
+       "Indépendance de l'Ukraine"
+      ],
+      [
+       "2014",
+       "Annexion de la Crimée, guerre du Donbass"
+      ],
+      [
+       "févr. 2022",
+       "Invasion à grande échelle"
+      ],
+      [
+       "2023-2026",
+       "Guerre d'usure et de drones"
+      ]
+     ]
+    },
+    {
+     "type": "vs",
+     "title": "Ce que chaque camp met sur la table",
+     "a": {
+      "t": "Russie",
+      "l": [
+       "Retrait ukrainien du Donbass",
+       "Pas d'Ukraine dans l'OTAN",
+       "Reconnaissance des annexions",
+       "Levée des sanctions"
+      ]
+     },
+     "b": {
+      "t": "Ukraine",
+      "l": [
+       "Cessez-le-feu sur la ligne actuelle",
+       "Garanties de sécurité solides",
+       "Pas de cession reconnue en droit",
+       "Adhésion à l'Union européenne"
+      ]
+     }
+    }
+   ],
+   "m": "Un bras de fer où la corde ne bouge plus que de quelques mètres, mais où chacun tire de toutes ses forces.",
+   "p": "Les cartes du front et les pertes sont contestées : chaque camp publie ses chiffres, et les estimations indépendantes restent partielles. Les positions de négociation évoluent aussi d'une semaine à l'autre.",
+   "q": "Quel est le principal point de blocage des négociations fin 2026 ?",
+   "a": "Le Donbass : la Russie exige le retrait ukrainien de toute la région, l'Ukraine veut un cessez-le-feu sur la ligne de front actuelle.",
+   "u": "https://www.lapresse.tn/2026/12/08/russie-pas-de-pourparlers-avec-les-etats-unis-et-lukraine-dici-a-la-fin-de-lannee/",
+   "s": "La Presse, 8 décembre 2026",
+   "l": [
+    [
+     "AAP/Reuters : la Russie a pris 1 700 km² en 2026",
+     "https://aapnews.aap.com.au/news/russia-has-taken-1700-square-km-of-ukraine-in-2026"
+    ],
+    [
+     "Le Grand Continent : le Donbass au cœur des négociations",
+     "https://legrandcontinent.eu/fr/?p=314583"
+    ],
+    [
+     "Euronews : l'offensive russe s'essouffle",
+     "https://fr.euronews.com/2026/07/03/ukraine-loffensive-russe-sessouffle-le-front-reste-fige-selon-lisw"
+    ],
+    [
+     "Le Temps : emprunt européen de 90 milliards",
+     "https://www.letemps.ch/monde/en-direct-guerre-en-ukraine-les-pourparlers-a-berlin-entre-volodymyr-zelensky-et-les-emissaires-americains-se-poursuivent"
+    ],
+    [
+     "Al Jazeera : négociations en décembre 2026",
+     "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    ]
+   ]
+  },
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Fiche",
+   "h": "culture",
+   "t": "Le Mage du Kremlin : le roman, le film et ce qu'ils disent du pouvoir russe",
+   "r": "Le roman de Giuliano da Empoli (2022) imagine la confession d'un conseiller de Poutine inspiré de Vladislav Sourkov ; le film d'Olivier Assayas (2026) l'a porté à l'écran.",
+   "n": "Grand prix du roman de l'Académie française 2022",
+   "x": "## De quoi parle-t-on\nLe Mage du Kremlin est un roman de Giuliano da Empoli, essayiste et ancien conseiller politique italo-suisse, publié chez Gallimard en avril 2022, deux mois après l'invasion de l'Ukraine. Il a reçu le Grand prix du roman de l'Académie française et a été finaliste du Goncourt. Un narrateur rencontre Vadim Baranov, ancien conseiller de Poutine retiré du pouvoir, qui lui raconte une nuit durant comment il a aidé à fabriquer le système poutinien.\n\n## Le vrai et l'inventé\nBaranov est un personnage de fiction librement inspiré de Vladislav Sourkov, idéologue et stratège du Kremlin pendant une vingtaine d'années, surnommé le « mage » ou le « nouveau Raspoutine ». Autour de lui, le roman met en scène des personnes et des événements réels : Poutine, l'oligarque Boris Berezovsky, le chaos des années 1990, la guerre de Tchétchénie, l'Ukraine de 2014. La part d'invention est assumée : c'est un roman, pas une biographie.\n\n## Ce que le livre raconte vraiment\n- La politique comme spectacle : Baranov vient du théâtre et de la télévision, et il applique au pouvoir les techniques de la mise en scène et de la communication.\n- La fabrication de l'adhésion : créer de faux partis d'opposition, des mouvements de jeunesse, des ennemis utiles, pour occuper tout l'espace politique. Sourkov a théorisé une « démocratie souveraine ».\n- La « verticale du pouvoir » : après la décennie de désordre et d'humiliation des années 1990, une partie des Russes accepte l'ordre et la force contre la liberté.\n- Un miroir pour l'Occident : le livre suggère que ces techniques de manipulation ne sont pas propres à la Russie et inspirent aussi les populismes ailleurs, thème que da Empoli avait déjà exploré dans son essai Les Ingénieurs du chaos.\n\n[schéma 1]\n\n## Le film\nOlivier Assayas l'a adapté, avec Emmanuel Carrère au scénario. Le film a été présenté en compétition à la Mostra de Venise en 2025 et est sorti en salle en France le 21 janvier 2026 (2 h 25), avec Paul Dano en Baranov, Jude Law en Poutine et Alicia Vikander. Il est disponible en vidéo à la demande depuis mai 2026, et a été retenu pour le prix Jean Renoir des lycéens 2026.\n\n## L'accueil et la controverse\n- Ses défenseurs y voient une fresque ambitieuse qui éclaire le présent par l'histoire récente, dans la lignée de Carlos, du même réalisateur.\n- Ses critiques le jugent trop didactique ; une partie de la presse britannique l'a trouvé raté.\n- Des spécialistes de la Russie, notamment dans la revue Conflits, reprochent au film une image fantasmée du Kremlin, qui exagère le rôle d'un seul conseiller et ne restitue pas le fonctionnement réel du pouvoir russe.\n- Le débat recoupe celui du livre : en donnant une voix séduisante et lucide à un manipulateur, la fiction aide-t-elle à comprendre le poutinisme, ou le rend-elle plus romanesque qu'il n'est ?\n\n## Pourquoi c'est d'actualité\nLe roman et le film arrivent pendant la guerre en Ukraine, que Baranov voit naître dans les dernières pages : ils se lisent comme une généalogie du pouvoir qui l'a déclenchée. Sourkov lui-même a quitté le Kremlin en 2020 ; il est souvent associé à la stratégie russe en Ukraine depuis 2014.\n\n## À raconter\nSourkov a publié de son côté, sous pseudonyme, un roman sur un conseiller politique cynique, Presque zéro. Da Empoli a donc écrit la fiction d'un homme qui écrivait lui-même des fictions sur le pouvoir.\n\n## En une phrase simple\nC'est l'histoire d'un metteur en scène qui découvre que le plus grand théâtre est la politique, et qui aide un président à jouer le rôle du tsar.",
+   "v": {
+    "type": "time",
+    "title": "Du roman au film",
+    "data": [
+     [
+      "avril 2022",
+      "Parution chez Gallimard"
+     ],
+     [
+      "oct. 2022",
+      "Grand prix du roman de l'Académie"
+     ],
+     [
+      "sept. 2025",
+      "Film en compétition à Venise"
+     ],
+     [
+      "21 janv. 2026",
+      "Sortie en salle"
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "Réel et fiction",
+     "a": {
+      "t": "Personnes réelles",
+      "l": [
+       "Vladimir Poutine",
+       "Boris Berezovsky",
+       "La guerre de Tchétchénie",
+       "L'Ukraine en 2014"
+      ]
+     },
+     "b": {
+      "t": "Inventé ou transposé",
+      "l": [
+       "Vadim Baranov (d'après Sourkov)",
+       "Le narrateur",
+       "Les dialogues",
+       "La vie privée de Baranov"
+      ]
+     }
+    }
+   ],
+   "m": "Un metteur en scène dans les coulisses du Kremlin : le pouvoir comme une pièce de théâtre dont il écrit les répliques.",
+   "p": "Un roman inspiré de faits réels n'est pas une source historique : ce qu'il dit de Sourkov et de Poutine est une interprétation. Pour les faits, lire aussi des enquêtes et travaux d'historiens sur le pouvoir russe.",
+   "q": "De quel conseiller réel le personnage de Vadim Baranov est-il inspiré ?",
+   "a": "De Vladislav Sourkov, stratège et idéologue du Kremlin pendant une vingtaine d'années.",
+   "u": "https://leclaireur.fnac.com/article/649789-le-mage-du-kremlin-quelles-differences-entre-le-film-et-le-livre/",
+   "s": "L'Éclaireur Fnac, 21 janvier 2026",
+   "l": [
+    [
+     "AlloCiné : fiche du film",
+     "https://www.allocine.fr/seance/film-1000005026/"
+    ],
+    [
+     "Revue Conflits : analyse critique",
+     "https://www.revueconflits.com/le-mage-du-kremlin/"
+    ],
+    [
+     "La Biennale de Venise : le film en compétition",
+     "https://www.labiennale.org/it/cinema/2025/venezia-82-concorso/le-mage-du-kremlin"
+    ],
+    [
+     "New Statesman : critique",
+     "https://www.newstatesman.com/culture/film/2026/04/the-wizard-of-the-kremlin-is-a-complete-dud"
+    ],
+    [
+     "Éduscol : dossier pédagogique",
+     "https://eduscol.education.fr/document/71158/download"
+    ]
+   ]
   }
  ]
 }
