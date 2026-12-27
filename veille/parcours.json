@@ -1,5 +1,5 @@
 {
- "note": "Programme des parcours de leçons de la veille. Deux pistes : « Dehors » le mercredi, « Corps » le samedi. Une leçon par semaine et par piste, écrite le matin de sa date. Le titre fixe le sujet ; la veille peut l'affiner sans le changer.",
+ "note": "Programme des parcours de leçons de la veille. Trois pistes : « Dehors » le mercredi, « Corps » le samedi, « Argent » un mardi sur deux. Une leçon par semaine (Argent : toutes les deux semaines), écrite le matin de sa date. Le titre fixe le sujet ; la veille peut l'affiner sans le changer.",
  "pistes": {
   "dehors": {
    "nom": "Dehors",
@@ -10,6 +10,11 @@
    "nom": "Corps",
    "jour": "samedi",
    "resume": "Comprendre son corps et la médecine : physiologie, preuves, grands mécanismes."
+  },
+  "argent": {
+   "nom": "Argent",
+   "jour": "mardi",
+   "resume": "Comprendre l'argent en France : paie, impôts, épargne, placements, crédit, retraite."
   }
  },
  "parcours": [
@@ -230,6 +235,63 @@
      "n": 8,
      "date": "2027-04-17",
      "titre": "Le cancer : ce que c'est, et pourquoi le dépistage est un arbitrage"
+    }
+   ]
+  },
+  {
+   "cle": "argent",
+   "piste": "argent",
+   "nom": "L'argent en France",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2027-01-05",
+     "titre": "Lire sa fiche de paie : brut, net, cotisations, et ce qu'elles financent"
+    },
+    {
+     "n": 2,
+     "date": "2027-01-19",
+     "titre": "L'impôt sur le revenu : tranches, quotient familial, prélèvement à la source, réductions et crédits"
+    },
+    {
+     "n": 3,
+     "date": "2027-02-02",
+     "titre": "Le budget du quotidien et l'épargne de précaution : combien, où, pourquoi"
+    },
+    {
+     "n": 4,
+     "date": "2027-02-16",
+     "titre": "Les livrets réglementés face à l'inflation : Livret A, LDDS, LEP, et le rendement réel"
+    },
+    {
+     "n": 5,
+     "date": "2027-03-02",
+     "titre": "Les intérêts composés : pourquoi le temps compte plus que le montant"
+    },
+    {
+     "n": 6,
+     "date": "2027-03-16",
+     "titre": "Les enveloppes : PEA, assurance-vie, PER, compte-titres, et leur fiscalité"
+    },
+    {
+     "n": 7,
+     "date": "2027-03-30",
+     "titre": "Actions, obligations, fonds indiciels (ETF) : risque, diversification, et le poids des frais"
+    },
+    {
+     "n": 8,
+     "date": "2027-04-13",
+     "titre": "Investir responsable : ce que garantissent ou non les labels ISR, Greenfin et Finansol"
+    },
+    {
+     "n": 9,
+     "date": "2027-04-27",
+     "titre": "Le crédit immobilier : taux, durée, assurance, et la question acheter ou louer"
+    },
+    {
+     "n": 10,
+     "date": "2027-05-11",
+     "titre": "La retraite en France : répartition, trimestres, calcul de la pension, épargne retraite"
     }
    ]
   }
