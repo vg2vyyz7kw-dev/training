@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Énergie et société",
+   "h": "energie",
+   "t": "Découplage entre PIB et émissions de CO2 : réel, mais assez rapide ?",
+   "r": "Le découplage absolu existe dans plus de 40 pays, France comprise, mais à un rythme très inférieur à ce qu’exigent les objectifs climatiques, surtout en comptant les importations.",
+   "n": "France 1990-2025 : PIB +69 %, émissions −32 %",
+   "x": "## De quoi parle-t-on\nPendant deux siècles, produire plus a voulu dire brûler plus. Le produit intérieur brut (PIB, la valeur de tout ce qu’un pays produit en un an) et les émissions de dioxyde de carbone (CO2) ont grimpé ensemble, parce que presque toute activité économique consommait du charbon, du pétrole ou du gaz. Parler de découplage, c’est affirmer que ce lien peut se défaire : la richesse continuerait d’augmenter pendant que les émissions ralentissent ou reculent.\nDeux distinctions évitent la plupart des malentendus. La première oppose le découplage relatif au découplage absolu. Il est relatif quand les émissions augmentent encore, mais moins vite que le PIB : chaque euro produit est plus sobre, le total continue de monter. Il est absolu quand les émissions baissent pour de bon alors que l’économie croît. Or le climat ne réagit qu’au total : seul le second compte pour la température.\nLa seconde distinction porte sur ce que l’on compte. Les émissions territoriales sont celles qui sortent des cheminées et des pots d’échappement situés dans le pays. L’empreinte carbone, elle, additionne tout ce qu’il a fallu émettre, où que ce soit dans le monde, pour fabriquer ce que les habitants consomment : elle ajoute les importations et retire les exportations. Un pays qui ferme ses aciéries et achète son acier ailleurs améliore le premier chiffre sans toucher au second.\n\n## Comment ça marche\nLes économistes de l’énergie décomposent les émissions avec une formule simple, appelée identité de Kaya, du nom de l’ingénieur japonais Yoichi Kaya.\n[schéma 2]\nLa population et le revenu par habitant poussent les émissions vers le haut. Pour que le total baisse malgré la croissance, il faut donc que les deux derniers termes reculent plus vite que les deux premiers ne montent. Le troisième terme, l’intensité énergétique, mesure l’énergie nécessaire pour produire un euro de richesse : il diminue quand les moteurs, les bâtiments et les usines deviennent plus efficaces, mais aussi quand l’économie glisse de l’industrie lourde vers les services. Le quatrième, le contenu carbone de l’énergie, diminue quand le nucléaire, l’hydraulique, l’éolien et le solaire remplacent les combustibles fossiles.\nSelon Our World in Data, site de données adossé à l’université d’Oxford, ce quatrième levier est le plus puissant dans les pays qui ont réussi à faire baisser leurs émissions : c’est surtout le remplacement du charbon dans la production d’électricité qui a fait le travail. L’étude du cabinet Carbone 4 sur le sujet, publiée en 2021, rappelle l’ordre de grandeur du troisième levier : depuis 1950, l’efficacité énergétique de l’économie mondiale ne s’est améliorée que d’environ 1 % par an.\nIl existe enfin une manière trompeuse d’obtenir un découplage : déplacer la production. C’est la raison pour laquelle il faut toujours regarder les deux comptabilités à la fois.\n\n## Les chiffres\nLa France offre un cas d’école, documenté chaque année par l’Insee et le service statistique du ministère chargé de l’énergie. Entre 1990 et 2025, le PIB en euros constants a augmenté de 69 %. Sur la même période, les émissions de gaz à effet de serre des résidents français ont baissé de 32 %, pour s’établir à 398 millions de tonnes équivalent CO2 en 2025 (chiffre provisoire), soit 5,8 tonnes par personne. Le découplage absolu est donc établi sur le territoire.\nL’empreinte carbone raconte une histoire moins flatteuse : 571 millions de tonnes en 2025, soit 8,3 tonnes par personne, en baisse de 19 % seulement depuis 1990. Les importations pèsent désormais 52 % de cette empreinte, contre 40 % en 1990. Le découplage existe aussi dans cette comptabilité, mais il est presque deux fois plus lent : 0,6 % de baisse par an en moyenne depuis 1990, contre 1,1 % pour les émissions intérieures. Depuis 2010, le rythme s’est accéléré dans les deux cas (2,1 % et 1,8 % par an). Un euro de PIB français émettait 183 grammes en 2010 ; il en émet 113 en 2025.\nÀ l’échelle du monde, le centre d’analyse britannique Energy and Climate Intelligence Unit a classé 113 pays à partir des données du Global Carbon Budget, le bilan annuel établi par un consortium international de chercheurs. Dans la décennie qui a précédé l’accord de Paris, 32 pays étaient en découplage absolu ; ils sont 43 sur la période 2015-2023, et pèsent 46 % du PIB mondial pour 36 % des émissions. Quarante autres, dont la Chine et l’Inde, sont en découplage relatif.\n[schéma 1]\nLe sixième rapport du GIEC (Groupe d’experts intergouvernemental sur l’évolution du climat), publié en 2022, donnait un comptage sur une période plus courte, dans les deux comptabilités : entre 2015 et 2018, 23 pays en découplage absolu sur leurs émissions territoriales, mais 14 seulement sur leur empreinte.\nLe total mondial, lui, n’a pas encore baissé de façon durable. Le Global Carbon Budget publié le 10 novembre 2026 projette 38,2 milliards de tonnes de CO2 fossile pour l’année, en recul de 0,4 % : ce serait la première baisse depuis la pandémie, mais elle reste dans la marge d’incertitude et tient en partie à la chute de la consommation de pétrole provoquée par le conflit avec l’Iran. En ajoutant la déforestation, les émissions totales atteindraient 43,3 milliards de tonnes, en hausse.\n\n## Ce que ça change\nLa question n’est pas théorique : elle décide de la stratégie. Si la croissance peut se poursuivre pendant que les émissions s’effondrent, la politique climatique est d’abord une affaire d’investissement, d’innovation et de prix du carbone, et elle reste compatible avec le financement des retraites, de la dette et des services publics, tous assis sur un PIB en hausse. Si le découplage est trop lent, il faut en plus réduire certaines productions et certaines consommations, ce qui touche à l’emploi, au partage des revenus et à l’idée même de prospérité.\nOr la vitesse compte autant que le sens. Les émissions s’accumulent dans l’atmosphère : ce qui détermine le réchauffement, c’est la somme de tout ce qui a été émis. Le Global Carbon Budget estime à 150 milliards de tonnes ce qu’il reste à émettre pour limiter le réchauffement à 1,5 °C, soit moins de quatre ans au rythme actuel. Carbone 4 rappelle que tenir cet objectif supposait des baisses mondiales de 7 à 8 % par an dès les années 2020, d’après le Programme des Nations unies pour l’environnement. La France, avec 1,7 % de baisse de ses émissions en 2025 et 0,6 % pour son empreinte, en est loin.\nLe sujet déborde enfin le seul carbone. Une économie peut réduire ses émissions tout en consommant davantage de métaux, de sols ou d’eau : l’électrification déplace une partie de la pression des gisements d’hydrocarbures vers les mines de cuivre, de lithium ou de nickel.\n\n## Le débat\nTrois lectures s’affrontent, et chacune s’appuie sur des données sérieuses.\nLa première est celle de la croissance verte. Elle est défendue par Hannah Ritchie, d’Our World in Data, par une grande partie des économistes du climat et, en France, par des chercheurs de l’École d’économie de Toulouse ou par Philippe Aghion. Ses arguments : le découplage absolu, jugé impossible il y a vingt ans, est désormais observé dans des dizaines de pays, y compris en tenant compte des importations ; le coût du solaire, de l’éolien et des batteries s’est effondré ; la croissance finance l’investissement et rend la transition politiquement acceptable. Pour ce camp, le problème n’est pas la croissance mais la lenteur du déploiement.\nLa deuxième est celle des partisans de la décroissance ou de la sobriété organisée, comme les économistes Timothée Parrique et Jason Hickel. Ils ne nient pas les baisses observées ; ils contestent qu’elles suffisent. Une étude de Jefim Vogel et Jason Hickel, parue en 2023 dans The Lancet Planetary Health, a examiné onze pays riches en découplage absolu entre 2013 et 2019, dont la France : au rythme atteint, il leur faudrait en moyenne plus de deux siècles pour ramener leurs émissions près de zéro, et ils émettraient au passage 27 fois leur juste part du budget carbone compatible avec 1,5 °C. Le Royaume-Uni a réduit ses émissions de 3,1 % par an ; il lui en faudrait 16 %. Une revue de 835 articles scientifiques, dirigée par Helmut Haberl en 2020, concluait de même que le découplage absolu et durable reste rare et que les rythmes observés ne permettent pas d’atteindre les objectifs sans politiques de sobriété. Ce courant ajoute que l’efficacité est en partie annulée par la hausse des usages, et que le carbone n’est qu’une limite parmi d’autres.\nLa troisième lecture refuse l’alternative. Dans La Vie des idées, l’économiste Guillaume Delafosse plaide pour une approche dite de post-croissance : fixer des contraintes physiques fermes, par exemple des quotas d’émissions décroissant jusqu’à zéro en 2050, et laisser le PIB devenir ce qu’il deviendra. Il reproche aux uns une confiance excessive dans la technique, aux autres une confiance excessive dans la capacité politique à organiser une contraction, et rappelle que la plupart des scénarios du GIEC supposent une croissance maintenue jusqu’à la fin du siècle. Carbone 4 formule une critique voisine sous un autre angle : ces scénarios traitent la croissance comme une donnée extérieure, sans vérifier que l’énergie et les matières nécessaires seront disponibles.\n\n## Et demain ?\nPlusieurs signaux diront qui avait raison. Le premier est le pic mondial : si la baisse de 2026 se confirme en 2027 sans choc géopolitique pour l’expliquer, le découplage absolu deviendra planétaire pour la première fois. Les auteurs du Global Carbon Budget invitent eux-mêmes à la prudence : une baisse tirée par une crise n’est pas un pic tant qu’elle ne repose pas sur un changement de structure. Le deuxième signal est la trajectoire de la Chine, qui pèse 32 % des émissions fossiles mondiales et dont les émissions reculeraient de 0,9 % en 2026, et celle de l’Inde, où elles progressent encore de 4,4 %. Le troisième est le rythme des pays riches : la baisse de l’empreinte française a ralenti, de 6,2 % en 2023 à 2,7 % en 2024 puis 0,6 % en 2025, ce qui suggère que les gains faciles s’épuisent. Le quatrième est la comptabilité elle-même : à mesure que l’empreinte, les matières premières et la biodiversité entreront dans les tableaux de bord, la question du découplage cessera de se poser pour le seul CO2.\n\n## À raconter\nDepuis 1990, l’économie française a grossi de 69 % et ses émissions ont baissé de 32 % : le découplage existe bel et bien. Mais plus de la moitié de l’empreinte carbone d’un Français est désormais émise à l’étranger, et onze pays riches cités en exemple mettraient plus de deux cents ans à atteindre zéro à leur rythme d’avant 2020.\n\n## En une phrase simple\nImaginez une voiture dont le moteur consomme un peu moins chaque année alors que son conducteur roule un peu plus : le découplage est réel si la consommation totale baisse, mais il ne sert à rien si le réservoir, c’est-à-dire le budget carbone, est vide avant l’arrivée.",
+   "m": "Deux courbes qui s’écartent comme des ciseaux : le PIB monte, les émissions descendent, mais la lame du bas descend trop lentement.",
+   "p": "Personne ne sait si un découplage assez rapide est possible à l’échelle mondiale : il n’a jamais été observé. Les baisses constatées valent pour le CO2 ; on sait beaucoup moins de choses sur les matières premières, les sols et la biodiversité, où le lien avec la croissance reste fort.",
+   "q": "Quelle différence entre découplage relatif et découplage absolu ?",
+   "a": "Relatif : les émissions montent encore, mais moins vite que le PIB. Absolu : elles baissent réellement pendant que le PIB croît. Seul le second réduit le réchauffement.",
+   "u": "https://www.insee.fr/fr/statistiques/9074153",
+   "s": "Insee Première n° 2130, 13 octobre 2026",
+   "l": [
+    [
+     "ECIU : le découplage dix ans après Paris (déc. 2025)",
+     "https://eciu.net/analysis/reports/2025/10-years-post-paris-decoupling-globally"
+    ],
+    [
+     "Global Carbon Budget 2026 (université d’Exeter)",
+     "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/fossil-co2-emissions-decrease-in-2026/"
+    ],
+    [
+     "Vogel et Hickel, Lancet Planetary Health, 2023 (université de Leeds)",
+     "https://environment.leeds.ac.uk/see/news/article/5684/green-growth-not-happening-in-high-income-countries"
+    ],
+    [
+     "Our World in Data : pays ayant découplé",
+     "https://ourworldindata.org/co2-gdp-decoupling"
+    ],
+    [
+     "Carbone 4 : Découplage et croissance verte (2021)",
+     "https://www.carbone4.com/files/Carbone_4_Decouplage_et_croissance_verte.pdf"
+    ],
+    [
+     "Livre : Ralentir ou périr, T. Parrique (recension, La Vie des idées)",
+     "https://laviedesidees.fr/Timothee-Parrique-Ralentir-ou-perir"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "France 1990-2025 : deux façons de compter (Insee, 2026)",
+    "a": {
+     "t": "Émissions des résidents",
+     "l": [
+      "398 Mt CO2 éq en 2025",
+      "5,8 t par personne",
+      "−32 % depuis 1990",
+      "−1,1 % par an en moyenne"
+     ]
+    },
+    "b": {
+     "t": "Empreinte carbone",
+     "l": [
+      "571 Mt CO2 éq en 2025",
+      "8,3 t par personne",
+      "−19 % depuis 1990",
+      "52 % viennent des importations"
+     ]
+    }
+   },
+   "vv": [
+    {
+     "type": "bar",
+     "title": "Pays en découplage absolu, avant et après l’accord de Paris (ECIU)",
+     "unit": "pays",
+     "data": [
+      [
+       "2006-2015",
+       32
+      ],
+      [
+       "2015-2023",
+       43
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "L’identité de Kaya : les émissions sont un produit de quatre termes",
+     "data": [
+      "Population",
+      "× PIB par habitant",
+      "× énergie consommée par euro de PIB",
+      "× CO2 émis par unité d’énergie"
+     ]
+    }
+   ]
+  },
+  {
+   "c": "zoom",
+   "w": "fond",
+   "g": "Zoom métier",
+   "h": "batiment",
+   "t": "Autoconsommation collective : cadre, montage d’une opération, modèle économique",
+   "r": "Partager une production solaire locale entre voisins est une opération comptable au quart d’heure, rentable surtout quand les consommations de jour collent à la production.",
+   "n": "2 620 opérations actives fin septembre 2026",
+   "x": "## L’essentiel\nL’autoconsommation collective (ACC) permet à plusieurs consommateurs de se partager l’électricité produite par une ou plusieurs installations proches, le plus souvent des panneaux photovoltaïques, en passant par le réseau public de distribution. Un toit d’école peut ainsi alimenter la mairie, le gymnase et les logements voisins. Rien ne change dans les câbles : les électrons suivent le chemin le plus court, comme toujours. Ce qui change est comptable. Toutes les quinze minutes, le gestionnaire du réseau compare ce que les installations ont injecté et ce que chaque participant a soutiré, puis attribue à chacun une part de la production locale. Cette part est retirée de la facture du fournisseur habituel et facturée, ou offerte, par le producteur local.\nLe dispositif a longtemps été confidentiel. Il change d’échelle : selon les données publiques d’Enedis, le principal gestionnaire du réseau de distribution, la France comptait 2 620 opérations actives fin septembre 2026, contre 1 343 un an plus tôt et 559 deux ans plus tôt. Elles réunissaient 29 757 participants et 433 mégavoltampères de puissance de production, plus du double de l’année précédente. La taille moyenne reste modeste : un producteur et une dizaine de consommateurs par opération, et plus de trois opérations sur quatre comptent dix consommateurs ou moins.\n\n## Le cadre réglementaire et institutionnel\nLe cadre tient dans le chapitre du code de l’énergie consacré à l’autoconsommation (articles L315-1 et suivants), issu de la loi de transition énergétique de 2015. L’article L315-2 définit l’opération : une fourniture d’électricité entre un ou plusieurs producteurs et un ou plusieurs consommateurs finals, liés entre eux au sein d’une personne morale. Cette personne morale organisatrice, que tout le monde appelle PMO, est la clé de voûte du dispositif. Sa forme est libre ; il s’agit souvent d’une association. Deux simplifications existent : un bailleur social peut être PMO directement, ses locataires étant inclus par défaut sauf refus de leur part, et une collectivité qui partage sa production entre ses propres bâtiments n’a pas besoin de créer une structure.\nLe périmètre est fixé par un arrêté du 21 novembre 2019, modifié en 2023 puis en février 2025. Dans un même bâtiment, il n’y a ni limite de distance ni plafond de puissance. Au-delà, on parle d’opération étendue : les deux points les plus éloignés doivent être distants de 2 kilomètres au plus, et la puissance cumulée des installations doit rester inférieure à 5 mégawatts en métropole (0,5 dans les zones non interconnectées comme la Corse ou l’outre-mer). Des dérogations, à demander en ligne au ministère, portent la distance à 10 kilomètres quand tous les participants sont en commune périurbaine ou rurale, et à 20 kilomètres quand ils sont tous en commune rurale. Une dérogation plus large permet à une commune ou à une intercommunalité de monter une opération à l’échelle de son territoire, jusqu’à 10 mégawatts, à condition que tous les participants soient des organismes publics ou chargés d’une mission de service public. Depuis une loi du 30 avril 2025, la présence d’un service d’incendie et de secours parmi les participants ouvre d’office les 20 kilomètres.\nTrois autres règles structurent les montages. Chaque participant doit être équipé d’un compteur communicant, puisque tout repose sur des mesures au quart d’heure. Un compteur ne peut appartenir qu’à une opération à la fois. Enfin chacun conserve son fournisseur d’électricité, qui livre le complément et collecte le tarif d’utilisation du réseau.\nCôté fiscalité, l’électricité partagée reste une vente, soumise à la TVA et au tarif d’utilisation des réseaux publics d’électricité (le Turpe, qui rémunère l’acheminement). En revanche l’accise sur l’électricité, la taxe sur la consommation, est à taux nul depuis le 1er mars 2025 pour les kilowattheures partagés issus d’installations renouvelables de moins de 1 mégawatt ; le Conseil d’État a confirmé ce régime en mars 2026 en annulant une interprétation contraire de l’administration fiscale.\nDernière pièce, récente : un décret du 26 juin 2026 a réécrit les règles de répartition. Ses effets sont décrits plus bas.\n\n## Comment ça marche\nTout se joue sur un pas de quinze minutes. Pour chaque pas, le gestionnaire du réseau additionne la production injectée, additionne les consommations, puis répartit la production entre les consommateurs selon une clé. Trois principes encadrent le calcul : on ne peut pas attribuer à un consommateur plus que ce qu’il a réellement consommé pendant ce quart d’heure ; on ne peut pas reporter un excédent sur le quart d’heure suivant ; ce qui n’est attribué à personne constitue le surplus, vendu à un acheteur. Une batterie est traitée comme un consommateur quand elle se charge et comme un producteur quand elle se décharge.\nLa clé de répartition est le cœur politique d’une opération. Le site de référence photovoltaique.info, animé par l’association Hespul, en donne un exemple parlant. Trois consommateurs soutirent 100, 70 et 30 wattheures pendant un quart d’heure où l’installation en produit 80.\n[schéma 1]\nAvec une clé statique, chacun reçoit un pourcentage fixe, par exemple au prorata de sa mise de départ : 25 %, 25 % et 50 %. Le troisième se voit attribuer 40 wattheures alors qu’il n’en consomme que 30 : 10 partent en surplus alors que ses voisins en auraient eu l’usage. Avec la clé dynamique par défaut, la production est répartie au prorata des consommations du moment : 40, 28 et 12. Plus de surplus, mais celui qui consomme le plus reçoit le plus, ce que certains collectifs jugent contraire à l’objectif de sobriété. Entre les deux, la PMO peut définir sa propre formule, par exemple une base fixe dont les restes sont redistribués.\nLe décret de juin 2026 encadre désormais ces formules. Pour les conventions signées après le 1er juillet 2026, les coefficients doivent parvenir au gestionnaire du réseau avant la clôture du marché de la veille pour le lendemain ; il n’est plus possible de les calculer après coup, une fois les prix de marché connus. Le texte, analysé par le cabinet d’avocats Seban, vise explicitement un effet d’aubaine : affecter l’électricité à l’intérieur ou à l’extérieur de l’opération selon ce qui rapporte le plus. Chaque installation peut réserver une part fixe de sa production, comprise entre 0 et 100 %, sortie du partage et vendue ailleurs, mais cette part ne peut être modifiée qu’au bout de deux ans. La PMO peut aussi transmettre un ordre de priorité entre consommateurs.\nDeux indicateurs servent à juger une opération. Le taux d’autoconsommation est la part de la production consommée localement : il dit si l’installation est bien dimensionnée. Le taux d’autoproduction est la part des besoins des participants couverte par la production locale : il dit ce que l’opération change à leurs factures. Les deux tirent en sens inverse. Une petite installation au milieu de gros consommateurs affiche près de 100 % d’autoconsommation et quelques pour cent d’autoproduction.\n\n## Déroulé d’un projet, étape par étape\nUn projet suit presque toujours la même séquence, décrite dans les guides de photovoltaique.info et d’Énergie Partagée.\n- Étude d’opportunité : recenser les toitures et ombrières disponibles, récupérer avec leur accord les courbes de charge des consommateurs pressentis, issues des compteurs communicants, simuler la production et tester plusieurs clés. C’est à ce stade que se décident la puissance et la liste des participants.\n- Vérification du périmètre : mesurer les distances entre points de livraison, vérifier le classement des communes dans la grille de densité de l’Insee, déposer si besoin une demande de dérogation.\n- Raccordement : déposer la demande pour chaque installation en précisant qu’elle participera à une opération collective, si elle injecte toute sa production ou seulement son surplus, et si le surplus bénéficiera d’un contrat d’achat.\n- Création de la PMO : statuts, gouvernance, règles d’entrée et de sortie, choix de la clé.\n- Recrutement et contrats : recueillir l’accord écrit de chaque participant, qui autorise la transmission de ses données de comptage, et signer les contrats de vente entre producteur et consommateurs. Depuis juillet 2023, un producteur qui vend dans ce cadre doit s’appuyer sur un fournisseur autorisé ou obtenir lui-même cette autorisation.\n- Convention avec le gestionnaire du réseau : la PMO déclare l’opération et signe une convention qui fixe la liste des participants et la clé.\n- Exploitation : chaque mois, le gestionnaire du réseau transmet les quantités affectées. Il reste à facturer, à gérer les arrivées et les départs, à informer les participants et à revendre le surplus. Les premiers retours sur des opérations à nombreux participants et à clé dynamique situent ces frais de gestion entre 1 et 2 centimes par kilowattheure.\n\n## Étude de cas chiffrée\nMalaunay, commune de 6 200 habitants près de Rouen, est l’une des opérations les plus documentées. Son histoire commence par une contrainte : en 2012, la commune ne parvenait plus à payer ses factures d’énergie. Dotée en 2016 d’une subvention de l’État de 2 millions d’euros pour sa transition, elle équipe ses toitures à partir d’avril 2018 : d’abord l’église, puis d’autres bâtiments, dont les ateliers municipaux, l’école et le gymnase. La réglementation de l’époque l’oblige à monter trois opérations séparées ; l’arrêté de novembre 2019 lui permet de les fusionner dans un périmètre de 2 kilomètres englobant 19 bâtiments municipaux.\nLe réseau européen Energy Cities a publié en mai 2026 un bilan de l’année 2025. La commune dispose de 300 kilowatts-crête de panneaux sur 1 700 mètres carrés de toitures. Ils ont produit 223 mégawattheures.\n[schéma 2]\nSur ce total, 75 mégawattheures ont été consommés directement sous le toit qui les produit et 112 ont été partagés entre bâtiments municipaux par l’opération collective. Le reste, 36 mégawattheures, est parti sur le réseau. Le taux d’autoconsommation atteint donc 84 %, et le solaire couvre 41 % des besoins d’électricité de la commune. L’économie est évaluée à 51 250 euros par an, pour une dépense d’électricité de 125 000 euros en 2025. La commune est elle-même PMO ; elle y consacre environ un mois de travail d’un agent à temps plein par an et s’appuie sur un logiciel de suivi.\nQuelques ordres de grandeur se déduisent de ces chiffres ; ce sont des calculs indicatifs, pas des données publiées. La productivité ressort à environ 740 kilowattheures par kilowatt-crête, valeur basse qui reflète le climat normand et des toitures dont l’orientation n’a pas été choisie. Rapportée aux 187 mégawattheures consommés sur place, l’économie représente environ 27 centimes par kilowattheure évité. Côté investissement, la Banque des Territoires indiquait en 2023 un coût de 700 000 euros pour dix bâtiments, financé pour moitié par l’État : au rythme d’économie de 2025, le temps de retour brut serait de l’ordre de quatorze ans sans subvention et de sept ans avec, hors entretien et remplacement des onduleurs.\nLa suite est en cours : une association, la Communauté énergétique de Malaunay, présidée par un habitant, a ouvert en 2026 une phase de test avec trois foyers, après des ateliers où les habitants ont fixé eux-mêmes le tarif.\nD’autres opérations donnent des points de comparaison. À Cabriès, dans les Bouches-du-Rhône, l’association de consommateurs UFC-Que Choisir rapportait en 2023 que les 276 mégawattheures produits avaient été entièrement consommés par 70 membres aux profils complémentaires (particuliers, commerces, école, maison de retraite), pour 36 % de leurs besoins. Sur le parc industriel de la Plaine de l’Ain, une centrale de 5,9 mégawatts-crête lancée en avril 2026 alimente vingt sites industriels avec 97 % d’autoconsommation, selon l’éditeur de logiciels Enogrid.\n\n## Débats et tensions\nLe premier débat porte sur le réseau. Les participants utilisent le réseau public pour échanger, et continuent d’en dépendre la nuit et l’hiver. La Commission de régulation de l’énergie (CRE), le régulateur du secteur, rappelle que les seuls coûts de réseau réellement évités sont ceux situés en amont du poste de transformation de quartier, et seulement si tous les participants sont raccordés en aval du même poste. C’est la condition d’accès au tarif de réseau optionnel prévu pour l’autoconsommation collective, qui n’est presque jamais souscrit. Pour le régulateur, tout avantage supplémentaire serait payé par les autres usagers. Les porteurs de projets répondent que la production locale soulage le réseau aux heures de soleil et que le cadre actuel ne récompense pas cet effet.\nLe deuxième débat porte sur la taille. Saisie fin 2024 du projet d’arrêté qui a relevé le plafond de 3 à 5 mégawatts, la CRE s’y est opposée. Son argument : un participant est moins protégé qu’un client ordinaire. Pas d’information précontractuelle obligatoire, pas de droit de résiliation à tout moment, pas de chèque énergie utilisable sur la part locale. Ces opérations devraient donc rester de taille modeste. Le gouvernement a passé outre ; la filière y voit la condition pour intéresser des zones d’activité et des intercommunalités.\nLe troisième débat est né du décret de juin 2026. L’État veut empêcher l’arbitrage a posteriori entre partage local et vente sur le marché. Mais l’obligation de transmettre les coefficients la veille complique la vie des petites associations, qui calculaient leurs clés sur mesure une fois par mois.\nLe quatrième est social. À Reims, un bailleur social partage depuis février 2026 la production de 42 kilowatts-crête entre 18 foyers à un prix inférieur de 30 % au tarif réglementé. Mais la production ne couvre qu’un quart de la consommation, et aux Abrets-en-Dauphiné, en Isère, les habitants associés à l’opération communale n’économisent que quelques euros par mois. L’intérêt pour un ménage est réel mais limité ; il est bien plus net pour une collectivité qui consomme en journée.\n\n## Conseils pratiques\n- Dimensionner sur la consommation de jour en été, pas sur la surface de toiture disponible : un surplus important se revend mal et dégrade le modèle.\n- Chercher des profils complémentaires : une école, vide le week-end et en été, s’équilibre bien avec une maison de retraite, un commerce alimentaire ou une piscine.\n- Simuler au quart d’heure, ou à défaut à la demi-heure, sur une année entière de courbes de charge réelles. Une simulation mensuelle surestime fortement l’autoconsommation, puisque rien ne se reporte d’un pas à l’autre.\n- Tester plusieurs clés avant de signer : la clé par défaut maximise le volume partagé, une clé statique est plus lisible pour des copropriétaires qui ont investi inégalement.\n- Rester sous 1 mégawatt quand c’est possible, pour bénéficier de l’accise à taux nul.\n- Vérifier si tous les points sont en aval du même poste de transformation : c’est la condition du tarif de réseau optionnel.\n- Prévoir dès le départ l’outil et le temps de gestion : facturation, entrées et sorties, relation avec les participants.\n- Commencer par le patrimoine d’un seul propriétaire, puis ouvrir aux habitants : c’est la leçon que tire Malaunay.\n\n## À raconter\nEn 2012, Malaunay ne pouvait plus payer ses factures d’énergie. Treize ans plus tard, l’église de la commune alimente la mairie et le centre de loisirs, les toits municipaux couvrent 41 % des besoins d’électricité de la ville, et ce sont les habitants qui ont fixé en atelier le prix du kilowattheure qu’ils commencent à se partager.",
+   "m": "Un pot commun d’électricité vidé et remis à zéro toutes les quinze minutes : ce qui n’est pas pris tout de suite est perdu pour le groupe.",
+   "p": "Le bénéfice réel pour le réseau reste mal mesuré : on manque d’études indépendantes comparant, à production égale, une opération collective et une simple vente au réseau. La stabilité du cadre fiscal et tarifaire, modifié presque chaque année depuis 2023, est l’autre inconnue.",
+   "q": "En autoconsommation collective, quelle différence entre taux d’autoconsommation et taux d’autoproduction ?",
+   "a": "Autoconsommation : part de la production consommée localement. Autoproduction : part des besoins des participants couverte par cette production. À Malaunay en 2025 : 84 % et 41 %.",
+   "u": "https://www.photovoltaique.info/fr/tarifs-dachat-et-autoconsommation/autoconsommation/autoconsommation-collective/",
+   "s": "photovoltaique.info (Hespul), mis à jour en 2026",
+   "l": [
+    [
+     "Règles et clés de répartition (photovoltaique.info)",
+     "https://www.photovoltaique.info/fr/tarifs-dachat-et-autoconsommation/autoconsommation/autoconsommation-collective/regles-et-cles-de-repartition-de-la-production/"
+    ],
+    [
+     "CRE : avis du 18 décembre 2024 sur le périmètre et la puissance",
+     "https://www.cre.fr/fileadmin/Documents/Deliberations/2024/241218_2024-231_Projet_Arrete_Autoconso_Collective.pdf"
+    ],
+    [
+     "Energy Cities : étude de cas Malaunay (mai 2026)",
+     "https://energy-cities.eu/wp-content/uploads/2026/06/Homegrown-Malaunay-case_-French.pdf"
+    ],
+    [
+     "Banque des Territoires : Malaunay (2023)",
+     "https://www.banquedesterritoires.fr/experience/malaunay-lenergie-solaire-produite-localement-se-partage-76"
+    ],
+    [
+     "Seban Avocats : le décret du 26 juin 2026",
+     "https://www.seban-associes.avocat.fr/precisions-sur-les-regles-de-repartition-de-lenergie-au-sein-dune-operation-dautoconsommation-collective/"
+    ],
+    [
+     "L’Écho du solaire : les chiffres Enedis (oct. 2026)",
+     "https://www.lechodusolaire.fr/le-nombre-de-participants-a-lautoconsommation-collective-a-double-en-un-an/"
+    ]
+   ],
+   "v": {
+    "type": "line",
+    "title": "Opérations d’autoconsommation collective actives (Enedis)",
+    "unit": "opérations",
+    "data": [
+     [
+      "sept. 2024",
+      559
+     ],
+     [
+      "sept. 2025",
+      1343
+     ],
+     [
+      "déc. 2025",
+      1625
+     ],
+     [
+      "mars 2026",
+      1945
+     ],
+     [
+      "juin 2026",
+      2276
+     ],
+     [
+      "sept. 2026",
+      2620
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "80 Wh à partager entre trois consommateurs (100, 70 et 30 Wh)",
+     "a": {
+      "t": "Clé statique 25/25/50 %",
+      "l": [
+       "Affecté : 20, 20 et 40 Wh",
+       "Le 3e ne consomme que 30 Wh",
+       "Surplus : 10 Wh",
+       "Complément réseau : 130 Wh"
+      ]
+     },
+     "b": {
+      "t": "Clé dynamique par défaut",
+      "l": [
+       "Affecté : 40, 28 et 12 Wh",
+       "Au prorata des consommations",
+       "Surplus : 0 Wh",
+       "Complément réseau : 120 Wh"
+      ]
+     }
+    },
+    {
+     "type": "bar",
+     "title": "Malaunay 2025 : où vont les 223 MWh produits (Energy Cities)",
+     "unit": "MWh",
+     "data": [
+      [
+       "Consommés sous le même toit",
+       75
+      ],
+      [
+       "Partagés entre bâtiments",
+       112
+      ],
+      [
+       "Injectés sur le réseau",
+       36
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "nature",
+   "t": "Des oiseaux marins équipés de micros repèrent des navires invisibles au suivi officiel",
+   "r": "Au moins un tiers des bateaux entendus par des fous de Bassan équipés d’enregistreurs n’apparaissaient dans aucune donnée de suivi maritime.",
+   "n": "Au moins 32 % de navires non suivis (Science Advances, 2026)",
+   "x": "## La découverte\nDes oiseaux marins équipés de minuscules enregistreurs sonores ont permis de repérer des navires qui n’apparaissent sur aucun écran de surveillance. L’étude, publiée le 25 novembre 2026 dans la revue Science Advances par Jonathan Rutter, de l’université d’Oxford, et ses collègues, porte sur trois espèces : le fou de Bassan dans l’Atlantique nord, le puffin des Baléares en Méditerranée et le pétrel du Westland dans le Pacifique sud. Chez les fous de Bassan de l’île galloise de Grassholm, au moins 32 % des sons de bateaux captés ne correspondaient à aucun navire connu du système de suivi officiel. Les auteurs jugent ce chiffre prudent et estiment la part réelle plus proche de 57 %. Pour les puffins des Baléares, plus de 12 % mesurés, environ 20 % estimés.\n\n## Comment c’est possible\nLes grands navires sont tenus d’émettre en permanence leur position par radio : c’est le système d’identification automatique, ou AIS, conçu pour éviter les collisions et devenu l’outil de base pour surveiller la pêche depuis l’espace. Mais un émetteur peut être mal capté par les satellites, et il peut aussi être éteint.\nLes chercheurs ont fixé sur le dos et la queue des oiseaux, pendant une à deux semaines, une balise GPS et un enregistreur audio léger. Un moteur de bateau produit un bourdonnement grave, reconnaissable, qu’un programme de détection déjà existant sait isoler dans des heures d’enregistrement. Chaque détection est associée à la position de l’oiseau à cet instant. Des simulations estiment ensuite à quelle distance devait se trouver le navire pour être entendu ainsi, et l’équipe vérifie si un bateau figurait à cet endroit et à ce moment dans les données de suivi. Quand il n’y en a pas, l’oiseau a entendu un navire que personne ne voyait.\nLes fous de Bassan sont de bons indicateurs parce qu’ils suivent les chalutiers pour se nourrir des rejets. Ils passaient en moyenne 68 minutes par jour près de navires, dont au moins 22 près de navires invisibles. Comme le résume l’un des coauteurs, Stephen Votier, de l’université Heriot-Watt, un moteur est pour eux davantage une cloche de repas qu’un signal d’alarme.\n\n## Ce que ça change\nLes cartes de risque pour les oiseaux marins sont construites en croisant leurs trajets avec ceux des navires suivis. Si un tiers à plus de la moitié des rencontres échappent au suivi, ces cartes sous-estiment fortement les captures accidentelles dans les filets et sur les lignes, une menace majeure pour ces espèces ; le puffin des Baléares est l’un des oiseaux marins les plus menacés d’Europe. La méthode donne aussi un moyen indépendant de vérifier ce que déclarent les flottes : l’oiseau va là où sont les bateaux, sans avoir besoin de leur coopération.\n\n## Les questions que ça pose\nL’étude ne dit pas pourquoi ces navires sont absents des données. Mauvaise réception satellitaire, petits bateaux non soumis à l’obligation, émetteurs volontairement coupés pour masquer une pêche illégale : les trois explications sont avancées, sans que leur part respective soit connue. Les fous de Bassan étudiés fréquentent pourtant surtout de grands chalutiers, tenus d’émettre, ce qui a surpris les auteurs. Les estimations hautes reposent sur des modèles et non sur des observations directes, et les articles consultés ne donnent ni le nombre d’oiseaux équipés ni la durée totale des enregistrements. Reste une question d’éthique : le poids ajouté modifie le vol, même si l’équipe juge l’effet très faible, et faire d’animaux sauvages des auxiliaires de surveillance n’a rien d’anodin. L’équipe travaille déjà à une suite : déduire la présence de navires du seul comportement des oiseaux.",
+   "m": "Un fou de Bassan avec un dictaphone sur le dos, qui note chaque ronflement de moteur croisé en mer.",
+   "p": "On ignore encore quelle part de ces navires « silencieux » a coupé son émetteur volontairement et quelle part est simplement mal captée par les satellites : l’oiseau entend, il n’identifie pas.",
+   "q": "Comment des chercheurs ont-ils détecté des navires absents du système de suivi AIS ?",
+   "a": "En enregistrant le bruit des moteurs avec des micros fixés sur des oiseaux marins suivis par GPS, puis en comparant chaque détection aux positions de navires déclarées.",
+   "u": "https://ecomagazine.com/news/fisheries-aquaculture/seabird-mounted-audio-recorders-expose-hidden-fishing-and-shipping-vessels/",
+   "s": "ECO Magazine, d’après Science Advances, nov. 2026",
+   "l": [
+    [
+     "Gizmodo : entretien avec l’auteur principal",
+     "https://gizmodo.com/seabirds-with-audio-recorders-are-hunting-down-unseen-ships-and-finding-more-than-expected-2000845306"
+    ],
+    [
+     "GeoGarage : reprise de l’article de Discover Wildlife",
+     "https://blog.geogarage.com/2026/12/when-researchers-fitted-seabirds-with.html"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Part des navires entendus mais absents du suivi AIS",
+    "unit": "%",
+    "data": [
+     [
+      "Fous de Bassan, mesuré",
+      32
+     ],
+     [
+      "Fous de Bassan, estimé",
+      57
+     ],
+     [
+      "Puffins des Baléares, mesuré",
+      12
+     ],
+     [
+      "Puffins des Baléares, estimé",
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "avoir maille à partir",
+   "r": "Avoir un différend avec quelqu’un, à l’origine pour une chose de peu d’importance.",
+   "x": "Avoir maille à partir avec quelqu’un, c’est être en conflit avec lui, se disputer. Le registre est soutenu ; l’expression s’emploie surtout à l’écrit, souvent à propos de la justice ou de l’administration.\nExemple : Le promoteur a eu maille à partir avec les services de l’urbanisme pendant trois ans.\nOrigine : selon l’Académie française, la maille était la plus petite monnaie en circulation, et partir a ici son sens ancien de partager, que l’on retrouve dans répartition. Une maille ne pouvant se diviser, devoir la partager promettait une querelle sans issue.",
+   "q": "Que veut dire « avoir maille à partir » ?",
+   "a": "Avoir un différend, une dispute avec quelqu’un. La maille était une petite monnaie impossible à partager.",
+   "u": "https://www.academie-francaise.fr/avoir-maille-partir"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "sans coup férir",
+   "r": "Sans avoir à combattre ; par extension, sans rencontrer de résistance ni de difficulté.",
+   "x": "Au sens propre, obtenir quelque chose sans coup férir, c’est l’emporter sans livrer bataille. Au figuré, c’est réussir sans opposition. Le registre est littéraire ou journalistique.\nExemple : Le texte a été adopté sans coup férir, l’opposition ayant quitté l’hémicycle.\nOrigine : férir, du latin ferire, voulait dire frapper. D’après le Trésor de la langue française, la locution est attestée dès le début du XIIIe siècle dans le Lancelot. Le verbe ne survit plus que dans cette expression et dans son participe passé, féru, d’abord « frappé », puis « épris », enfin « passionné ».",
+   "q": "Que veut dire « sans coup férir » ?",
+   "a": "Sans combattre, sans rencontrer de résistance. Férir signifiait frapper ; il en reste aussi l’adjectif féru.",
+   "u": "https://www.cnrtl.fr/definition/f%C3%A9rir"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "au débotté",
+   "r": "Dès l’arrivée, à l’improviste, sans laisser le temps de se préparer.",
+   "x": "Prendre quelqu’un au débotté, c’est le saisir au moment où il arrive, avant qu’il ait pu souffler ; répondre au débotté, c’est répondre sur-le-champ, sans préparation. Le registre est soutenu, un peu vieilli. On écrit parfois « au débotter ».\nExemple : Interrogée au débotté à la sortie de la réunion, la ministre n’a pas voulu commenter les chiffres.\nOrigine : le débotté est, au sens propre, le moment où l’on retire ses bottes en rentrant. Selon le Dictionnaire de l’Académie française, le nom est attesté au XVIIIe siècle et la locution au XIXe.",
+   "q": "Que veut dire « au débotté » ?",
+   "a": "À l’improviste, dès l’arrivée. Le débotté est le moment où le cavalier retire ses bottes.",
+   "u": "https://www.dictionnaire-academie.fr/article/A9D0235-A"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "de guerre lasse",
+   "r": "En renonçant à résister, après s’être longtemps opposé.",
+   "x": "Faire quelque chose de guerre lasse, c’est céder par épuisement, non par conviction. La locution suppose une longue résistance préalable. Le registre est courant à soutenu.\nExemple : De guerre lasse, les riverains ont fini par accepter le tracé de la déviation.\nOrigine : le Dictionnaire de l’Académie française range la locution sous l’adjectif las, lasse, du latin lassus, « harassé ». Il n’explique pas pourquoi c’est la guerre, et non celui qui la mène, qui est dite lasse. Plusieurs explications de ce féminin circulent ; aucune n’est donnée comme établie dans les dictionnaires consultés.",
+   "q": "Que veut dire « de guerre lasse » ?",
+   "a": "En cédant par lassitude, après une longue résistance. L’origine du féminin « lasse » n’est pas établie.",
+   "u": "https://www.dictionnaire-academie.fr/article/A9L0373"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "faire florès",
+   "r": "Obtenir un succès brillant, connaître une grande vogue.",
+   "x": "Une idée, une mode ou un mot qui fait florès rencontre un vif succès et se répand. Le registre est littéraire.\nExemple : L’expression « sobriété énergétique » a fait florès à partir de l’hiver 2022.\nOrigine : incertaine, de l’aveu du Trésor de la langue française. La locution est attestée en 1638 dans une lettre de Richelieu. L’hypothèse la plus probable la rattache au provençal faire flori, « être prospère », du latin floridus, « fleuri ». Une autre, jugée moins solide, y voit le nom d’un héros de roman de chevalerie, Florès de Grèce.",
+   "q": "Que veut dire « faire florès » ?",
+   "a": "Avoir un grand succès, être très en vogue. Origine incertaine, peut-être le provençal faire flori.",
+   "u": "https://www.cnrtl.fr/definition/faire%20flor%C3%A8s/locution"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "étiage",
+   "r": "Niveau le plus bas d’un cours d’eau ; au figuré, le point le plus bas atteint par quelque chose.",
+   "x": "L’étiage est le niveau moyen des basses eaux d’une rivière, à partir duquel on mesure les crues ; par extension, son débit le plus faible de l’année. Au figuré, le mot désigne un minimum. C’est un terme technique d’hydrologie passé dans la langue soutenue. Il est souvent employé à tort pour un niveau quelconque, voire un maximum.\nExemple : En août, la Loire à l’étiage oblige à réduire la puissance de plusieurs réacteurs.\nOrigine : dérivé irrégulier d’étier, un canal côtier. Le Trésor de la langue française le relève en 1783 chez l’ingénieur Perronet, dans la description du pont de Neuilly.",
+   "q": "Que veut dire « étiage » ?",
+   "a": "Le niveau le plus bas d’un cours d’eau et, au figuré, le point le plus bas. Ce n’est jamais un maximum.",
+   "u": "https://www.cnrtl.fr/definition/%C3%A9tiage"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "ubac",
+   "r": "Versant d’une montagne exposé au nord, donc à l’ombre ; son contraire est l’adret.",
+   "x": "L’ubac est le versant d’une vallée tourné vers le nord, celui qui reçoit le moins de soleil : plus froid, plus humide, souvent boisé. L’adret, exposé au sud, porte traditionnellement les villages et les cultures. C’est un terme de géographie.\nExemple : Le hameau est à l’adret ; en face, l’ubac est resté couvert de sapins.\nOrigine : mot dialectal du Sud-Est, issu du latin opacus, « qui est à l’ombre », par le latin médiéval ubacum. Attesté en provençal dès 1431, il n’entre dans le français des géographes qu’au début du XXe siècle, notamment chez Vidal de La Blache en 1908.",
+   "q": "Que veut dire « ubac » ?",
+   "a": "Le versant d’une montagne exposé au nord, à l’ombre. Du latin opacus ; son contraire est l’adret.",
+   "u": "https://www.cnrtl.fr/definition/ubac/nom"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "thuriféraire",
+   "r": "Personne qui loue quelqu’un ou quelque chose sans mesure ; flatteur.",
+   "x": "Au sens propre, le thuriféraire est le clerc qui porte l’encensoir pendant les cérémonies solennelles. Au figuré, bien plus courant, c’est celui qui encense : un admirateur zélé, un flatteur. Le mot est soutenu et presque toujours péjoratif. Son contraire est le détracteur.\nExemple : Le projet a ses thuriféraires au ministère et ses détracteurs à la Cour des comptes.\nOrigine : du latin médiéval thuriferarius, formé sur thus, « encens », et ferre, « porter ». Le Trésor de la langue française date le sens liturgique de 1690 et le sens figuré de 1801.",
+   "q": "Que veut dire « thuriféraire » ?",
+   "a": "Un flatteur, quelqu’un qui encense sans mesure. Au sens propre : le porteur d’encensoir.",
+   "u": "https://www.cnrtl.fr/definition/thurif%C3%A9raire"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "palimpseste",
+   "r": "Manuscrit dont on a effacé le premier texte pour en écrire un autre ; au figuré, ce qui laisse deviner des états antérieurs.",
+   "x": "Un palimpseste est un parchemin que des copistes ont gratté pour le réemployer, et où l’ancien texte reste parfois lisible sous le nouveau. Au figuré, le mot désigne une œuvre, un lieu ou une mémoire où des couches anciennes transparaissent sous les récentes. Le registre est savant.\nExemple : Le centre-ville est un palimpseste : sous le parking, la halle ; sous la halle, le couvent.\nOrigine : du grec palimpsêstos, « qu’on gratte pour écrire de nouveau », de palin, « de nouveau », et psaô, « gratter ». Le sens figuré est relevé chez Baudelaire en 1860, selon le Trésor de la langue française.",
+   "q": "Que veut dire « palimpseste » ?",
+   "a": "Un parchemin gratté puis réécrit ; au figuré, ce qui garde la trace de ses états précédents.",
+   "u": "https://www.cnrtl.fr/definition/palimpseste"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "atermoyer",
+   "r": "Remettre à plus tard, chercher à gagner du temps au lieu de décider.",
+   "x": "Atermoyer, c’est différer une décision ou une réponse par des délais et des faux-fuyants. Le verbe est soutenu et comporte un reproche : celui qui atermoie pourrait décider et ne le fait pas.\nExemple : Après deux ans à atermoyer, la copropriété a enfin voté les travaux d’isolation.\nOrigine : dérivé de terme, par l’ancien français termoier, « ajourner, vendre à terme ». Le sens premier est juridique et commercial : reporter l’échéance d’un paiement. L’emploi moderne, « user de délais », est relevé chez Victor Hugo en 1864 par le Trésor de la langue française.",
+   "q": "Que veut dire « atermoyer » ?",
+   "a": "Remettre à plus tard pour gagner du temps. À l’origine : reporter le terme, l’échéance d’un paiement.",
+   "u": "https://www.cnrtl.fr/definition/atermoyer"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "L’effet Matthieu",
+   "r": "Mécanisme par lequel un avantage initial, même minime, attire de nouveaux avantages et creuse les écarts.",
+   "x": "L’effet Matthieu désigne un avantage cumulatif : ceux qui ont déjà reçoivent davantage. Le sociologue américain Robert K. Merton le formule dans la revue Science en janvier 1968, avec Harriet Zuckerman : à contribution égale, le chercheur déjà célèbre recueille l’essentiel du crédit. Le nom renvoie à la parabole des talents, dans l’Évangile selon Matthieu.\nExemple : aux Pays-Bas, une étude de 2018 a comparé des candidats à une bourse de recherche classés juste au-dessus et juste au-dessous du seuil d’attribution. Les premiers ont obtenu plus du double de financements dans les huit années suivantes.\nAujourd’hui : le concept sert à analyser les inégalités scolaires (Keith Stanovich l’a appliqué à la lecture) ou les réseaux. Principale critique : il n’est pas universel ; en lecture, des travaux montrent aussi des rattrapages.",
+   "q": "Qui a formulé l’effet Matthieu, et que décrit-il ?",
+   "a": "Le sociologue Robert K. Merton, en 1968 : un avantage initial en attire d’autres. En science, le chercheur déjà reconnu reçoit plus de crédit à travail égal.",
+   "u": "https://en.wikipedia.org/wiki/Matthew_effect"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "Le voile d’ignorance",
+   "r": "Expérience de pensée : choisir les règles d’une société sans savoir quelle place on y occupera.",
+   "x": "Le voile d’ignorance est un dispositif imaginé par le philosophe américain John Rawls dans Théorie de la justice (1971). Des personnes choisissent les principes de leur société sans connaître leur classe, leur sexe, leurs talents ni leurs convictions : impossible de tailler les règles à son avantage. Selon Rawls, elles choisiraient des libertés égales pour tous, l’égalité des chances et la protection des plus mal lotis, par prudence : c’est la règle du maximin, préférer l’option dont le pire résultat est le moins mauvais.\nExemple : fixer un minimum vieillesse sans savoir si l’on finira sa vie aisé ou sans ressources.\nAujourd’hui : l’argument nourrit les débats sur la fiscalité ou la santé. L’économiste John Harsanyi juge le maximin irrationnel : on viserait plutôt le bien-être moyen. Le philosophe Michael Sandel objecte qu’un individu privé de ses valeurs ne peut plus rien choisir.",
+   "q": "Qu’ignorent les personnes placées sous le voile d’ignorance de Rawls ?",
+   "a": "Leur place dans la société : classe, sexe, talents, convictions. Elles doivent donc choisir des règles acceptables quelle que soit la position qu’elles occuperont.",
+   "u": "https://plato.stanford.edu/archives/win2020/entries/original-position/"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "La dépendance au sentier",
+   "r": "Idée que les choix passés, même faits par hasard, verrouillent durablement les options présentes.",
+   "x": "La dépendance au sentier (path dependence) désigne une situation où le résultat dépend de l’enchaînement des décisions passées, pas seulement des conditions actuelles. L’historien de l’économie Paul David la popularise en 1985 avec le clavier QWERTY, imposé tôt par les écoles de dactylographie. Brian Arthur en donne le mécanisme : quand une technique rapporte d’autant plus que d’autres l’adoptent, un petit avantage de départ suffit à en faire la norme.\nExemple : l’écartement des voies ferrées, 1,435 mètre, vient des wagonnets de mine que connaissait George Stephenson et s’est imposé contre l’avis de nombreux ingénieurs.\nAujourd’hui : le concept éclaire l’inertie des réseaux et des institutions. Principale critique, celle des économistes Liebowitz et Margolis : les cas de mauvais standard durablement imposé sont rares ; le clavier concurrent Dvorak ne ferait gagner que 2 à 6 %.",
+   "q": "Quel exemple Paul David a-t-il utilisé en 1985 pour illustrer la dépendance au sentier ?",
+   "a": "Le clavier QWERTY : adopté tôt, il est resté la norme par effet d’entraînement. Ses critiques contestent toutefois qu’il soit nettement inférieur à ses concurrents.",
+   "u": "https://eh.net/encyclopedia/path-dependence/"
+  }
+ ]
+}
