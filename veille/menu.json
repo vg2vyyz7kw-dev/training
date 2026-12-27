@@ -1,0 +1,32 @@
+{
+ "note": "Sujets choisis pour les textes de fond. Une date absente : le sujet est choisi le matin même, dans le domaine du jour.",
+ "fil_rouge": {
+  "theme": "Arbres et forêts",
+  "jour": "mercredi",
+  "jusqu_au": "2027-01-27"
+ },
+ "jours": {
+  "2026-12-28": {
+   "fond": "Le paradoxe de Jevons : quand l'efficacité énergétique fait consommer plus",
+   "zoom": "L'écart entre la consommation calculée et la consommation mesurée d'un bâtiment : d'où il vient, comment le réduire"
+  },
+  "2026-12-29": {
+   "fond": "D'où vient l'argent de l'État et où va-t-il : lire un budget, comprendre déficit et dette"
+  },
+  "2026-12-30": {
+   "fond": "Comment un arbre fait monter l'eau à trente mètres sans pompe",
+   "zoom": "La flexibilité électrique des bâtiments : effacement, pilotage et marchés"
+  },
+  "2026-12-31": {
+   "fond": "Pourquoi un vélo tient debout : une question de physique moins simple qu'il n'y paraît"
+  },
+  "2027-01-01": {
+   "fond": "Les transitions énergétiques du passé : du bois au charbon puis au pétrole, substitution ou empilement ?",
+   "zoom": "Simuler un quartier entier : les modèles énergétiques à l'échelle urbaine"
+  },
+  "2027-01-02": {
+   "fond": "Ce que l'endurance change dans le corps : cœur, vaisseaux, mitochondries"
+  }
+ },
+ "envies": []
+}
