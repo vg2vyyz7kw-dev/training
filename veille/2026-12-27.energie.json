@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Heures creuses : 9,3 millions de clients basculent en horaires été-hiver",
+   "n": "9,3 M de clients, du 1er déc. 2026 à oct. 2027",
+   "x": "Depuis le 1er décembre, Enedis déploie la deuxième phase de la réforme des heures creuses demandée par le régulateur (tarif de réseau Turpe 7). Elle touche 9,3 millions de clients, par vagues jusqu’à fin octobre 2027. La première phase en avait déplacé 1,7 million entre novembre 2025 et mai 2026.\nLa nouveauté est la saisonnalité. En hiver (1er novembre au 31 mars), les heures creuses se placent entre 11 h et 17 h et entre 21 h et 7 h ; en été, entre 10 h et 18 h et entre 23 h et 7 h. Toujours 8 heures par jour, dont au moins 5 consécutives la nuit. Selon Enedis, la phase 1 a déplacé jusqu’à 1 GW vers 15 h.\nPour un bureau d’études : les scénarios de relance des ballons d’eau chaude, de recharge de véhicules ou de pilotage calés sur « 22 h - 6 h » deviennent faux pour une part du parc. En simulation, le calendrier tarifaire devient une entrée saisonnière.",
+   "r": "Les heures creuses deviennent saisonnières : 8 heures par jour, dont 5 au moins la nuit, le reste en milieu de journée, pour 9,3 millions de clients d’ici octobre 2027.",
+   "m": "Le ballon d’eau chaude qui chauffait à minuit chauffera aussi à l’heure du déjeuner, quand le solaire produit.",
+   "p": "Source : le gestionnaire de réseau lui-même. Le « 1 GW déplacé » est une puissance maximale, pas une énergie ni une économie. Les plages annoncées sont des fenêtres possibles : les horaires réels dépendent de chaque point de livraison, et l’effet sur la pointe d’hiver n’est pas encore mesuré.",
+   "q": "Dans quelles fenêtres les heures creuses peuvent-elles être placées en hiver et en été ?",
+   "a": "Hiver : 11 h-17 h et 21 h-7 h. Été : 10 h-18 h et 23 h-7 h. Toujours 8 heures par jour, dont au moins 5 consécutives la nuit.",
+   "u": "https://www.enedis.fr/magazine/heures-creuses-ce-qui-change-partir-du-1er-decembre-2026",
+   "s": "Enedis, 9 novembre 2026",
+   "v": {
+    "type": "vs",
+    "title": "Fenêtres possibles des heures creuses (phase 2, Enedis)",
+    "a": {
+     "t": "Hiver (1er nov. - 31 mars)",
+     "l": [
+      "Journée : 11 h à 17 h",
+      "Nuit : 21 h à 7 h",
+      "Exemple : 6 h la nuit, 2 h le jour",
+      "8 h par jour au total"
+     ]
+    },
+    "b": {
+     "t": "Été (1er avr. - 31 oct.)",
+     "l": [
+      "Journée : 10 h à 18 h",
+      "Nuit : 23 h à 7 h",
+      "Exemple : 5 h la nuit, 3 h le jour",
+      "8 h par jour au total"
+     ]
+    }
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "RTE actualise ses Futurs énergétiques : le chauffage électrique doit accélérer",
+   "n": "650 000 logements/an à électrifier en 2030 (490 000 en 2024)",
+   "x": "RTE a publié le 2 décembre le premier volet de l’actualisation de ses « Futurs énergétiques », sur les trajectoires 2050-2060. Le volet économique est attendu début 2027.\nCôté bâtiment, la trajectoire médiane suppose qu’environ 650 000 résidences principales passent chaque année au chauffage électrique en 2030, contre 490 000 en 2024. Il équiperait près de 70 % des logements en 2050, avec toujours plus de pompes à chaleur. Les rénovations d’ampleur restent en retard : environ 91 000 en 2024 et 120 000 en 2025, pour 250 000 visées par an. La consommation médiane atteindrait environ 810 TWh en 2050.\nPour un bureau d’études : électrifier sans rénover reporte le problème sur la pointe de froid, pour laquelle RTE juge les centrales thermiques durablement nécessaires. Une étude de quartier doit donc sortir une puissance appelée par grand froid, pas seulement des kWh annuels.",
+   "r": "La trajectoire médiane de RTE suppose 650 000 logements par an convertis au chauffage électrique en 2030, alors que les rénovations d’ampleur plafonnent à 120 000 pour 250 000 visées.",
+   "m": "On électrifie cinq fois plus vite qu’on ne rénove en profondeur : 650 000 contre 120 000 par an.",
+   "p": "Ce sont des scénarios, pas des prévisions : RTE présente la hausse de consommation comme une rupture à réaliser. Seule la première moitié du dossier a été lue ici, et les chiffres de pointe et de réseau n’y figurent pas. Les TWh cités sont arrondis.",
+   "q": "Combien de rénovations d’ampleur en 2025 selon RTE, et pour quel objectif annuel ?",
+   "a": "Environ 120 000 en 2025 (91 000 en 2024), pour un objectif de 250 000 par an dans la stratégie nationale bas carbone.",
+   "u": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+   "s": "RTE, point d’étape du 2 décembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Rénovations d’ampleur par an : réalisé et objectif (RTE)",
+    "unit": "logements/an",
+    "data": [
+     [
+      "2024",
+      91000
+     ],
+     [
+      "2025",
+      120000
+     ],
+     [
+      "objectif",
+      250000
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Pompes à chaleur en Europe : +11 % au premier semestre 2026, selon la filière",
+   "n": "2,9 M d’unités en 2025 (+13 %), +11 % au S1 2026",
+   "x": "L’association européenne de la pompe à chaleur (EHPA) a publié le 17 décembre son bilan annuel. Les ventes ont progressé de 13 % en 2025, à 2,9 millions d’unités résidentielles dans 21 pays, puis de 11 % au premier semestre 2026 dans 12 pays. Elle relie ce rebond à la hausse du pétrole et du gaz après la fermeture du détroit d’Ormuz. En Allemagne, la pompe à chaleur dépasse la moitié des générateurs neufs.\nCôté politique, les ministres européens de l’énergie viennent de rejeter une taxation de l’électricité alignée sur celle du gaz. La filière demande que les recettes du futur marché carbone des bâtiments (ETS2) financent l’équipement des ménages modestes : plus de 70 organisations ont signé.\nPour un bureau d’études : en coût global, c’est le rapport entre prix de l’électricité et prix du gaz, et sa trajectoire, qu’il faut tester en sensibilité avant le rendement saisonnier.",
+   "r": "Le marché européen de la pompe à chaleur est reparti : +13 % en 2025 et +11 % au premier semestre 2026, porté par le prix du gaz plus que par la réglementation.",
+   "m": "Si l’électricité coûte plus de trois fois le gaz, une pompe à chaleur de rendement 3 ne fait rien gagner sur la facture.",
+   "p": "Bilan rédigé par l’association des fabricants : les périmètres changent d’un chiffre à l’autre (21 pays en 2025, 12 pays au premier semestre 2026) et aucun détail par pays n’est donné. La part attribuée à la crise d’Ormuz est une interprétation, pas une mesure.",
+   "q": "Quelle variable économique conditionne le plus la rentabilité d’une pompe à chaleur face à une chaudière gaz ?",
+   "a": "Le rapport entre le prix du kWh d’électricité et celui du kWh de gaz, à comparer au rendement saisonnier de la machine.",
+   "u": "https://ehpa.org/news-and-resources/news/eight-things-that-mattered-for-heat-pumps-in-2026/",
+   "s": "EHPA, 17 décembre 2026",
+   "v": {
+    "type": "part",
+    "title": "Pompes à chaleur à eau assemblées en Europe (selon l’EHPA)",
+    "value": 80,
+    "total": 100,
+    "label": "80 % assemblées en Europe, sur plus de 300 sites"
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "Tertiaire au 1er janvier 2027 : pas de mur GTB, mais des contrôles CEE renforcés",
+   "n": "GTB 70-290 kW : échéance reportée au 1er janv. 2030",
+   "x": "Le 1er janvier 2027 devait être la date limite pour équiper d’une gestion technique (décret BACS) les bâtiments tertiaires existants de 70 à 290 kW de chauffage ou de climatisation. Le décret du 26 décembre 2025 a repoussé cette échéance au 1er janvier 2030. Au-delà de 290 kW, l’obligation court depuis 2025.\nCe qui change vraiment concerne les certificats d’économies d’énergie. Le contrôle sur site des fiches pompes à chaleur passe de 50 à 75 % des opérations en 2027, avant 100 % en 2028. Le taux minimal monte de 15 à 20 % pour de nombreuses fiches tertiaires et industrielles, et le seuil toléré d’opérations non satisfaisantes descend de 14 à 12 %. Côté décret tertiaire, les consommations 2026 se déclarent sur OPERAT avant le 30 septembre 2027.\nPour un bureau d’études : un dossier CEE se monte comme s’il allait être contrôlé. Dimensionnement, puissances et régulation doivent correspondre à ce qui est posé.",
+   "r": "L’obligation de GTB pour les bâtiments de 70 à 290 kW est repoussée à 2030, mais les opérations CEE de pompes à chaleur seront contrôlées sur site à 75 % en 2027.",
+   "m": "Trois pompes à chaleur tertiaires sur quatre financées par les CEE recevront la visite d’un contrôleur en 2027.",
+   "p": "Synthèse d’un cabinet de conseil en CEE, limitée aux textes parus au Journal officiel au 21 décembre 2026. Plusieurs sites professionnels affichent encore l’ancienne date du 1er janvier 2027 pour la GTB : à vérifier sur le décret lui-même. Selon le Gimelec, 16 % des sites concernés étaient conformes en 2025.",
+   "q": "À quelle date les bâtiments tertiaires existants de 70 à 290 kW doivent-ils être équipés d’une GTB ?",
+   "a": "Au 1er janvier 2030, depuis le décret du 26 décembre 2025. L’ancienne échéance était le 1er janvier 2027. Au-delà de 290 kW : depuis le 1er janvier 2025.",
+   "u": "https://tera-energie.fr/cee-2027-ce-qui-change-1er-janvier/",
+   "s": "Tera Énergie, 22 décembre 2026",
+   "v": {
+    "type": "time",
+    "title": "Tertiaire : GTB, contrôles CEE et déclaration OPERAT",
+    "data": [
+     [
+      "1er janv. 2025",
+      "GTB obligatoire au-delà de 290 kW"
+     ],
+     [
+      "1er janv. 2027",
+      "Contrôles CEE pompes à chaleur à 75 %"
+     ],
+     [
+      "30 sept. 2027",
+      "Déclaration OPERAT des consommations 2026"
+     ],
+     [
+      "2028",
+      "Contrôles CEE pompes à chaleur à 100 %"
+     ],
+     [
+      "1er janv. 2030",
+      "GTB obligatoire de 70 à 290 kW"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "t": "RE2020 : dans un an, le palier carbone 2028 abaisse les plafonds d’environ 10 %",
+   "n": "Maison : 530 → 475 kg CO2e/m² au 1er janv. 2028",
+   "x": "Les permis déposés en 2027 seront les derniers jugés sur le palier 2025 de la RE2020. Au 1er janvier 2028, le plafond de l’indicateur carbone des produits et du chantier (Ic construction) passe, en valeur de référence, de 530 à 475 kg CO2e/m² pour une maison et de 650 à 580 en logement collectif. Le palier 2031 est déjà écrit : 415 et 490.\nL’indicateur carbone de l’énergie se resserre aussi pour les bâtiments raccordés à un réseau de chaleur : de 320 à 260 kg CO2e/m² en collectif, de 200 à 160 en maison. Le décret du 18 mars 2026 a ajusté des modulations sans toucher à ces valeurs.\nPour un bureau d’études : les opérations en esquisse aujourd’hui déposeront souvent leur permis en 2028. Il faut les tester dès maintenant contre 475 ou 580, et repérer les lots encore saisis avec des données environnementales par défaut, les plus pénalisantes.",
+   "r": "Au 1er janvier 2028, le plafond Ic construction de référence passe à 475 kg CO2e/m² en maison et 580 en collectif, soit environ 10 % de moins qu’aujourd’hui.",
+   "m": "640, 530, 475, 415 : l’escalier carbone d’une maison neuve, une marche tous les trois ans.",
+   "p": "Valeurs reprises d’un site professionnel à jour au 9 septembre 2026, non revérifiées ici sur le texte officiel. D’autres évolutions sur le confort d’été et la trajectoire carbone ont été annoncées sans détail. Les modulations (surface, zone, fondations) font varier le plafond d’un projet à l’autre.",
+   "q": "Quels sont les plafonds Ic construction de référence d’une maison aux paliers 2025, 2028 et 2031 ?",
+   "a": "530, puis 475, puis 415 kg CO2e/m², avant modulations. Pour le logement collectif : 650, 580 et 490.",
+   "u": "https://www.constructiondurable.net/re-2028-et-re-2031-tout-savoir/",
+   "s": "Construction Durable, mis à jour le 17 septembre 2026",
+   "v": {
+    "type": "bar",
+    "title": "Ic construction de référence, maison individuelle (RE2020)",
+    "unit": "kg CO2e/m²",
+    "data": [
+     [
+      "2022-2024",
+      640
+     ],
+     [
+      "2025-2027",
+      530
+     ],
+     [
+      "2028-2030",
+      475
+     ],
+     [
+      "2031 et après",
+      415
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Retour terrain",
+   "t": "Enveloppe mesurée à la réception : une maison passive à 30 % de sa cible",
+   "n": "Ubât mesuré 0,88 → 0,46 W/m².K après rénovation",
+   "x": "Le protocole Sereine (CSTB et Cerema, financé par les certificats d’économies d’énergie) mesure en deux à trois jours les déperditions réelles d’une maison vide : chauffage par modules pilotés, ventilation obturée, au moins 10 °C d’écart avec l’extérieur. On en tire un coefficient de déperdition global, ramené à un Ubât en W/m².K. Plus de 150 maisons ont été testées, dont 74 opérations analysées dans la seconde campagne, en majorité des rénovations.\nDeux cas présentés en mars 2025. Une maison de 1956 rénovée au niveau passif : avant travaux, Ubât de 0,88 W/m².K et perméabilité à l’air de 1,56 m3/h.m² ; après, 0,46 et 0,1. Les déperditions baissent de 62 %, sans atteindre la cible. Une maison passive neuve en ossature bois, très étanche (0,05 m3/h.m²), est mesurée à 0,27 W/m².K, soit 30 % d’écart avec sa cible.\nCauses avancées : des matériaux qui sèchent encore, une isolation inachevée le jour du test, un bâti ancien difficile à décrire. En rénovation, environ la moitié des écarts sont favorables. Sur les 25 maisons neuves du programme DIANE, le Ubât mesuré dépassait toujours le calcul, un quart seulement approchant la cible.\nPour un bureau d’études : une excellente étanchéité à l’air ne prouve pas une bonne isolation. Dans un modèle calibré, le Ubât réglementaire est une hypothèse à encadrer : marge défavorable en neuf, incertitude dans les deux sens en rénovation.",
+   "r": "Mesurée en trois jours à la réception, l’isolation réelle s’écarte souvent du calcul : 30 % sur une maison passive neuve, et un quart seulement des 25 maisons DIANE proches de la cible.",
+   "m": "Le test d’étanchéité vérifie que le manteau ne laisse pas passer le vent, pas qu’il est assez épais.",
+   "p": "Deux exemples choisis pour un congrès, sans incertitude chiffrée ni valeur cible publiée. Échantillons de maisons volontaires, donc peu représentatifs. La mesure à la réception saisit un bâtiment qui sèche encore : une partie de l’écart peut se résorber. Aucune consommation réelle n’est suivie ici.",
+   "q": "Qu’ont montré les mesures du programme DIANE sur 25 maisons neuves ?",
+   "a": "Un Ubât mesuré toujours supérieur au calcul : un quart des maisons proches de la cible, trois quarts avec un écart défavorable significatif, sans lien avec le niveau visé.",
+   "u": "https://www.passibat.fr/wp-content/uploads/2025/04/18-03_14h50_Retour-dexperience-du-programme-PROFEEL-Sereine.pdf",
+   "s": "CSTB et Cerema, congrès Passibat, mars 2025",
+   "v": {
+    "type": "bar",
+    "title": "Ubât mesuré (protocole Sereine) : maison de 1956 rénovée et passive neuve",
+    "unit": "W/m².K",
+    "data": [
+     [
+      "1956, avant travaux",
+      0.88
+     ],
+     [
+      "1956, après travaux",
+      0.46
+     ],
+     [
+      "passive neuve",
+      0.27
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Recherche",
+   "t": "Modèle de quartier calé sur 9 472 compteurs horaires : la pointe prédite à 2 % près",
+   "n": "CV(RMSE) horaire : 31,4 % → 19,7 % après calage",
+   "x": "La question : un modèle énergétique de quartier peut-il prédire la pointe électrique d’été vue par un poste source ? L’équipe du laboratoire de Berkeley (Zhang, Sun, Hong et collègues) l’a testé à Portland, dans l’Oregon.\nLes données : les courbes horaires d’environ 9 472 compteurs communicants d’un même poste, résidentiels à 90 %, en 2021 pour le calage et en 2023 pour la validation. Chaque bâtiment est simulé sous EnergyPlus.\nLa méthode ajuste la diversité du parc en quatre étapes : puissances internes relevées de 10 % ; horaires d’occupation diversifiés, avec 60 % de foyers présents en journée ; ventilation naturelle dans 80 % des logements ; 30 % des logements ne climatisant qu’au-delà de 30 °C.\nRésultat : l’erreur horaire CV(RMSE) passe de 31,4 % à 19,7 %, et l’erreur sur la pointe journalière en canicule de 14,4 % à 2,6 %. En 2023, sans retouche : 20,9 % et 2,0 %. Relever les consignes de 2 °C entre 17 h et 21 h réduirait la pointe du poste de 6,1 %.\nLimites : le lien compteur-bâtiment est estimé, le gaz est inconnu donc l’hiver mal calé, et les auteurs admettent un risque de surajustement.\nPour la simulation : à l’échelle du quartier, la pointe dépend de la dispersion des comportements. Des scénarios identiques partout fabriquent une pointe trop haute.",
+   "r": "Calé sur des courbes horaires agrégées, un modèle de quartier prédit la pointe de canicule à 2 % près, à condition de diversifier les horaires et les consignes entre logements.",
+   "m": "Si tous les logements simulés rentrent à 18 h et lancent la climatisation ensemble, la pointe est fausse.",
+   "p": "Un seul poste, un climat tempéré, une pointe d’été et de la climatisation : rien n’est démontré pour une pointe de chauffage en hiver. Les parts ajustées (60 %, 80 %, 30 %) sont calées sur le résultat, pas observées. L’article contient de légères incohérences de chiffres d’une section à l’autre.",
+   "q": "Dans cette étude de Portland, quelle étape de calage réduit le plus l’erreur sur la pointe ?",
+   "a": "La diversification des horaires d’occupation entre logements : l’erreur horaire tombe de 31,4 % à 21,7 % et l’erreur de pointe en canicule à 5,4 %.",
+   "u": "https://www.sciencedirect.com/science/article/pii/S0306261925020781",
+   "s": "Zhang et al., Applied Energy, vol. 407, mars 2026",
+   "v": {
+    "type": "bar",
+    "title": "Erreur sur la pointe journalière en canicule, modèle de quartier (Portland)",
+    "unit": "%",
+    "data": [
+     [
+      "modèle initial (2021)",
+      14.4
+     ],
+     [
+      "après calage (2021)",
+      2.6
+     ],
+     [
+      "validation (2023)",
+      2.0
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Jargon",
+   "t": "Foisonnement : pourquoi la pointe d’un quartier est inférieure à la somme des pointes",
+   "n": "Coefficient 0,8 : 5 586 kW additionnés → 4 469 kW",
+   "x": "Le foisonnement désigne le fait que les besoins de plusieurs bâtiments n’atteignent pas leur maximum au même instant. Le coefficient de foisonnement, ou de simultanéité, est le rapport entre la pointe réellement appelée par l’ensemble et la somme des pointes individuelles : il vaut au plus 1.\nOrdre de grandeur : dans une étude wallonne de réseau de chaleur, 431 logements à 12,96 kW donnent 5 586 kW en addition simple. Avec un coefficient de 0,8, la puissance à installer tombe à environ 4 469 kW.\nConfusion à éviter : ce n’est ni le facteur de charge, qui compare l’énergie annuelle à la puissance maximale d’un équipement, ni un abattement sur les besoins. Les kWh restent les mêmes, seule la puissance simultanée diminue.\nPour un bureau d’études : en simulation de quartier, le foisonnement se calcule en sommant les courbes heure par heure. Encore faut-il des scénarios d’occupation différents d’un bâtiment à l’autre, sinon le modèle redonne 1.",
+   "r": "Le coefficient de foisonnement est le rapport entre la pointe simultanée d’un ensemble et la somme des pointes individuelles : il réduit la puissance à installer, jamais l’énergie.",
+   "m": "Dans un immeuble, tout le monde ne prend pas sa douche à la même minute : la chaufferie n’a pas à le prévoir.",
+   "p": "La valeur de 0,8 vient d’un seul exemple, dans un rapport de 2010 dont cette section n’a pas été validée par son comité de suivi : c’est une illustration, pas une règle. La valeur réelle dépend du nombre d’abonnés, des usages, de l’eau chaude et du climat, et se vérifie sur des mesures en sous-station.",
+   "q": "Le foisonnement réduit-il l’énergie annuelle à fournir à un quartier ?",
+   "a": "Non. Il réduit seulement la puissance maximale simultanée, parce que les pointes ne coïncident pas. Les kWh annuels sont inchangés.",
+   "u": "https://www.old.cpdt.be/sites/default/files/expertise-reseauxdechaleur.pdf",
+   "s": "CPDT (Wallonie), rapport Réseau de chaleur, oct. 2010",
+   "v": {
+    "type": "bar",
+    "title": "431 logements à 12,96 kW : somme des pointes et puissance foisonnée (0,8)",
+    "unit": "kW",
+    "data": [
+     [
+      "somme des pointes",
+      5586
+     ],
+     [
+      "puissance foisonnée",
+      4469
+     ]
+    ]
+   }
+  }
+ ]
+}
