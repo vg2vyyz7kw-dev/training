@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 76",
+   "k": [
+    33,
+    16,
+    14,
+    5,
+    8
+   ],
+   "t": "EDF R&D — Ingénieur chercheur décarbonation des bâtiments",
+   "n": "Moret-sur-Loing (77) · CDI · télétravail non précisé · 41 à 59 k€",
+   "x": "À EDF Lab Les Renardières, développer et valider des outils d’aide à la décision pour la rénovation des bâtiments résidentiels et tertiaires, mener des études technico-économiques et contribuer aux modèles d’évolution de la demande d’énergie du parc. Outils : Python, Power BI, bases de données, simulations.\nPoste centré sur l’énergétique du bâtiment et l’analyse du parc, pour 5 ans d’expérience au moins, avec un salaire affiché. À vérifier : la page officielle n’a pas pu être ouverte aujourd’hui ; annonce lue sur un site relais, diffusée le 25 novembre 2026, référence 2026-186925.",
+   "u": "https://www.edf.fr/edf-recrute/offre/detail/2026-186925",
+   "s": "EDF recrute (lu via freehire.me), 25 novembre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 74",
+   "k": [
+    18,
+    28,
+    13,
+    8,
+    7
+   ],
+   "t": "Artelys — Data engineer senior",
+   "n": "Paris · CDI · télétravail jusqu’à 2 jours par semaine · salaire non précisé",
+   "x": "Concevoir et développer en Python, dans une architecture microservices, les chaînes de collecte, de nettoyage et de traitement de données, puis industrialiser et orchestrer les calculs de modèles statistiques et d’optimisation. Outils : Pandas, Polars, Airflow, Databricks, Dask, Docker, Kubernetes, PostgreSQL.\nPoste de data engineering autour de calculs d’optimisation, chez un éditeur spécialisé dans l’énergie, pour plus de 3 ans d’expérience. À vérifier : la part réelle des projets énergie dans le poste, et la date de publication, non précisée.",
+   "u": "https://taleez.com/apply/bh59e56mnupuq",
+   "s": "Page carrières Artelys (Taleez), date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 73",
+   "k": [
+    23,
+    25,
+    13,
+    5,
+    7
+   ],
+   "t": "TotalEnergies OneTech — Ingénieur optimisation des systèmes énergétiques hybrides",
+   "n": "Palaiseau · CDI · télétravail non précisé · salaire non précisé",
+   "x": "Faire évoluer un produit interne d’optimisation de systèmes hybrides (actifs raccordés au réseau, stockage, hydrogène vert) : nouvelles méthodes, code de niveau industriel, tests, analyses de sensibilité, documentation, mise en production. Outils : Python, Pyomo ou PuLP, solveurs Gurobi, CPLEX, IPOpt, GitHub.\nPoste qui associe modélisation de systèmes énergétiques et développement logiciel, pour 3 ans d’expérience au moins. À vérifier : le métier est l’optimisation de la production et du stockage, pas le bâtiment ; date de publication et télétravail non précisés.",
+   "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Engineer-in-optimization-for-hybrid-energy-systems/81682",
+   "s": "Site carrières TotalEnergies, date non précisée"
+  }
+ ]
+}
