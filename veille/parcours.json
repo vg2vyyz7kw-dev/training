@@ -1,0 +1,237 @@
+{
+ "note": "Programme des parcours de leçons de la veille. Deux pistes : « Dehors » le mercredi, « Corps » le samedi. Une leçon par semaine et par piste, écrite le matin de sa date. Le titre fixe le sujet ; la veille peut l'affiner sans le changer.",
+ "pistes": {
+  "dehors": {
+   "nom": "Dehors",
+   "jour": "mercredi",
+   "resume": "Comprendre ce qu'on voit dehors : arbres, océan, montagne."
+  },
+  "corps": {
+   "nom": "Corps",
+   "jour": "samedi",
+   "resume": "Comprendre son corps et la médecine : physiologie, preuves, grands mécanismes."
+  }
+ },
+ "parcours": [
+  {
+   "cle": "arbres",
+   "piste": "dehors",
+   "nom": "Arbres et forêts",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2026-12-30",
+     "titre": "Comment un arbre fait monter l'eau à trente mètres sans pompe"
+    },
+    {
+     "n": 2,
+     "date": "2027-01-06",
+     "titre": "Reconnaître un arbre en hiver : silhouette, écorce, bourgeons"
+    },
+    {
+     "n": 3,
+     "date": "2027-01-13",
+     "titre": "Sous la forêt : le sol, les racines et les champignons"
+    },
+    {
+     "n": 4,
+     "date": "2027-01-20",
+     "titre": "Feuillus et résineux : deux stratégies pour passer l'hiver"
+    },
+    {
+     "n": 5,
+     "date": "2027-01-27",
+     "titre": "La forêt française : son âge, sa gestion, sa santé face au climat"
+    }
+   ]
+  },
+  {
+   "cle": "ocean",
+   "piste": "dehors",
+   "nom": "L'océan",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2027-02-03",
+     "titre": "D'où viennent les vagues : le vent, le fetch et la houle"
+    },
+    {
+     "n": 2,
+     "date": "2027-02-10",
+     "titre": "Lire une vague : période, hauteur, déferlement"
+    },
+    {
+     "n": 3,
+     "date": "2027-02-17",
+     "titre": "Les marées : la Lune, le Soleil et les coefficients"
+    },
+    {
+     "n": 4,
+     "date": "2027-02-24",
+     "titre": "L'estran : vivre entre marée haute et marée basse"
+    },
+    {
+     "n": 5,
+     "date": "2027-03-03",
+     "titre": "Les courants : baïnes, courants de marée, grands courants océaniques"
+    },
+    {
+     "n": 6,
+     "date": "2027-03-10",
+     "titre": "Un littoral qui bouge : dunes, érosion, trait de côte"
+    },
+    {
+     "n": 7,
+     "date": "2027-03-17",
+     "titre": "L'océan et le climat : chaleur, carbone, niveau de la mer"
+    },
+    {
+     "n": 8,
+     "date": "2027-03-24",
+     "titre": "Oléron vue de la mer : pertuis, marais et estran de l'île"
+    }
+   ]
+  },
+  {
+   "cle": "montagne",
+   "piste": "dehors",
+   "nom": "La montagne",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2027-03-31",
+     "titre": "Comment naît une montagne : plaques, plis et failles"
+    },
+    {
+     "n": 2,
+     "date": "2027-04-07",
+     "titre": "Lire les roches : granite, calcaire, grès, et ce qu'elles changent pour le grimpeur"
+    },
+    {
+     "n": 3,
+     "date": "2027-04-14",
+     "titre": "L'érosion : glaciers, torrents, vallées en U et en V"
+    },
+    {
+     "n": 4,
+     "date": "2027-04-21",
+     "titre": "La météo de montagne : gradient de température, foehn, orages"
+    },
+    {
+     "n": 5,
+     "date": "2027-04-28",
+     "titre": "La neige et les avalanches : comment un manteau neigeux tient ou cède"
+    },
+    {
+     "n": 6,
+     "date": "2027-05-05",
+     "titre": "Les étages de végétation : de la forêt de plaine à la pelouse alpine"
+    },
+    {
+     "n": 7,
+     "date": "2027-05-12",
+     "titre": "Le corps en altitude : moins d'oxygène, ce qui s'adapte et en combien de temps"
+    },
+    {
+     "n": 8,
+     "date": "2027-05-19",
+     "titre": "Lire une carte et un relief : courbes de niveau, pente, itinéraire"
+    }
+   ]
+  },
+  {
+   "cle": "effort",
+   "piste": "corps",
+   "nom": "Le corps à l'effort",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2027-01-02",
+     "titre": "Ce que l'endurance change dans le corps : cœur, vaisseaux, mitochondries"
+    },
+    {
+     "n": 2,
+     "date": "2027-01-09",
+     "titre": "D'où vient l'énergie : glycogène, graisses, et ce qu'est vraiment le « mur »"
+    },
+    {
+     "n": 3,
+     "date": "2027-01-16",
+     "titre": "Le souffle : VO2max, seuils, et pourquoi on s'essouffle"
+    },
+    {
+     "n": 4,
+     "date": "2027-01-23",
+     "titre": "Le muscle : fibres, force, courbatures"
+    },
+    {
+     "n": 5,
+     "date": "2027-01-30",
+     "titre": "Tendons, os et cartilage : comment les tissus s'adaptent à la charge"
+    },
+    {
+     "n": 6,
+     "date": "2027-02-06",
+     "titre": "La récupération et le sommeil : ce qui se répare, et quand"
+    },
+    {
+     "n": 7,
+     "date": "2027-02-13",
+     "titre": "Chaleur, froid, hydratation : comment le corps règle sa température"
+    },
+    {
+     "n": 8,
+     "date": "2027-02-20",
+     "titre": "La fatigue et la douleur : ce que le cerveau décide pendant l'effort"
+    }
+   ]
+  },
+  {
+   "cle": "medecine",
+   "piste": "corps",
+   "nom": "Comprendre la médecine",
+   "lecons": [
+    {
+     "n": 1,
+     "date": "2027-02-27",
+     "titre": "Comment sait-on qu'un traitement marche : essai clinique, placebo, hasard"
+    },
+    {
+     "n": 2,
+     "date": "2027-03-06",
+     "titre": "Lire un résultat médical : risque relatif, risque absolu, faux positifs"
+    },
+    {
+     "n": 3,
+     "date": "2027-03-13",
+     "titre": "Les microbes : bactéries, virus, antibiotiques et résistance"
+    },
+    {
+     "n": 4,
+     "date": "2027-03-20",
+     "titre": "Le système immunitaire et les vaccins"
+    },
+    {
+     "n": 5,
+     "date": "2027-03-27",
+     "titre": "L'inflammation : utile, puis nuisible"
+    },
+    {
+     "n": 6,
+     "date": "2027-04-03",
+     "titre": "Voir dans le corps : radio, scanner, IRM, échographie"
+    },
+    {
+     "n": 7,
+     "date": "2027-04-10",
+     "titre": "Le cœur et les vaisseaux : tension, cholestérol, infarctus"
+    },
+    {
+     "n": 8,
+     "date": "2027-04-17",
+     "titre": "Le cancer : ce que c'est, et pourquoi le dépistage est un arbitrage"
+    }
+   ]
+  }
+ ]
+}

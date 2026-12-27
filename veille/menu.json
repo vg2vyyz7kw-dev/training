@@ -1,10 +1,5 @@
 {
- "note": "Sujets choisis pour les textes de fond. Une date absente : le sujet est choisi le matin même, dans le domaine du jour.",
- "fil_rouge": {
-  "theme": "Arbres et forêts",
-  "jour": "mercredi",
-  "jusqu_au": "2027-01-27"
- },
+ "note": "Sujets choisis pour les textes de fond. Une date absente : le sujet est choisi le matin même, dans le domaine du jour. Le mercredi et le samedi, le grand format est la leçon du parcours (veille/parcours.json) : l'entrée « fond » de ces jours-là n'est pas utilisée.",
  "jours": {
   "2026-12-27": {
    "fond": "Le découplage entre PIB et émissions de CO2 : réalité ou mirage ?",
