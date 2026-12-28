@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 72",
+   "k": [
+    26,
+    24,
+    8,
+    8,
+    6
+   ],
+   "t": "Thermosphr — Senior full stack developer",
+   "n": "Paris 2e · CDI · hybride, 1 à 2 jours de télétravail par semaine",
+   "x": "Construire et faire évoluer le backend et l’infrastructure cloud de la plateforme SaaS de pilotage énergétique des bâtiments tertiaires : flux de données temps réel entre bâtiments et cloud, supervision, alertes, mise en production. Outils : Python 3.12, GCP, Terraform, IoT (MQTT).\nPoste logiciel au cœur d’un produit de gestion de l’énergie des bâtiments, dans une petite équipe. À vérifier : annonce lue sur une copie de début novembre 2026, disponibilité actuelle non confirmée ; plus de 7 ans d’expérience demandés, salaire non précisé.",
+   "u": "https://www.welcometothejungle.com/en/companies/thermosphr/jobs/senior-full-stack-developer_paris_THERM_bqmG72W",
+   "s": "Welcome to the Jungle, vers octobre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 69",
+   "k": [
+    22,
+    24,
+    13,
+    3,
+    7
+   ],
+   "t": "GE Vernova — Développeur·se logiciel scientifique",
+   "n": "Villeurbanne (69) · temps plein, CDI non précisé · télétravail non précisé",
+   "x": "Au centre de R&D haute tension, développer le solveur multiphysique 2D/3D maison (MHD, rayonnement thermique, ablation, CFD) en contexte HPC : fonctionnalités, architecture, parallélisation, tests et revues de code. Outils : C++ 17/20, Python, Git, CI/CD, AMReX, Kokkos, PETSc, MPI.\nPoste de logiciel scientifique appliqué aux équipements du réseau électrique, ouvert à 2 à 5 ans d’expérience en code de simulation. À vérifier : type de contrat et télétravail non précisés, dominante C++ plutôt que Python, annonce datée du 8 octobre 2026, hors Île-de-France.",
+   "u": "https://careers.gevernova.com/d%C3%A9veloppeur-se-logiciel-scientifique-scientific-software-developer/job/R5054609",
+   "s": "Site carrières GE Vernova, 8 octobre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 68",
+   "k": [
+    18,
+    22,
+    13,
+    8,
+    7
+   ],
+   "t": "Akuo — Data engineer",
+   "n": "Paris 8e · CDI · jusqu’à 2 jours de télétravail par semaine",
+   "x": "Construire et maintenir les flux d’ingestion et de transformation des données du producteur d’énergies renouvelables, bâtir les modèles sémantiques et les indicateurs avec les métiers, produire les tableaux de bord, tenir la documentation et la qualité des données. Outils : Python, SQL, ETL/ELT, outils de BI.\nPoste data chez un producteur indépendant d’énergies renouvelables, pour 3 à 5 ans d’expérience. À vérifier : annonce lue sur un site relais où elle date d’environ 7 mois, ouverture actuelle non confirmée ; contenu plus BI que calcul scientifique, salaire non précisé.",
+   "u": "https://jobsenergie.com/offres/data-engineer-f-h-akuo",
+   "s": "Jobs Énergie, il y a environ 7 mois"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 67",
+   "k": [
+    24,
+    23,
+    9,
+    5,
+    6
+   ],
+   "t": "AREP — Développeur·se full-stack Python, outils data et transition écologique",
+   "n": "Paris ou Lyon · CDI · télétravail non précisé",
+   "x": "Développer et maintenir les interfaces web et les outils data de l’agence, surtout en Python Dash, concevoir de nouveaux portails et visualisations, intégrer le code métier des data scientists et améliorer l’environnement de développement (qualité, CI/CD, sécurité). Outils : Python, Dash, PostgreSQL, Docker, GitLab, données géospatiales.\nOutils d’aide à la décision pour le bâtiment, l’énergie, l’urbanisme et la mobilité, avec du géospatial. À vérifier : poste ouvert dès un an d’expérience, donc niveau et salaire à discuter ; télétravail et date de publication non précisés.",
+   "u": "https://www.meet-inge.fr/liste-offres/developpeur-se-full-stack-python-pour-outils-data-et-transition-ecologique-paris-ou-lyon-cdi-f-h",
+   "s": "Meet’ingé (Syntec-Ingénierie), date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 63",
+   "k": [
+    24,
+    20,
+    6,
+    5,
+    8
+   ],
+   "t": "TotalEnergies OneTech — Ingénieur·e ressource solaire et production",
+   "n": "Palaiseau (91) · CDI · télétravail non précisé",
+   "x": "Dans l’équipe Solar Resource & Yield, piloter les évaluations de ressource solaire, répondre aux études de modélisation des filiales, développer les modèles numériques de projection de la ressource et d’analyse des données météo, et représenter le groupe à l’IEA PVPS Task 16. Outils : Python scientifique, modélisation statistique, machine learning.\nModélisation énergétique et statistique en Python dans un centre de R&D d’Île-de-France. À vérifier : au moins 10 ans d’expérience demandés, ou un doctorat ou des publications ; télétravail, salaire et date de publication non précisés.",
+   "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Solar-Resource-Yield-Engineer-H-F/81563",
+   "s": "Site carrières TotalEnergies, date non précisée"
+  }
+ ]
+}
