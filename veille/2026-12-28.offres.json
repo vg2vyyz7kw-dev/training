@@ -85,6 +85,23 @@
    "x": "Dans l’équipe Solar Resource & Yield, piloter les évaluations de ressource solaire, répondre aux études de modélisation des filiales, développer les modèles numériques de projection de la ressource et d’analyse des données météo, et représenter le groupe à l’IEA PVPS Task 16. Outils : Python scientifique, modélisation statistique, machine learning.\nModélisation énergétique et statistique en Python dans un centre de R&D d’Île-de-France. À vérifier : au moins 10 ans d’expérience demandés, ou un doctorat ou des publications ; télétravail, salaire et date de publication non précisés.",
    "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Solar-Resource-Yield-Engineer-H-F/81563",
    "s": "Site carrières TotalEnergies, date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 59",
+   "k": [
+    22,
+    24,
+    3,
+    3,
+    7
+   ],
+   "t": "GE Vernova — Ingénieur·e logiciel senior, simulation numérique",
+   "n": "Villeurbanne (69) · contrat non précisé · télétravail non précisé",
+   "x": "Piloter le développement du solveur multiphysique 2D/3D maison (MHD, rayonnement thermique, ablation) pour la R&D des disjoncteurs haute tension sans SF6 : architecture logicielle, stratégie HPC, encadrement technique de l’équipe. Outils : C++ 17/20, Python, MPI, OpenMP, Kokkos, PETSc, AMReX, Git, CI/CD.\nLogiciel scientifique appliqué aux équipements du réseau électrique. À vérifier : annonce lue sur un site relais, datée d’environ deux mois ; doctorat et plus de 10 ans d’expérience demandés, type de contrat, télétravail et salaire non précisés, dominante C++, hors Île-de-France.",
+   "u": "https://www.dreamworkhq.com/job/0573e597-f9d8-4f5c-b42e-fadd9789088e",
+   "s": "Dreamwork, reprise du site GE Vernova, il y a environ 2 mois"
   }
  ]
 }
