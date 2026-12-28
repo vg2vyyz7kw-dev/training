@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "politique",
+   "t": "1er janvier 2027 : gaz, timbre, DPE, retraite… ce qui change, ce qui attend encore",
+   "n": "Gaz : +3,9 % TTC au 1er janvier 2027",
+   "x": "Plusieurs règles changent vendredi 1er janvier. Le prix repère du gaz monte de 3,9 % TTC, de 206,26 à 214,37 € le MWh, soit environ 12 € de plus sur la facture moyenne des contrats indexés. La lettre verte passe de 1,52 à 1,67 €. Dans le DPE, le coefficient de l’électricité descend de 1,9 à 1,7. Un impayé de loyer est désormais constitué dès 450 € de dette ou trois mois de retard.\nPour ceux qui touchent leur première pension en 2027, le cumul emploi-retraite est plafonné : au-delà de 7 000 € bruts par an, la pension est réduite de la moitié du dépassement, jusqu’à 67 ans.\nCes mesures sont acquises, car elles viennent de textes déjà publiés. Ce n’est pas le cas de celles du budget 2027, dont le barème de l’impôt sur le revenu : elles attendent la décision du Conseil constitutionnel.",
+   "r": "Au 1er janvier 2027, gaz, timbre, DPE et cumul emploi-retraite changent à coup sûr ; les mesures fiscales du budget restent suspendues au Conseil constitutionnel.",
+   "m": "Deux piles sur le bureau : à gauche les textes déjà signés, à droite ceux qui attendent encore un tampon.",
+   "p": "Le prix repère n’est pas un tarif réglementé : c’est une référence publiée chaque mois par la CRE, et les offres à prix fixe ne bougent pas. Les 12 € sont une moyenne, à comparer à sa propre consommation. La liste complète dépendra de ce que le Conseil validera ou censurera dans le budget.",
+   "q": "Pourquoi la hausse du gaz est-elle certaine au 1er janvier 2027, mais pas le nouveau barème de l’impôt ?",
+   "a": "Le prix repère du gaz relève d’un texte déjà en vigueur. Le barème figure dans le budget 2027, qui ne peut pas être promulgué avant la décision du Conseil constitutionnel.",
+   "u": "https://www.isere.gouv.fr/Actualites/Actualites2/Ce-qui-change-en-janvier-2027",
+   "s": "Préfecture de l’Isère, mis à jour le 24 décembre 2026",
+   "l": [
+    [
+     "Service-public, prix du gaz",
+     "https://www.service-public.gouv.fr/particuliers/actualites/A19181?lang=en"
+    ],
+    [
+     "Ouest-France",
+     "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
+    ],
+    [
+     "NosParlementaires",
+     "https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "1er janvier 2027 : l’acquis et l’incertain",
+    "a": {
+     "t": "Acquis",
+     "l": [
+      "Gaz : prix repère +3,9 % TTC",
+      "Lettre verte : 1,52 € → 1,67 €",
+      "DPE : coefficient électricité 1,9 → 1,7",
+      "Cumul emploi-retraite plafonné à 7 000 €/an"
+     ]
+    },
+    "b": {
+     "t": "En attente du Conseil constitutionnel",
+     "l": [
+      "Loi de finances 2027",
+      "Budget de la Sécurité sociale 2027",
+      "Barème de l’impôt sur le revenu",
+      "Saisines déposées le 21 décembre"
+     ]
+    }
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "corps",
+   "t": "Ebola en RDC : plus de 7 000 morts, sans vaccin homologué contre cette souche",
+   "n": "7 021 morts sur 13 946 cas confirmés (26 déc. 2026)",
+   "x": "L’épidémie d’Ebola en République démocratique du Congo a dépassé 7 000 morts. Le ministère de la Santé comptait samedi 26 décembre 7 021 décès pour 13 946 cas confirmés, soit un malade sur deux. Déclarée le 15 mai 2026, c’est la deuxième épidémie d’Ebola la plus meurtrière connue, après celle d’Afrique de l’Ouest (plus de 11 000 morts entre 2014 et 2016).\nLe virus en cause est la souche Bundibugyo, rare. Il n’existe contre elle ni vaccin ni traitement homologué ; des essais sont en cours.\nLa guerre freine la riposte : quatre des huit provinces touchées sont en proie aux combats, et plus de 130 attaques contre des structures de santé ont été recensées depuis mai. À l’inverse, quatre provinces n’ont plus de nouveau cas depuis au moins 42 jours.",
+   "r": "L’épidémie d’Ebola en RDC, due à la souche rare Bundibugyo, a tué plus de 7 000 personnes depuis mai 2026, sans vaccin homologué et en zone de guerre.",
+   "m": "Un incendie combattu sans lance adaptée, dans un quartier où l’on tire sur les pompiers.",
+   "p": "Les 50 % portent sur les cas confirmés : des malades jamais testés échappent au compte, dans un sens comme dans l’autre. Le recul dans quatre provinces montre que l’isolement et le suivi des contacts fonctionnent là où les soignants peuvent travailler. La question est donc autant sécuritaire que médicale.",
+   "q": "Pourquoi l’épidémie d’Ebola de 2026 en RDC est-elle si difficile à arrêter ?",
+   "a": "La souche Bundibugyo n’a ni vaccin ni traitement homologué, et les combats dans l’est du pays empêchent les soignants de travailler.",
+   "u": "https://www.radiookapi.net/2026/12/27/actualite/sante/ebola-en-rdc-la-barre-de-7-000-deces-franchie",
+   "s": "Radio Okapi, 27 décembre 2026",
+   "l": [
+    [
+     "Africanews (AP)",
+     "https://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
+    ]
+   ],
+   "v": {
+    "type": "part",
+    "title": "Ebola en RDC : part des cas confirmés qui sont décédés",
+    "value": 7021,
+    "total": 13946,
+    "label": "7 021 décès sur 13 946 cas confirmés (50,3 %)"
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Science",
+   "h": "histoire",
+   "t": "Égypte : trois sarcophages liés à un fils de Ramsès II mis au jour à Saqqarah",
+   "n": "3 sarcophages au fond d’un puits de 11 m",
+   "x": "Des archéologues égyptiens ont trouvé à Saqqarah, à une trentaine de kilomètres au sud du Caire, trois sarcophages de granit au fond d’un puits de 11 mètres. L’un porte le nom de la reine Isetnofret, épouse de Ramsès II. Le ministère attribue les deux autres au prince Khâemouaset, leur fils. L’annonce date du 21 décembre ; l’ensemble a environ 3 200 ans.\nKhâemouaset était grand prêtre de Ptah à Memphis. Il a fait restaurer des monuments déjà anciens à son époque, en y faisant graver des inscriptions. On le surnomme pour cela le premier égyptologue. Héritier désigné, il est mort avant son père.\nLa trouvaille compte parce que sa sépulture n’avait jamais été identifiée avec certitude. Mais plusieurs spécialistes jugent le caveau trop petit et trop fruste pour ce rang : ce pourrait être une cachette où les cercueils ont été déplacés plus tard.",
+   "r": "Trois sarcophages vieux d’environ 3 200 ans, liés au prince Khâemouaset et à sa mère Isetnofret, ont été trouvés à Saqqarah ; tombe d’origine ou cachette, on ne sait pas.",
+   "m": "Un restaurateur de monuments, retrouvé 3 200 ans plus tard par ceux qui font son métier.",
+   "p": "Le ministère n’a pas dit si les sarcophages contenaient des restes humains. Un nom gravé prouve le destinataire d’un objet, pas la présence du défunt : des chercheurs pensent qu’un des sarcophages était prévu pour un frère. Une annonce officielle n’est pas une publication scientifique ; les relevés et analyses restent à venir.",
+   "q": "Pourquoi appelle-t-on le prince Khâemouaset le premier égyptologue ?",
+   "a": "Fils de Ramsès II et grand prêtre de Ptah, il a fait restaurer des monuments royaux déjà anciens à son époque et y a fait graver des inscriptions.",
+   "u": "https://www.thearchaeologist.org/blog/khaemwaset-sarcophagi-saqqara-ramesses-ii-son",
+   "s": "The Archaeologist, décembre 2026",
+   "l": [
+    [
+     "Euronews, 26 déc. 2026",
+     "https://www.yahoo.com/news/world/articles/discovery-saqqara-one-egypts-most-071212675.html"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "Saqqarah : deux lectures de la même trouvaille",
+    "a": {
+     "t": "Tombe d’origine",
+     "l": [
+      "Noms de la reine et du prince gravés",
+      "Seconde salle retrouvée scellée",
+      "Vases d’albâtre et amulettes sur place",
+      "Lecture mise en avant par le ministère"
+     ]
+    },
+    "b": {
+     "t": "Cachette tardive",
+     "l": [
+      "Caveau petit et fruste pour ce rang",
+      "Cercueils royaux déjà déplacés ailleurs",
+      "Un sarcophage peut-être prévu pour un frère",
+      "Lecture de plusieurs égyptologues"
+     ]
+    }
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Notion du jour",
+   "h": "nature",
+   "t": "El Niño : quand les alizés faiblissent, l’eau chaude du Pacifique part vers l’est",
+   "n": "Seuil : +0,5 °C dans la zone Niño 3.4",
+   "x": "El Niño est la phase chaude d’une oscillation naturelle du Pacifique tropical. En temps normal, les alizés soufflent d’est en ouest et poussent l’eau chaude de surface vers l’Indonésie. Quand ils faiblissent, cette eau reflue vers l’est, jusqu’aux côtes du Pérou. L’air chaud et humide s’élève alors au-dessus du centre et de l’est du Pacifique, et les pluies tropicales se déplacent avec lui.\nOn parle d’El Niño quand une zone de référence au centre du Pacifique, dite Niño 3.4, dépasse sa normale d’au moins 0,5 °C sur cinq trimestres glissants d’affilée. Le phénomène revient tous les 2 à 7 ans et dure 9 à 12 mois.\nExemple concret : cet hiver. L’épisode en cours est classé très fort, avec un pic autour de +2,3 °C, au troisième rang depuis 1950. Le Pérou subit déjà de fortes pluies ; l’Australie et l’Indonésie sont, d’habitude, exposées à la sécheresse.",
+   "r": "El Niño, c’est l’eau chaude du Pacifique qui reflue vers l’Amérique quand les alizés faiblissent : les pluies tropicales se déplacent et la météo mondiale se dérègle pour un an.",
+   "m": "Une baignoire où l’on souffle sur l’eau : si le souffle faiblit, l’eau chaude entassée au fond revient vers toi.",
+   "p": "El Niño est une oscillation naturelle, distincte du réchauffement climatique, auquel elle s’ajoute les années où elle survient. Les effets décrits par la NOAA touchent surtout le pourtour du Pacifique : lui attribuer un hiver doux en France demanderait une preuve. Le pic est attendu début 2027, puis un affaiblissement au printemps.",
+   "q": "Que se passe-t-il dans le Pacifique pour qu’on parle d’El Niño ?",
+   "a": "Les alizés faiblissent, l’eau chaude de surface reflue vers l’est, et le centre du Pacifique équatorial dépasse sa normale d’au moins 0,5 °C pendant plusieurs mois.",
+   "u": "https://www.noaa.gov/understanding-el-nino",
+   "s": "NOAA, Understanding El Niño",
+   "l": [
+    [
+     "KCRA, 10 déc. 2026",
+     "https://www.kcra.com/article/noaa-el-nino-very-strong-winter-outlook/74670986"
+    ],
+    [
+     "Weather.com, 10 déc. 2026",
+     "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "El Niño en quatre étapes",
+    "data": [
+     "Les alizés, qui soufflent d’est en ouest, faiblissent",
+     "L’eau chaude de surface reflue vers l’est du Pacifique",
+     "L’air chaud et humide s’élève au centre et à l’est",
+     "Les pluies se déplacent : déluges au Pérou, sec en Australie"
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Le saviez-vous",
+   "h": "histoire",
+   "t": "28 décembre 1895 : la séance des frères Lumière n’était pas la première séance payante",
+   "n": "10 films d’environ 50 secondes chacun",
+   "x": "Le 28 décembre 1895, au Salon indien du Grand Café, 14 boulevard des Capucines à Paris, les frères Lumière projettent dix films devant un public payant. Chaque film mesure 17 mètres de pellicule et dure une cinquantaine de secondes, à la manivelle. Une trentaine de personnes seulement sont dans la salle. On y voit la sortie des usines Lumière, le repas de bébé, l’arroseur arrosé.\nOn en fait la naissance du cinéma. Pourtant d’autres avaient déjà fait payer des projections : Latham avec son Eidoloscope dès mai 1895, les frères Skladanowsky à Berlin en novembre. Et Émile Reynaud montrait des dessins animés au musée Grévin depuis 1892.\nCe qui distingue les Lumière, c’est la suite. Leur appareil sert à la fois de caméra, de tireuse et de projecteur. Dès début janvier 1896, des milliers de Parisiens veulent voir les films, et des opérateurs partent filmer le monde entier.",
+   "r": "La séance Lumière du 28 décembre 1895 n’est pas la première projection payante de l’histoire, mais celle dont le succès a lancé le cinéma comme spectacle.",
+   "m": "Dix films de 50 secondes : la première séance de cinéma durait moins qu’une bande-annonce d’aujourd’hui.",
+   "p": "« Premier » dépend de la définition : première image animée, première projection sur écran, première séance payante, premier succès durable ? Selon le critère, la date et le pays changent. Les récits nationaux retiennent chacun le leur. Devant un « inventeur de », demande toujours : inventeur de quoi, exactement ?",
+   "q": "La séance Lumière du 28 décembre 1895 était-elle la première projection payante ? Qu’a-t-elle de particulier ?",
+   "a": "Non : Latham en mai et les Skladanowsky à Berlin l’avaient précédée en 1895. Mais son succès et l’appareil Lumière, caméra et projecteur, ont lancé le cinéma.",
+   "u": "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9",
+   "s": "Wikipédia (en), Salon Indien du Grand Café",
+   "l": [
+    [
+     "National Geographic",
+     "https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+    ],
+    [
+     "History of Information",
+     "https://historyofinformation.com/detail.php?id=2032"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "1895 : les Lumière ne sont pas seuls",
+    "data": [
+     [
+      "22 mars",
+      "Première projection Lumière, devant une société savante"
+     ],
+     [
+      "20 mai",
+      "Latham : séance payante de l’Eidoloscope"
+     ],
+     [
+      "Novembre",
+      "Skladanowsky : Bioscop payant à Berlin"
+     ],
+     [
+      "28 déc.",
+      "Lumière : séance payante au Grand Café"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "esprit",
+   "w": "actu",
+   "g": "Esprit critique",
+   "h": "esprit",
+   "t": "La loi de Goodhart : un indicateur devenu objectif cesse de bien mesurer",
+   "n": "Environ 300 000 passoires en moins sans travaux (2027)",
+   "x": "L’économiste britannique Charles Goodhart l’a formulée en 1975 à propos de la politique monétaire. L’anthropologue Marilyn Strathern en a donné la version courante en 1997 : quand une mesure devient une cible, elle cesse d’être une bonne mesure. Dès qu’on récompense un chiffre, on apprend à faire bouger le chiffre plutôt que la réalité qu’il décrit.\nExemple de 2020 : Londres promet 100 000 tests Covid par jour. Le compteur finit par inclure la capacité maximale, et non les tests utiles réellement faits.\nExemple de cette semaine : le nombre de passoires thermiques sert d’objectif public. Au 1er janvier, le coefficient de l’électricité du DPE passe de 1,9 à 1,7. Selon l’étude d’impact, environ 300 000 résidences principales quittent les classes F et G. Aucun mur n’a été isolé : c’est la règle de calcul qui a changé, pas les logements.",
+   "r": "Loi de Goodhart : dès qu’un chiffre devient un objectif, on peut l’améliorer sans améliorer ce qu’il mesure ; vérifie toujours ce qui a réellement changé.",
+   "m": "Si on paie le jardinier au nombre de serpents tués, il finit par en élever.",
+   "p": "Le changement a aussi ses défenseurs : pour la filière électrique, il corrige une inégalité de traitement entre l’électricité et le gaz. Goodhart ne dit pas que la mesure est truquée, seulement qu’une baisse du compteur ne prouve pas à elle seule un progrès. Question utile : les factures et les kWh ont-ils baissé ?",
+   "q": "Que dit la loi de Goodhart, et quelle question pose-t-elle devant un indicateur qui s’améliore ?",
+   "a": "Une mesure devenue objectif cesse d’être fiable. Il faut demander si la réalité a changé ou seulement la façon de compter.",
+   "u": "https://wikiwand.com/en/Goodhart's_law",
+   "s": "Wikipédia (en) via Wikiwand, Goodhart’s law",
+   "l": [
+    [
+     "Connaissance des énergies (AFP)",
+     "https://www.connaissancedesenergies.org/afp/logement-le-gouvernement-reduit-l-avantage-du-gaz-par-rapport-a-lelectricite-pour-les-diagnostics-260826"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Comment un bon indicateur se dégrade",
+    "data": [
+     "On choisit un chiffre pour suivre une réalité",
+     "Le chiffre devient un objectif, avec récompense ou sanction",
+     "Les acteurs optimisent le chiffre, pas la réalité",
+     "Le chiffre s’améliore, la réalité pas forcément"
+    ]
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Partitionnement : ranger les fichiers par dossier pour ne pas tout lire",
+   "x": "Partitionner une table, c’est la découper en fichiers rangés dans des dossiers nommés d’après la valeur d’une colonne. La convention la plus répandue, dite Hive, écrit clé=valeur dans le chemin : mesures/annee=2026/mois=1/fichier.parquet. Quand une requête filtre sur cette colonne, le moteur écarte les dossiers inutiles avant d’ouvrir le moindre fichier.\nExemple : dix ans de courbes de charge au pas de dix minutes pour un parc de bâtiments. Rangées par année et par mois, elles occupent 120 dossiers. Pour le bilan de janvier 2026, le filtre annee = 2026 AND mois = 1 n’en lit qu’un. Avec DuckDB, l’écriture tient en une ligne : COPY mesures TO 'mesures' (FORMAT parquet, PARTITION_BY (annee, mois)).\nC’est le complément du format Parquet : Parquet évite de lire les colonnes inutiles, le partitionnement évite de lire les fichiers inutiles.",
+   "r": "Partitionner, c’est ranger les données en dossiers selon une colonne souvent filtrée, pour que le moteur saute tout ce que la requête ne demande pas.",
+   "m": "Des archives rangées par année et par mois : pour janvier 2026, tu ouvres un seul classeur, pas toute l’armoire.",
+   "p": "Le gain n’existe que si les requêtes filtrent sur la clé choisie. Partitionner trop fin, par compteur ou par jour, crée des milliers de petits fichiers, plus lents à lister qu’à lire. Choisis la clé d’après les questions réellement posées, le plus souvent le temps, et garde peu de valeurs distinctes.",
+   "q": "Pourquoi une requête sur janvier 2026 est-elle rapide sur des mesures partitionnées par année et par mois ?",
+   "a": "Le filtre porte sur les clés de partition : le moteur ne lit que le dossier annee=2026/mois=1 et ignore tous les autres fichiers.",
+   "u": "https://duckdb.org/docs/1.4/data/partitioning/hive_partitioning.html",
+   "s": "Documentation DuckDB, Hive Partitioning",
+   "v": {
+    "type": "vs",
+    "title": "Bilan de janvier 2026 sur dix ans de mesures",
+    "a": {
+     "t": "Sans partition",
+     "l": [
+      "Un seul gros dossier de fichiers",
+      "Le moteur ouvre tous les fichiers",
+      "Le filtre s’applique après lecture",
+      "Le temps croît avec l’historique"
+     ]
+    },
+    "b": {
+     "t": "Partitionné par année et mois",
+     "l": [
+      "120 dossiers annee=…/mois=…",
+      "Le moteur lit 1 dossier sur 120",
+      "Le filtre s’applique sur le chemin",
+      "Le temps dépend du mois demandé"
+     ]
+    }
+   }
+  }
+ ]
+}
