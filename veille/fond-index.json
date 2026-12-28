@@ -3,18 +3,30 @@
   [
    "2026-12-27",
    "Découplage entre PIB et émissions de CO2 : réel, mais assez rapide ?"
+  ],
+  [
+   "2026-12-28",
+   "Paradoxe de Jevons : quand l’efficacité énergétique fait consommer plus"
   ]
  ],
  "zoom": [
   [
    "2026-12-27",
    "Autoconsommation collective : cadre, montage d’une opération, modèle économique"
+  ],
+  [
+   "2026-12-28",
+   "Consommation calculée, consommation mesurée : d’où vient l’écart, comment le réduire"
   ]
  ],
  "waw": [
   [
    "2026-12-27",
    "Des oiseaux marins équipés de micros repèrent des navires invisibles au suivi officiel"
+  ],
+  [
+   "2026-12-28",
+   "Électricité statique : une couche de carbone invisible décide du sens de la charge"
   ]
  ],
  "expressions": [
@@ -22,18 +34,23 @@
   "sans coup férir",
   "au débotté",
   "de guerre lasse",
-  "faire florès"
+  "faire florès",
+  "battre sa coulpe",
+  "à l’envi"
  ],
  "mots": [
   "étiage",
   "ubac",
   "thuriféraire",
   "palimpseste",
-  "atermoyer"
+  "atermoyer",
+  "impéritie"
  ],
  "concepts": [
   "L’effet Matthieu",
   "Le voile d’ignorance",
-  "La dépendance au sentier"
- ]
+  "La dépendance au sentier",
+  "L’affordance"
+ ],
+ "parcours": []
 }

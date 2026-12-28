@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Énergie et société",
+   "h": "energie",
+   "t": "Paradoxe de Jevons : quand l’efficacité énergétique fait consommer plus",
+   "r": "Une machine plus sobre rend son usage moins cher, donc plus fréquent : une partie des économies attendues, parfois plus de la moitié, ne se réalise pas.",
+   "n": "Rebond médian de 55 % dans 21 modèles (2021)",
+   "x": "## De quoi parle-t-on\nEn 1865, l’économiste anglais William Stanley Jevons publie The Coal Question, un livre consacré à une inquiétude de son époque : le charbon britannique finira-t-il par manquer ? Beaucoup comptaient alors sur le progrès des machines pour ménager la ressource. Jevons soutient le contraire. La machine à vapeur de James Watt tirait bien plus de travail d’une tonne de charbon que celle de Thomas Newcomen, qu’elle avait remplacée ; or, loin de reculer, la consommation de charbon du pays avait explosé. En rendant la vapeur bon marché, le gain de rendement l’avait rendue rentable dans une multitude d’industries où elle ne l’était pas auparavant. Compter sur l’usage économe d’un combustible pour en brûler moins relevait donc, selon lui, d’une confusion.\nOn appelle paradoxe de Jevons cette situation extrême où une amélioration de l’efficacité fait augmenter la consommation totale. Le terme plus général est l’effet rebond : la part des économies attendues qui ne se réalise pas, parce que les comportements et l’économie s’ajustent. Si un progrès technique devait faire économiser 100 unités d’énergie et que l’on n’en économise que 70, le rebond est de 30 %. À 100 %, le gain est entièrement annulé. Au-delà, on consomme plus qu’avant : c’est le paradoxe proprement dit, que les économistes anglophones appellent backfire, le retour de flamme.\nLa distinction est essentielle, car elle sépare deux affirmations très différentes. Dire que le rebond existe est aujourd’hui consensuel. Dire qu’il dépasse 100 % en règle générale ne l’est pas du tout.\n\n## Comment ça marche\nUne machine plus efficace ne fait pas que consommer moins : elle rend moins cher le service qu’elle fournit, qu’il s’agisse d’un kilomètre parcouru, d’un degré de chauffage ou d’une heure de lumière. Tout part de là.\n[schéma 1]\nLe premier mécanisme est le rebond direct. Une voiture qui passe de 6 à 4 litres aux 100 kilomètres abaisse d’un tiers le coût en carburant de chaque trajet ; on roule un peu plus, un peu plus loin, ou on choisit un modèle plus lourd. Les économistes mesurent cette réaction par l’élasticité-prix : si une baisse de 10 % du coût d’usage augmente l’usage de 2 %, un cinquième environ de l’économie attendue s’évapore.\nLe deuxième est le rebond indirect. L’argent qui n’est plus dépensé en essence ou en chauffage ne disparaît pas : il finance un billet d’avion, un appareil, une sortie, et tout cela a demandé de l’énergie pour être produit. La fondation Connaissance des énergies donne l’exemple d’une maison mieux isolée dont les économies aident à payer une seconde voiture.\nLes deux derniers jouent à l’échelle de l’économie entière. Si des millions d’utilisateurs consomment moins de pétrole, son prix baisse, ce qui relance la demande ailleurs dans le monde. Enfin, l’efficacité est une forme de productivité : elle abaisse les coûts de production, stimule la croissance, fait naître des usages et des industries qui n’existaient pas. C’est exactement ce que décrivait Jevons, et c’est le mécanisme le plus difficile à mesurer.\nPour que le paradoxe se produise, il faut que la demande soit très sensible au prix : quand le coût d’un service est divisé par deux, son usage doit plus que doubler. Cela arrive surtout quand le service était rationné par son prix, et que de vastes besoins restaient insatisfaits.\n\n## Les chiffres\nL’éclairage est le cas d’école. D’après les travaux des historiens de l’économie Roger Fouquet et Peter Pearson sur sept siècles de lumière au Royaume-Uni, repris par Our World in Data et par le site Bon Pote, le prix de la lumière, corrigé de l’inflation, a été divisé par environ 3 000 entre 1800 et 2000. Dans le même temps, la quantité de lumière artificielle consommée par habitant a été multipliée par plus de 6 000. Chaque lampe est devenue incomparablement plus sobre, de la chandelle au gaz, puis à l’ampoule électrique, et l’on dépense pourtant plus d’énergie qu’autrefois pour s’éclairer.\nPour les usages courants d’aujourd’hui, les ordres de grandeur sont plus modestes. La synthèse de Kenneth Gillingham, David Rapson et Gernot Wagner, publiée en 2014 par le centre de recherche américain Resources for the Future puis en 2016 dans une revue d’économie de l’environnement, situe le rebond direct entre 5 et 40 % dans les pays riches pour la conduite et l’électricité, la plupart des études tombant entre 5 et 25 %. En ajoutant les effets indirects, le rebond à l’échelle des ménages serait de 20 à 40 %. Avec les effets macroéconomiques, les auteurs ne s’attendent pas à dépasser 60 % dans la plupart des cas.\n[schéma 2]\nUne autre équipe arrive plus haut. En 2021, Paul Brockway, Steve Sorrell et leurs collègues ont passé en revue, dans la revue Renewable and Sustainable Energy Reviews, 33 études portant sur l’économie entière. Les 21 qui reposent sur des modèles d’équilibre général, ces maquettes numériques de l’économie où tous les prix s’ajustent, donnent un rebond moyen de 58 % et médian de 55 %. Les 12 autres, fondées sur d’autres méthodes, donnent 71 % en moyenne. Six études trouvent 100 % ou plus. Les mêmes auteurs rappellent qu’entre 1971 et 2015 le produit intérieur brut mondial a crû de 3,1 % par an et la consommation d’énergie primaire de 2,1 % : l’économie est devenue plus efficace chaque année, et la consommation n’a jamais baissé.\nDans les pays pauvres, le rebond peut être massif. L’exemple souvent cité est celui de Khartoum, étudié par l’économiste Eiman Zein-Elabdin en 1997 : la diffusion massive de foyers de cuisson plus efficaces y aurait été suivie d’une hausse de la consommation de plus de 40 %.\n\n## Ce que ça change\nLa première conséquence est comptable. Les politiques climatiques reposent en grande partie sur l’efficacité : normes sur les moteurs, isolation des logements, appareils mieux classés. L’Agence internationale de l’énergie (AIE) suit pour cela l’intensité énergétique, c’est-à-dire l’énergie consommée par unité de richesse produite. Selon son bilan du 23 novembre 2026, elle se serait améliorée de près de 3 % en 2026, après environ 2 % en 2025, alors que la moyenne depuis 2020 n’est que de 1,5 % par an et que l’objectif fixé à la conférence climat de Dubaï est de 4 % par an d’ici 2030. La même note prévoit pourtant une demande d’électricité en hausse d’environ 3,6 % sur l’année. Si une partie des gains est reprise par le rebond, les trajectoires qui les additionnent sans décote surestiment les économies. Brockway et ses coauteurs ont examiné les modèles du GIEC (Groupe d’experts intergouvernemental sur l’évolution du climat), de l’AIE, de BP et de Shell : la plupart ne représentent pas ces mécanismes, ou les fixent par hypothèse.\nLa deuxième conséquence est sociale, et elle va dans l’autre sens. Un rebond n’est pas un gaspillage par nature. Quand un ménage qui avait froid se chauffe enfin à 19 degrés après des travaux, la facture baisse moins que prévu, mais le logement est devenu vivable. Une partie de ce que les ingénieurs comptent comme une perte est, pour les économistes, un gain de bien-être.\nLa troisième est politique. Si l’efficacité seule ne garantit pas la baisse, il faut lui adjoindre autre chose : un prix du carbone qui empêche le coût d’usage de s’effondrer, des plafonds d’émissions, ou des politiques de sobriété qui agissent sur la quantité de service demandée et non sur la machine.\n\n## Le débat\nDeux lectures s’opposent, avec des arguments sérieux de part et d’autre.\nLa première, dans la lignée de Jevons, tient le rebond pour un phénomène de premier ordre. Dans les années 1980, les économistes Daniel Khazzoom et Leonard Brookes observent que la consommation d’énergie repart après les chocs pétroliers malgré des moteurs plus sobres ; en 1992, Harry Saunders formalise leur thèse et montre qu’elle découle de la théorie classique de la croissance. Les travaux de Brockway et Sorrell en sont la version actuelle : plus de la moitié des économies seraient effacées à l’échelle de l’économie. Des auteurs engagés pour la sobriété, comme Thomas Wagner sur Bon Pote, en tirent une conclusion nette : présenter l’efficacité comme la solution revient à promettre une croissance sans limite, et rien ne remplacera une réduction volontaire des usages.\nLa seconde lecture, défendue notamment par Gillingham, Rapson et Wagner, juge que le paradoxe est l’exception. Selon eux, la recherche disponible apporte peu de soutien à l’hypothèse du retour de flamme ; les rebonds mesurés sont partiels, et ils correspondent à des services réellement rendus. Le journaliste économique Tim Harford, cité par la radio publique américaine NPR, fait valoir qu’au Royaume-Uni la consommation d’énergie par habitant a baissé d’un tiers au cours de sa vie. Les tenants de cette position redoutent que le paradoxe serve d’argument pour ne rien faire : renoncer aux normes d’efficacité au motif qu’elles rebondissent reviendrait à se priver de l’outil le moins coûteux. L’évaluation d’un grand programme américain d’isolation, menée sur plus de 30 000 ménages par Meredith Fowlie, Michael Greenstone et Catherine Wolfram, n’a d’ailleurs trouvé aucun signe net de logements davantage chauffés après travaux.\nLe désaccord porte moins sur les faits observés au niveau des ménages que sur ce qu’on ne sait pas mesurer : l’effet de l’efficacité sur la croissance elle-même. Sur ce point, les deux camps reconnaissent que les preuves manquent.\n\n## Et demain ?\nLe terrain d’essai du moment est l’intelligence artificielle. Fin janvier 2025, quand la société chinoise DeepSeek a présenté un modèle annoncé comme bien moins coûteux à faire tourner que ses concurrents américains, les valeurs technologiques ont décroché en Bourse. Satya Nadella, le patron de Microsoft, a répondu en invoquant Jevons : plus l’IA sera efficace et accessible, plus son usage s’envolera. L’argument rassure les investisseurs et inquiète les énergéticiens, puisque les centres de données figurent déjà, selon l’AIE, parmi les moteurs de la demande d’électricité. Un article de The Conversation, relayé par le réseau de recherche sur l’énergie de l’université d’Oxford, tient le même raisonnement et rappelle une projection de 85 à 134 térawattheures par an pour l’IA en 2027, l’équivalent de la consommation d’un pays comme les Pays-Bas. D’autres économistes objectent que rien ne garantit une demande aussi élastique : celle de nourriture, par exemple, n’a pas suivi les gains de productivité agricole.\nTrois signaux méritent d’être suivis. D’abord l’écart, année après année, entre les gains d’intensité énergétique annoncés par l’AIE et l’évolution de la consommation totale. Ensuite les usages dont le coût s’effondre : le kilomètre en voiture électrique, la climatisation, le calcul informatique. Enfin la manière dont les politiques publiques encadrent les gains, par exemple en associant chaque norme d’efficacité à un prix ou à un plafond. Le rebond n’est pas une loi physique : il dépend de ce que l’on fait de l’argent et du temps que la technique libère.\n\n## À raconter\nEn 1865, un économiste anglais annonce que les machines plus sobres ne sauveront pas les réserves de charbon, parce qu’elles rendront la vapeur si rentable qu’on en mettra partout. Cent soixante ans plus tard, le patron de Microsoft cite son nom pour rassurer les marchés : une intelligence artificielle moins gourmande, promet-il, sera surtout une intelligence artificielle dont on se servira beaucoup plus.\n\n## En une phrase simple\nQuand une chose devient moins chère à utiliser, on s’en sert davantage : c’est comme une voiture qui consomme moitié moins, avec laquelle on finit par partir en week-end deux fois plus souvent, si bien que le plein revient presque aussi vite.",
+   "m": "Un seau percé que l’on remplit plus vite : boucher la moitié des trous ne sert à rien si l’on ouvre le robinet en grand.",
+   "p": "Personne ne sait mesurer proprement l’effet de l’efficacité sur la croissance elle-même, qui décide si le rebond reste partiel ou dépasse 100 %. Et un rebond n’est pas toujours une perte : c’est aussi du confort gagné, surtout chez les ménages modestes.",
+   "q": "Quelle différence entre effet rebond et paradoxe de Jevons ?",
+   "a": "Le rebond est la part des économies d’énergie attendues qui ne se réalise pas. Le paradoxe de Jevons est le cas extrême où le rebond dépasse 100 % : la consommation totale augmente.",
+   "u": "https://www.creds.ac.uk/why-rebound-effects-may-cut-energy-savings-in-half/",
+   "s": "Brockway et Sorrell, CREDS / Carbon Brief, mars 2021",
+   "l": [
+    [
+     "Gillingham, Rapson, Wagner (RFF, 2014)",
+     "https://media.rff.org/documents/RFF-DP-14-39.pdf"
+    ],
+    [
+     "Connaissance des énergies : l’idée reçue sur l’efficacité",
+     "https://www.connaissancedesenergies.org/idees-recues-energies/idee-recue-lefficacite-energetique-entraine-systematiquement-une-baisse-de-la-consommation"
+    ],
+    [
+     "AIE : bilan efficacité 2026 (23 nov. 2026)",
+     "https://www.iea.org/news/energy-crisis-disrupts-global-demand-trends-in-2026-underscoring-benefits-of-efficiency"
+    ],
+    [
+     "NPR Planet Money : l’IA et Jevons (févr. 2025)",
+     "https://npr.org/sections/planet-money/2025/02/04/g-s1-46018/ai-deepseek-economics-jevons-paradox"
+    ],
+    [
+     "Bon Pote : paradoxe de Jevons et effet rebond",
+     "https://bonpote.com/en/jevons-paradox-and-rebound-effect"
+    ],
+    [
+     "Our World in Data : l’éclairage au Royaume-Uni",
+     "https://ourworldindata.org/data-insights/from-candles-to-electrons-changing-lighting-sources-in-the-united-kingdom"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "Sans transition. Une nouvelle histoire de l’énergie",
+     "a": "Jean-Baptiste Fressoz",
+     "y": 2024,
+     "w": "Montre que les énergies s’additionnent au lieu de se remplacer, et revient sur Jevons et sa question du charbon.",
+     "u": "https://laviedesidees.fr/Fressoz-Sans-transition"
+    }
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Part des économies d’énergie effacée par le rebond, selon le périmètre",
+    "unit": "%",
+    "data": [
+     [
+      "Direct, cas courant (haut de fourchette)",
+      25
+     ],
+     [
+      "Ménages, direct + indirect (haut)",
+      40
+     ],
+     [
+      "Économie entière, médiane de 21 modèles",
+      55
+     ],
+     [
+      "Économie entière, autres méthodes",
+      71
+     ],
+     [
+      "Seuil du paradoxe de Jevons",
+      100
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "steps",
+     "title": "Du gain de rendement au rebond",
+     "data": [
+      "Une machine consomme moins pour le même service",
+      "Le service coûte moins cher à l’usage",
+      "On s’en sert plus, et pour de nouveaux usages",
+      "L’argent économisé est dépensé ailleurs",
+      "L’économie grossit : la demande d’énergie remonte"
+     ]
+    },
+    {
+     "type": "vs",
+     "title": "Deux mesures du rebond",
+     "a": {
+      "t": "Gillingham, Rapson, Wagner (2014)",
+      "l": [
+       "Direct : 5 à 40 %, souvent 5 à 25 %",
+       "Ménages, effets indirects compris : 20 à 40 %",
+       "Total : pas plus de 60 % en général",
+       "Retour de flamme : peu de preuves"
+      ]
+     },
+     "b": {
+      "t": "Brockway, Sorrell et al. (2021)",
+      "l": [
+       "33 études sur l’économie entière",
+       "21 modèles : 58 % en moyenne",
+       "12 autres méthodes : 71 % en moyenne",
+       "6 études à 100 % ou plus"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "c": "zoom",
+   "w": "fond",
+   "g": "Zoom métier",
+   "h": "batiment",
+   "t": "Consommation calculée, consommation mesurée : d’où vient l’écart, comment le réduire",
+   "r": "Les bâtiments performants consomment plus que prévu, les passoires bien moins : le calcul est une convention, et l’écart se réduit en mesurant par usage et en réglant les installations.",
+   "n": "De A-B à G : +560 % au DPE, +85 % en réel (2024)",
+   "x": "## L’essentiel\nUn bâtiment est calculé avant d’être habité, puis mesuré une fois occupé, et les deux chiffres coïncident rarement. Cet écart de performance, que la littérature anglophone nomme performance gap, n’est pas une anomalie isolée : il est documenté sur des milliers de logements et des dizaines de bâtiments de bureaux, dans tous les pays qui ont pris la peine de comparer.\nIl va dans les deux sens, et c’est le point le plus souvent mal compris. Les bâtiments neufs ou très performants consomment en général plus que prévu. Les logements anciens et mal isolés consomment au contraire beaucoup moins que ce que leur étiquette annonce, parce que leurs occupants se restreignent. La conséquence pratique est la même dans les deux cas : l’économie réelle apportée par une construction performante ou par une rénovation est inférieure à l’économie calculée.\nL’écart a trois origines qu’il faut apprendre à séparer. D’abord le calcul lui-même, qui repose sur des conventions et des données d’entrée incertaines. Ensuite la réalisation et l’exploitation : ce qui est construit, réglé et entretenu n’est pas ce qui était dessiné. Enfin l’usage : température choisie, présence, aération, équipements. Réduire l’écart ne consiste pas à forcer la mesure à rejoindre le calcul, mais à savoir de quel calcul on parle, à mesurer ce qui compte et à corriger ce qui dérive.\n\n## Le cadre réglementaire et institutionnel\nEn France, les deux principaux calculs que rencontre le public sont conventionnels par construction. Pour le neuf, la réglementation environnementale RE2020 impose un moteur de calcul unique, la méthode Th-BCE 2020, alimenté par des données imposées : des années météorologiques types établies à partir de relevés de Météo-France de 2000 à 2018, des scénarios d’occupation moyens, et un périmètre limité à certains usages (chauffage, refroidissement, eau chaude, éclairage, ventilation et auxiliaires, auxquels s’ajoutent l’éclairage des circulations, les parkings et les ascenseurs). Les appareils que les occupants branchent n’en font pas partie. Le guide publié par le ministère en 2025 l’écrit sans détour : ces résultats ne peuvent pas servir d’outil de prédiction des consommations. Leur fonction est de comparer des projets entre eux à conditions égales, et de vérifier des seuils.\nPour l’existant, le diagnostic de performance énergétique (DPE) repose depuis juillet 2021 sur une méthode de calcul unique, dite 3CL, qui a remplacé l’ancienne possibilité de s’appuyer sur les factures. Le choix est assumé : l’étiquette décrit le logement, pas ses habitants, de sorte que deux appartements identiques reçoivent la même note quel que soit le mode de vie de leurs occupants. Cette étiquette commande désormais des obligations, notamment le calendrier d’interdiction de location des logements les plus mal classés.\nLe secteur tertiaire suit une logique inverse. Le dispositif Éco énergie tertiaire, souvent appelé décret tertiaire, s’applique aux bâtiments ou ensembles de bâtiments d’au moins 1 000 mètres carrés d’activités tertiaires et porte sur les consommations réelles d’énergie finale, déclarées chaque année avant le 30 septembre sur la plateforme OPERAT de l’ADEME (Agence de la transition écologique). L’objectif s’exprime soit en baisse relative par rapport à une année de référence choisie entre 2010 et 2019 (40 % en 2030, 50 % en 2040, 60 % en 2050), soit en niveau absolu par catégorie d’activité.\nEntre les deux existe un outil contractuel : le contrat de performance énergétique (CPE), par lequel un opérateur s’engage sur un niveau d’économie mesuré et supporte une pénalité s’il ne l’atteint pas. L’Observatoire national des CPE, créé en 2016 par l’ADEME, le Cerema et le CSTB (Centre scientifique et technique du bâtiment), recensait 380 contrats publics à la fin de 2021, avec un objectif moyen de 29,7 % d’économie, et de 39,7 % sur un peu plus de dix ans pour les contrats incluant des travaux sur le bâti. La mesure s’y fait le plus souvent selon l’IPMVP (protocole international de mesure et de vérification de la performance), édité par l’organisation EVO.\n\n## Comment ça marche\nPremière source d’écart : le modèle. Un calcul thermique transforme une description du bâtiment en kilowattheures, et chaque donnée d’entrée porte une incertitude. La conductivité réelle d’un isolant posé, le rendement d’une chaudière à charge partielle, les ponts thermiques, le débit de ventilation : aucune de ces grandeurs n’est connue exactement. Une revue publiée en 2016 dans Frontiers in Mechanical Engineering par Chris van Dronkelaar et ses collègues de l’University College London, portant sur 62 bâtiments non résidentiels, trouve une consommation mesurée supérieure de 34 % en moyenne à la prévision réglementaire, avec un écart-type de 55 % : la dispersion est plus grande que l’écart moyen. Les auteurs attribuent aux incertitudes de spécification un effet de 20 à 60 %, au comportement des occupants de 10 à 80 %, et aux mauvaises pratiques d’exploitation de 15 à 80 %.\nDeuxième source : le chantier et l’exploitation. En France, le Cerema a publié en 2021 la synthèse du suivi de 166 bâtiments démonstrateurs à basse consommation du programme PREBAT, instrumentés pendant leurs deux premières années d’occupation entre 2012 et 2019. Le coefficient de déperdition de l’enveloppe mesuré y dépasse en moyenne de 27 % celui de l’étude thermique. Les pertes de la boucle d’eau chaude peuvent atteindre la moitié de la consommation de ce poste en immeuble collectif. La récupération de chaleur sur l’air extrait ne tient ses promesses que si les filtres sont changés. L’éclairage et la climatisation fonctionnent souvent en dehors des heures d’occupation.\nTroisième source : l’usage. Dans les mêmes bâtiments, la température de chauffage observée se situe de 0 à 2,5 degrés au-dessus des 19 degrés conventionnels. Les besoins d’eau chaude sont au contraire inférieurs de moitié à la valeur conventionnelle. Les usages non réglementés, c’est-à-dire tout ce que l’on branche, pèsent un tiers de la consommation totale en logement collectif et la moitié dans les bureaux et les maisons. La météo ajoute sa part : d’une année sur l’autre, la consommation varie d’environ 5 kilowattheures d’énergie primaire par mètre carré.\nDans les logements anciens, l’usage joue dans l’autre sens. En 2012, Minna Sunikka-Blank, de l’université de Cambridge, et Ray Galvin ont comparé la consommation calculée et la consommation mesurée de 3 400 logements allemands : en moyenne 225 kilowattheures par mètre carré et par an d’un côté, environ 150 de l’autre, soit près de 30 % de moins. Plus le logement est mauvais, plus l’écart est grand : autour de 40 % pour une étiquette à 300. Ils ont appelé ce phénomène l’effet prébond (prebound effect) : avant toute rénovation, les habitants des passoires chauffent moins, moins longtemps et moins de pièces. On ne peut pas économiser une énergie qui n’était pas consommée.\n[schéma 1]\nLe Conseil d’analyse économique (CAE), organisme placé auprès du Premier ministre, a retrouvé ce résultat en France en janvier 2024, en rapprochant les dépenses d’énergie relevées sur les comptes bancaires de 178 110 ménages clients du Crédit Mutuel Alliance Fédérale et le DPE de leur logement. Entre les classes A-B et la classe G, le DPE annonce une consommation par mètre carré supérieure de 560 % ; la consommation réelle estimée par les auteurs n’augmente que de 85 %. Ils attribuent environ deux tiers de la différence aux comportements et un tiers aux erreurs du diagnostic lui-même. Le revenu et l’âge expliquent la dépense autant, voire plus, que l’étiquette.\n\n## Déroulé d’un projet, étape par étape\nRéduire l’écart est une affaire d’organisation plus que de logiciel. Sur une opération neuve ou une rénovation lourde, la démarche tient en six temps.\n[schéma 2]\nD’abord, fixer l’objectif et son périmètre par écrit : quels usages, quelle surface de référence, énergie finale ou primaire, quelle température intérieure, quel climat. Beaucoup de faux écarts viennent de comparaisons entre des grandeurs qui ne recouvrent pas les mêmes postes.\nEnsuite, produire à côté du calcul réglementaire une simulation prévisionnelle, généralement une simulation thermique dynamique au pas horaire, avec des hypothèses réalistes d’occupation et de consigne, et l’accompagner d’une analyse de sensibilité. Le résultat honnête est une fourchette, pas un nombre.\nTroisième temps, le chantier : test d’étanchéité à l’air, contrôle de la pose des isolants et du traitement des ponts thermiques, mesure des débits de ventilation à la réception.\nQuatrième temps, la mise au point des installations, que les Anglo-Saxons appellent commissioning : vérifier les lois de régulation, les horaires, l’équilibrage des réseaux, et former ceux qui exploiteront le bâtiment.\nCinquième temps, la mesure. Un plan de comptage prévu dès la conception sépare au minimum le chauffage, l’eau chaude, la ventilation et les usages électriques, et enregistre quelques températures intérieures. Sans sous-comptage, on constate un écart sans pouvoir l’expliquer.\nDernier temps, l’analyse sur au moins deux saisons de chauffe. On corrige d’abord la météo, par exemple avec les degrés-jours, qui additionnent jour après jour l’écart entre la température extérieure et une température de base. On peut ensuite caler le modèle sur les mesures. La référence la plus citée, la ligne directrice 14 de l’association américaine ASHRAE, considère un modèle comme calé si, sur des données mensuelles, l’erreur moyenne normalisée (NMBE) reste dans une marge de 5 % et le coefficient de variation de l’erreur quadratique (CV(RMSE)) sous 15 % ; sur des données horaires, les seuils passent à 10 % et 30 %. L’IPMVP propose quatre voies pour établir une économie : mesurer un paramètre clé de l’équipement modifié (option A), mesurer toute sa consommation (B), raisonner sur les compteurs du site entier (C) ou passer par une simulation calée (D). Dans tous les cas, l’économie est la différence entre une consommation de référence ajustée aux conditions de la période suivie et la consommation constatée.\n\n## Étude de cas chiffrée\nLe cas le mieux documenté en France reste l’écoquartier de la caserne de Bonne, à Grenoble, l’un des premiers du pays, évalué par le bureau d’études Enertech. Le rapport publié en mars 2011 porte sur le bâtiment B2, sept étages et 69 logements répartis entre une copropriété en accession, Les Jardins de Bonne, et un immeuble de logements sociaux, Le Pallium. La campagne a duré un an, du 15 mai 2009 au 15 mai 2010, avec un relevé toutes les dix minutes.\nL’objectif de chauffage était de 42,5 kilowattheures d’énergie utile par mètre carré et par an. Le bâtiment en a consommé 65,6, soit 54 % de plus : 44,0 pour la copropriété, presque à l’objectif, et 73,4 pour la résidence sociale.\nEnertech décompose ensuite l’écart. La saison de chauffe a duré 211 jours, plus que prévu. La température moyenne des logements pendant cette saison était de 22,0 et 22,2 degrés, contre 21 dans la simulation de conception et 19 dans la réglementation, et le rapport retient qu’un degré supplémentaire augmente la consommation de 12 à 15 %. La ventilation double flux, censée récupérer la chaleur de l’air extrait, fonctionnait mal partout : dans la copropriété, le débit d’extraction mesuré était d’environ 650 mètres cubes par heure pour 2 500 prévus ; dans la résidence sociale, l’encrassement d’un filtre avait fait chuter le soufflage de 45 % en neuf mois, et le ventilateur de soufflage de l’une des deux cages est resté à l’arrêt près de onze mois sur douze.\nUne fois les mesures ramenées aux conditions de la conception, les deux parties du bâtiment se retrouvent presque à égalité, à environ 52 et 53 kilowattheures, donc encore 10 au-dessus de l’objectif. Le rapport impute ce reliquat à une enveloppe moins bonne que sur le papier et aux incertitudes. Le bon résultat apparent de la copropriété tenait en partie à sa ventilation défaillante : moins d’air renouvelé, donc moins de chaleur perdue, au prix de la qualité de l’air.\nLes autres postes racontent la même histoire. Pour l’eau chaude de la résidence sociale, l’appoint a consommé 33,7 kilowattheures par mètre carré pour 17 visés, et le rendement global de l’installation n’était que de 46 % : sur 140 450 kilowattheures entrés dans le système, solaire compris, 75 810 ont été perdus, surtout dans la boucle de distribution. L’électricité des parties communes atteignait 26,2 et 19,9 kilowattheures par mètre carré pour une cible voisine de 10, la ventilation en représentant plus de 40 %. Les préconisations sont d’une grande simplicité : limiter les thermostats, abaisser la température de départ du chauffage, changer les filtres tous les quatre mois, isoler les vannes et les pompes.\n\n## Débats et tensions\nLe premier débat porte sur le DPE. Ses défenseurs, à commencer par l’administration, soutiennent qu’une étiquette doit qualifier le bien et non le ménage, faute de quoi elle ne permettrait ni de comparer deux logements ni de fonder une obligation juridique ; un calcul conventionnel est alors le seul outil opposable. Ses critiques, dont les économistes du CAE, répondent qu’un indicateur qui surestime d’un facteur supérieur à deux la consommation des logements classés G conduit à surestimer d’autant les économies attendues des rénovations, et donc la rentabilité des aides publiques. Ils recommandent d’améliorer la méthode, en particulier pour les petites surfaces, et de mieux représenter les comportements dans les projections.\nLe deuxième concerne les économies réelles des travaux. Un document de travail de l’Insee et du service statistique du ministère de l’énergie, publié en juillet 2025 à partir des compteurs communicants de propriétaires de maisons, mesure après des travaux d’isolation une baisse moyenne de 5 % de la consommation d’électricité des logements chauffés à l’électricité et de 6,6 % de celle de gaz, jusqu’à 13 % pour les plus gros consommateurs. Aux États-Unis, l’évaluation d’un programme fédéral d’isolation sur plus de 30 000 ménages, par Meredith Fowlie, Michael Greenstone et Catherine Wolfram, conclut que les économies prévues par les modèles d’ingénieurs étaient 2,5 fois supérieures aux économies observées. Certains y voient la preuve que la rénovation par gestes isolés est mal ciblée ; d’autres rappellent que ces études mesurent des travaux partiels, que les gains de confort et de santé n’y sont pas comptés, et que les rénovations globales suivies donnent de meilleurs résultats.\nLe troisième touche à la garantie. Qui doit porter le risque lié à l’occupant ? Les entreprises acceptent de garantir ce qu’elles maîtrisent, l’enveloppe et les systèmes, rarement la facture. Les maîtres d’ouvrage voudraient un engagement sur le résultat final. Et la mesure a un coût, en capteurs, en analyse et en protection des données de consommation, que les petites opérations peinent à absorber.\n\n## Conseils pratiques\nNe jamais comparer une facture à un calcul réglementaire sans avoir aligné le périmètre, l’unité, la surface et le climat. Demander, pour tout projet, une prévision distincte du calcul de conformité, exprimée en fourchette. Prévoir le comptage par usage au moment où l’on dessine les réseaux, quand il ne coûte presque rien. Mesurer quelques températures intérieures : c’est l’information la moins chère et la plus explicative. Regarder en premier ce qui tourne en permanence, pompes, ventilateurs, boucle d’eau chaude, car c’est là que se cachent les dérives. Suivre le bâtiment deux ans, puis à chaque changement d’exploitant. Enfin, pour estimer le gain d’une rénovation, partir de la consommation mesurée avant travaux et non de l’étiquette.\n\n## À raconter\nÀ Grenoble, dans l’un des premiers écoquartiers français, deux moitiés d’un même immeuble consommaient l’une 44, l’autre 73 kilowattheures de chauffage par mètre carré. Une fois corrigés la température choisie par les habitants et les défauts de ventilation, elles se sont révélées presque identiques : la meilleure élève devait une partie de sa note à une ventilation en panne.",
+   "m": "La consommation affichée d’une voiture neuve : mesurée sur un cycle normalisé, utile pour comparer deux modèles, jamais égale à celle d’un conducteur réel.",
+   "p": "On sépare encore mal, dans l’écart, ce qui revient au modèle, au chantier et aux habitants : les grandes études statistiques ne voient que des factures, et les campagnes instrumentées ne portent que sur quelques dizaines de bâtiments, souvent exemplaires.",
+   "q": "Qu’appelle-t-on l’effet prébond dans un logement mal isolé ?",
+   "a": "Ses occupants consomment bien moins que le calcul ne le prévoit, car ils se restreignent : environ 30 % de moins en moyenne sur 3 400 logements allemands. Le gain réel d’une rénovation en est réduit.",
+   "u": "https://www.cae-eco.fr/staticfiles/pdf/focus-103-dpe-230110.pdf",
+   "s": "Conseil d’analyse économique, Focus n° 103, janv. 2024",
+   "l": [
+    [
+     "Cerema : synthèse PREBAT, 166 bâtiments (2021)",
+     "https://www.batiactu.com/etudes/20210419-122611-210413-synthese-prebat-final.pdf"
+    ],
+    [
+     "Enertech : campagne de mesure ZAC de Bonne (2011)",
+     "https://www.effinergie.org/web/images/attach/base_doc/1404/3-evaluation-energetique-par-mesures-zac-de-bonne_-pallium-jardins-db.pdf"
+    ],
+    [
+     "Université de Cambridge : l’effet prébond (2012)",
+     "https://www.cam.ac.uk/research/news/the-prebound-effect"
+    ],
+    [
+     "Insee et SDES : isolation et consommation réelle (2025)",
+     "https://insee.fr/fr/statistiques/8607754"
+    ],
+    [
+     "van Dronkelaar et al., Frontiers (2016)",
+     "https://www.frontiersin.org/articles/10.3389/fmech.2015.00017/pdf"
+    ],
+    [
+     "Ministère : guide RE2020 (mai 2025)",
+     "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/guide_re_2020_16mai2025.pdf"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "The Rebound Effect in Home Heating: A guide for policymakers and practitioners",
+     "a": "Ray Galvin",
+     "y": 2015,
+     "w": "Un guide court, en anglais, sur l’écart entre économies de chauffage calculées et constatées, par l’un des auteurs du prébond.",
+     "u": "https://www.routledge.com/The-Rebound-Effect-in-Home-Heating-A-guide-for-policymakers-and-practitioners/Galvin/p/book/9781138788350"
+    }
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Chauffage du bâtiment B2, ZAC de Bonne, 2009-2010 (Enertech)",
+    "unit": "kWh utiles/m²/an",
+    "data": [
+     [
+      "Objectif de conception",
+      42.5
+     ],
+     [
+      "Copropriété, mesuré",
+      44.0
+     ],
+     [
+      "Logements sociaux, mesuré",
+      73.4
+     ],
+     [
+      "Bâtiment entier, mesuré",
+      65.6
+     ],
+     [
+      "Copropriété, conditions de conception",
+      52.0
+     ],
+     [
+      "Logements sociaux, conditions de conception",
+      53.2
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "Un écart qui change de signe selon le bâtiment",
+     "a": {
+      "t": "Neuf ou très performant",
+      "l": [
+       "Mesuré au-dessus du calcul",
+       "Bureaux : +34 % en moyenne (62 cas)",
+       "Consignes au-dessus de 19 °C",
+       "Réglages et entretien défaillants"
+      ]
+     },
+     "b": {
+      "t": "Ancien et mal isolé",
+      "l": [
+       "Mesuré en dessous du calcul",
+       "Allemagne : environ −30 % (3 400 logements)",
+       "Chauffage restreint par les occupants",
+       "Gain de rénovation surestimé"
+      ]
+     }
+    },
+    {
+     "type": "steps",
+     "title": "Réduire l’écart : six temps d’un projet",
+     "data": [
+      "Fixer l’objectif et son périmètre par écrit",
+      "Simuler avec des hypothèses réalistes, en fourchette",
+      "Contrôler le chantier : étanchéité, débits, isolants",
+      "Mettre au point les réglages, puis compter par usage",
+      "Suivre deux hivers, corriger la météo, caler le modèle"
+     ]
+    }
+   ]
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "sciences",
+   "t": "Électricité statique : une couche de carbone invisible décide du sens de la charge",
+   "r": "Quand deux grains du même matériau se touchent, c’est une pellicule de carbone venue de l’air, parfois d’une seule couche de molécules, qui fixe lequel devient négatif.",
+   "n": "Charge mesurée à 500 électrons près (Nature, 2026)",
+   "x": "## La découverte\nFrottez un ballon sur un pull : il se charge. Ce geste d’écolier cachait une énigme que la physique n’avait jamais résolue. Quand deux grains du même matériau isolant se touchent, par exemple deux grains de sable, l’un devient positif et l’autre négatif. Rien ne les distingue, et pourtant la charge passe toujours dans le même sens. Une équipe de l’Institut des sciences et technologies d’Autriche (ISTA), menée par Galien Grosjean et Scott Waitukaitis, a publié en 2026 dans la revue Nature une explication inattendue : ce qui décide du sens, c’est une pellicule de carbone déposée par l’air ambiant, parfois épaisse d’une seule couche de molécules.\n\n## Comment c’est possible\nPour ne rien fausser, les chercheurs n’ont jamais touché leurs échantillons. Des grains de silice étaient maintenus en l’air par lévitation acoustique, c’est-à-dire portés par des ondes sonores, puis lâchés sur une plaque du même verre. Leur charge était mesurée avant et après chaque rebond, avec une précision d’environ 500 électrons. En chauffant un échantillon ou en le passant au plasma, on le débarrasse de son carbone de surface : il se charge alors négativement au contact d’un échantillon resté tel quel. L’effet s’efface en une journée environ, le temps que le carbone se redépose. L’eau, longtemps soupçonnée, revient bien plus vite : elle ne peut donc pas être la cause. Avec d’autres oxydes, comme l’alumine ou la zircone, retirer le carbone suffit à inverser l’ordre dans lequel les matériaux se chargent les uns par rapport aux autres.\n\n## Ce que ça change\nLes tableaux qui classent les matériaux selon leur tendance à prendre ou à céder des charges décrivaient donc, en partie, leur degré de propreté. Le résultat intéresse tous les milieux où des poussières s’entrechoquent : tempêtes de sable, nuages de cendres volcaniques, poussières en général. Les auteurs veulent maintenant vérifier si le même mécanisme agit dans les disques de gaz et de poussière qui entourent les jeunes étoiles, où certaines théories font de l’électricité statique l’une des forces qui aident les grains à s’assembler en planètes.",
+   "m": "Deux billes de verre jumelles : la plus propre prend la charge négative.",
+   "p": "Le résultat vaut pour des oxydes comme la silice ; la même équipe indique que les polymères souples obéissent à un autre mécanisme, lié à l’historique des contacts. Le lien avec la formation des planètes reste une hypothèse à tester.",
+   "q": "Qu’est-ce qui détermine le sens de la charge entre deux grains de silice identiques ?",
+   "a": "La quantité de carbone déposée sur leur surface par l’air ambiant : le grain débarrassé de ce carbone se charge négativement. L’effet disparaît en un jour environ, quand le carbone revient.",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "s": "ISTA via ScienceDaily, déc. 2026 ; Nature, 2026"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "battre sa coulpe",
+   "r": "Reconnaître publiquement sa faute et en manifester du repentir.",
+   "x": "Battre sa coulpe, c’est s’accuser d’une faute et montrer qu’on la regrette. L’expression est soutenue, parfois ironique quand le repentir paraît trop démonstratif.\nExemple : Après la panne qui avait privé la ville de chauffage, le directeur du réseau est venu battre sa coulpe devant le conseil municipal.\nOrigine : selon le Dictionnaire de l’Académie française, coulpe, attesté dès le IXe siècle, vient du latin culpa, la faute. Le geste d’origine est religieux : se frapper la poitrine en disant « mea culpa ».",
+   "q": "Que veut dire « battre sa coulpe » ?",
+   "a": "S’accuser d’une faute et manifester son repentir. Coulpe vient du latin culpa, la faute : on se frappait la poitrine en disant « mea culpa ».",
+   "u": "https://dictionnaire-academie.fr/article/A9C4554"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "à l’envi",
+   "r": "À qui mieux mieux, en cherchant chacun à surpasser les autres ; par extension, sans se lasser.",
+   "x": "À l’envi signifie à qui mieux mieux : plusieurs personnes font la même chose en rivalisant. Le registre est soutenu ou littéraire. Elle s’écrit sans e final.\nExemple : Les candidats ont promis à l’envi de rénover toutes les écoles de la commune avant la fin du mandat.\nOrigine : d’après la Vitrine linguistique de l’Office québécois de la langue française, envi est un nom d’ancien français qui voulait dire défi, provocation. Il est tiré du verbe envier au sens de convier, inviter à, lui-même issu du latin invitare. Le mot n’existe plus que dans cette locution.",
+   "q": "Que veut dire « à l’envi » ?",
+   "a": "À qui mieux mieux, en rivalisant. Envi, sans e, est un vieux nom signifiant défi, issu du latin invitare ; aucun rapport avec l’envie.",
+   "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24452/lorthographe/homophones-lexicaux/les-homophones-envie-et-a-l-envi"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "impéritie",
+   "r": "Incapacité de quelqu’un dans le métier ou la fonction qu’il exerce, par ignorance de ce qu’il devrait savoir.",
+   "x": "L’impéritie est l’incompétence de celui qui ignore ce que sa profession ou sa charge exige de savoir. Le mot est soutenu et vise presque toujours un responsable : un médecin, un général, un gouvernement. Il se prononce « impérissie ».\nExemple : Le rapport d’enquête attribue l’effondrement du pont à l’impéritie du bureau de contrôle plutôt qu’à un défaut des matériaux.\nOrigine : du latin imperitia, inexpérience, ignorance, dérivé de imperitus, formé du préfixe négatif in- et de peritus, habile, expérimenté, que l’on retrouve dans expert.",
+   "q": "Que veut dire « impéritie » ?",
+   "a": "L’incapacité d’une personne dans sa profession ou sa fonction, par ignorance de ce qu’elle devrait savoir. Du latin imperitia, inexpérience.",
+   "u": "https://dictionnaire-academie.fr/article/A8I0255"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "L’affordance",
+   "r": "Ce qu’un objet ou un milieu offre comme possibilités d’action à celui qui le perçoit.",
+   "x": "L’affordance désigne ce qu’un environnement offre à un être vivant, en bien ou en mal. Le psychologue américain James J. Gibson forge le mot en 1966 et le développe en 1979 dans son approche écologique de la perception visuelle. La notion dépend autant de l’objet que de celui qui le rencontre. En 1988, Donald Norman l’importe dans le design en la restreignant aux actions que l’on perçoit d’emblée comme possibles.\nExemple : une marche d’un mètre n’offre pas de monter à un nourrisson qui rampe, mais offre de s’asseoir à un adulte fatigué.\nAujourd’hui : le terme est courant en ergonomie des interfaces, en robotique et en intelligence artificielle. Principale critique : employé à tout propos, il se réduit à la liste des fonctions d’un produit. Norman lui-même a introduit en 2013 le mot signifiant pour désigner l’indice visible qui guide le geste.",
+   "q": "Qui a forgé le concept d’affordance, et qui l’a introduit dans le design ?",
+   "a": "Le psychologue James J. Gibson (1966, puis 1979) : ce qu’un milieu offre comme actions possibles. Donald Norman l’a appliqué au design en 1988, au sens d’actions perçues comme possibles.",
+   "u": "https://en.wikipedia.org/wiki/Affordance"
+  }
+ ]
+}
