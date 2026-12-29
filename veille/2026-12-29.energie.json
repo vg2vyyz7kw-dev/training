@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "h": "batiment",
+   "t": "Logements neufs : au 1er janvier, plus aucun équipement au gaz, même en appoint",
+   "n": "Seuil de 79 g CO2/kWh, permis déposés dès le 1er janv. 2027",
+   "x": "## Le fait\nÀ compter du 1er janvier 2027, un logement neuf dont le permis de construire ou la déclaration préalable est déposé ne pourra plus recevoir d’équipement de chauffage, de refroidissement ou d’eau chaude sanitaire alimenté par une énergie dont le facteur d’émission dépasse un seuil de 79 grammes d’équivalent CO2 par kilowattheure d’énergie finale. C’est l’effet du décret n° 2026-863 du 12 septembre 2026. Le seuil s’apprécie énergie par énergie : un simple appoint au gaz rend l’installation non conforme, pompes à chaleur hybrides comprises.\n## Ce qui existait avant\nLa réglementation environnementale RE2020 avait déjà chassé la chaudière gaz du chauffage principal, en maison dès 2022 puis en logement collectif en 2025. Mais elle jugeait le bilan du bâtiment, si bien qu’un appoint gaz restait possible. Le décret change de logique : il ne regarde plus le résultat du calcul, mais le facteur d’émission réglementaire de chaque énergie, fixé par un arrêté du 4 août 2021. Le seuil retenu est celui de l’électricité de chauffage.\n## Les chiffres\nLe gaz de réseau est compté à 227 g par kilowattheure, le propane à 272 g, le fioul à 324 g, le bois entre 24 et 30 g. L’enjeu se concentre sur le collectif. D’après le baromètre que le CSTB tire de l’observatoire de la RE2020 (près de 113 000 bâtiments analysés entre juillet 2022 et janvier 2026), la pompe à chaleur équipe 94 % des maisons, mais seulement 34 % des immeubles, contre 33 % pour la chaudière gaz et 12 % pour les réseaux de chaleur. La règle gagnera les bâtiments sous maîtrise d’ouvrage publique au 1er janvier 2028, puis tous les autres bâtiments neufs au 1er janvier 2030. Dans l’existant, le plafond reste à 300 g : le gaz demeure permis, seul l’hybride au fioul disparaît.\n## Les exceptions et la controverse\nÉchappent au seuil les équipements de secours, le raccordement à un réseau de chaleur ou de froid, certaines petites extensions et les impossibilités liées aux servitudes, à justifier par une note d’un auditeur qualifié. Le Conseil supérieur de la construction et de l’efficacité énergétique et le Conseil supérieur de l’énergie s’étaient majoritairement opposés au projet en mai. L’association Coénove, qui défend la place du gaz dans le bâtiment, parle de surtransposition, la directive européenne ne visant que 2030, et reproche au texte de traiter le biométhane comme une énergie fossile.\n## Ce que ça change pour un bureau d’études\nLe vecteur énergétique doit être arrêté avant le dépôt du permis : c’est cette date qui compte, pas la livraison. En collectif, l’eau chaude devient le point dur, puisqu’il faut la produire sans appoint gaz, par thermodynamique, réseau ou électricité directe.\n## Aussi cette semaine\nLe prix repère du gaz de la Commission de régulation de l’énergie augmente de 3,9 % au 1er janvier, à 214,37 € TTC par mégawattheure. Un arrêté du 17 décembre adapte les attestations de classe énergétique exigées pour MaPrimeRénov’ au nouveau coefficient de 1,7 de l’électricité.",
+   "r": "Dans les logements neufs, le dépôt du permis à partir du 1er janvier 2027 interdit tout équipement au gaz, appoint compris ; le public suit en 2028, le reste en 2030.",
+   "m": "Le gaz pèse 227 g de CO2 par kWh, près de trois fois le seuil de 79 g : aucune chaudière, même excellente, ne peut passer.",
+   "p": "Le décret n’a pu être lu ici qu’à travers la note de consultation et ses commentaires, pas sur Légifrance. Un commentateur relève que le seuil égale exactement le facteur de l’électricité de chauffage, ce qui poserait un problème de rédaction. La part du gaz en collectif reflète surtout des permis d’avant 2025.",
+   "q": "Pourquoi une pompe à chaleur hybride avec appoint gaz est-elle exclue des logements neufs en 2027 ?",
+   "a": "Parce que le seuil de 79 g CO2/kWh s’applique à chaque énergie utilisée par l’équipement, et non au bilan du bâtiment : le gaz, à 227 g, le dépasse.",
+   "u": "https://conseils.xpair.com/actualites/gaz-dans-le-neuf-le-nouveau-seuil-carbone-provoque-la-colere-d-une-partie-de-la-filiere",
+   "s": "XPair, 16 septembre 2026 (décret du 12 septembre)",
+   "l": [
+    [
+     "Ministère, note de présentation du projet de décret, mai 2026",
+     "https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/docx/2026-05-11_dce_interdiction_fossile_neuf_note-prez_consultation-publique.docx"
+    ],
+    [
+     "Selectra, facteurs d’émission par énergie, 14 sept. 2026",
+     "https://selectra.info/energie/actualites/renovation-energetique/chaudiere-gaz-seuil-79-grammes-neuf-ancien-2027"
+    ],
+    [
+     "Promotelec Services, baromètre de la RE2020, 4 nov. 2026",
+     "https://www.promotelec-services.com/actualites/barometre-de-la-re2020-les-grandes-tendances/"
+    ],
+    [
+     "Équilibre des énergies, bilan de la RE2020, oct. 2025",
+     "https://www.equilibredesenergies.org/02-10-2025-re2020-est-on-sur-la-voie-de-la-decarbonation-de-la-construction-neuve/"
+    ],
+    [
+     "Connaissance des énergies (AFP), prix du gaz, 10 déc. 2026",
+     "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-39-en-janvier-regulateur-261210"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Facteurs d’émission réglementaires face au seuil de 79 g du décret",
+    "unit": "g CO2/kWh",
+    "data": [
+     [
+      "Bois (granulés)",
+      30
+     ],
+     [
+      "Électricité, eau chaude",
+      65
+     ],
+     [
+      "Électricité, chauffage",
+      79
+     ],
+     [
+      "Gaz de réseau",
+      227
+     ],
+     [
+      "Propane",
+      272
+     ],
+     [
+      "Fioul",
+      324
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Recherche",
+   "h": "energie",
+   "t": "Chauffage flexible : par 5 °C dehors, le logement britannique médian tient 6,4 heures",
+   "n": "6,4 h de 21 à 18 °C par 5 °C dehors (préprint, 2024)",
+   "x": "## La question\nUn logement chauffé par une pompe à chaleur peut-il s’effacer quelques heures du réseau électrique sans que ses occupants aient froid ? La réponse dépend de la chaleur emmagasinée dans les murs, les planchers et le mobilier, et de la vitesse à laquelle elle s’échappe. Trois chercheurs de l’université d’Oxford, Claire Halloran, Jesus Lizana et Malcolm McCulloch, ont voulu chiffrer cette réserve pour tout le parc britannique, quartier par quartier, afin d’alimenter les modèles de planification du système électrique. Leur manuscrit, déposé sur arXiv en mai 2024 et soumis à une revue, se lit comme un préprint.\n## La méthode\nL’originalité est de partir des consommations mesurées plutôt que des diagnostics. Pour chaque petite zone statistique (34 753 en Angleterre et au pays de Galles, 6 505 en Écosse), les auteurs prennent la consommation annuelle de gaz des ménages relevée aux compteurs de 2017 à 2021, en retiennent la part consacrée au chauffage, puis la divisent par les degrés-jours locaux, calculés en base 15,5 °C sur une grille météorologique d’un kilomètre. Ils obtiennent un coefficient de déperdition moyen par logement, en kilowatts par degré. La capacité thermique est estimée plus grossièrement : nombre moyen de pièces tiré du recensement, 17,6 m² par pièce, et 250 kilojoules par mètre carré et par degré, valeur d’inertie moyenne de la méthode réglementaire britannique. Le rapport des deux grandeurs donne une constante de temps, en heures. Le logement est alors traité comme un corps unique qui refroidit selon la loi de Newton, ce qui fournit le temps mis pour passer de 21 à 18 °C, chauffage coupé, à une température extérieure donnée.\n## Les résultats\nLe logement médian perd 0,21 kW par degré d’écart avec l’extérieur et stocke 6,5 kWh par degré, soit une constante de temps de 30,6 heures. Par 5 °C dehors, il tient 6,4 heures avant d’atteindre 18 °C, la moitié des zones se situant entre 5,5 et 7,0 heures. Mais cette durée fond avec le froid : 4,7 heures au cinquième centile des températures d’hiver, et 3,6 heures le jour le plus froid de la période 2010-2022, à −5,8 °C de moyenne. À l’échelle du pays, une plage de 3 °C représente environ 500 GWh de chaleur, soit de l’ordre de 200 GWh d’électricité pour des pompes à chaleur dont le coefficient de performance serait de 2,5. La géographie compte : la capacité va d’environ 3 kWh par degré dans les centres denses, faits de petits appartements, à 10 dans les zones rurales.\n## La validation\nDeux recoupements encadrent le résultat. Une méthode fondée sur les certificats de performance énergétique donne 22,8 heures pour le parc actuel, écart que les auteurs attribuent à des certificats qui surestiment les déperditions. À l’inverse, 740 logements équipés de pompes à chaleur et suivis toutes les deux minutes donnent 44,4 heures, dans un échantillon où les maisons individuelles sont surreprésentées.\n## La limite\nLe modèle à une seule capacité ignore que l’air refroidit bien plus vite que les murs, et suppose une température extérieure constante. La déperdition tirée des compteurs mêle le bâti et les usages : un ménage qui se chauffe peu paraît bien isolé. Seule la durée est chiffrée, pas la puissance effaçable, et seuls les logements au gaz sont couverts.\n## Ce que ça change pour un travail de simulation\nLa recette se reproduit avec des consommations annuelles à maille fine et des degrés-jours : quelques lignes de code donnent une carte de constantes de temps pour un territoire. Elle rappelle surtout que la flexibilité du chauffage n’est pas une constante : elle est la plus faible quand le réseau en a le plus besoin, pendant les vagues de froid. Un essai de terrain anglais sur 30 logements, publié en 2025 dans Applied Energy, s’en tenait d’ailleurs à des effacements de 30 à 120 minutes, pour une baisse intérieure maximale d’environ 0,8 °C.",
+   "r": "D’après les compteurs de gaz, le logement britannique médian met 6,4 heures à passer de 21 à 18 °C par 5 °C dehors, mais 3,6 heures seulement par −5,8 °C.",
+   "m": "Une maison est une batterie de 6,5 kWh par degré, qui fuit à 0,21 kW par degré : elle se vide d’autant plus vite qu’il gèle.",
+   "p": "Préprint sans relecture par les pairs visible. La capacité thermique repose sur une valeur unique par mètre carré, et la déperdition déduite des consommations dépend des comportements. Le parc britannique, peu isolé et chauffé au gaz, ne se transpose pas tel quel à la France.",
+   "q": "Comment les auteurs obtiennent-ils la constante de temps d’un logement sans le visiter ?",
+   "a": "En divisant une capacité thermique estimée (pièces × 17,6 m² × 250 kJ/m².K) par une déperdition tirée de la consommation de gaz annuelle rapportée aux degrés-jours.",
+   "u": "https://arxiv.org/pdf/2405.10450",
+   "s": "Halloran, Lizana et McCulloch, arXiv, mai 2024",
+   "l": [
+    [
+     "Université d’Oxford, jeu de données associé, 2024",
+     "https://ora.ox.ac.uk/objects/uuid:76f9bb1d-6d1b-4ffd-a238-8eb54f1df69e"
+    ],
+    [
+     "Turner et al., Applied Energy, essai de terrain, 2025",
+     "https://eprints.soton.ac.uk/499747/1/APEN_final_ASHP_flexibility.pdf"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Durée médiane sans chauffage, de 21 à 18 °C, selon le froid dehors",
+    "unit": "heures",
+    "data": [
+     [
+      "Hiver doux (80e centile)",
+      7.8
+     ],
+     [
+      "5 °C",
+      6.4
+     ],
+     [
+      "Hiver frais (20e centile)",
+      5.9
+     ],
+     [
+      "Grand froid (5e centile)",
+      4.7
+     ],
+     [
+      "−5,8 °C (record)",
+      3.6
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Jargon",
+   "h": "batiment",
+   "t": "Ic énergie : le carbone de l’énergie d’un bâtiment neuf, compté sur 50 ans",
+   "n": "Plafond moyen : 160 kg CO2/m² en maison, 260 en collectif",
+   "x": "## La définition\nL’Ic énergie est l’un des deux indicateurs carbone de la réglementation environnementale RE2020. Il mesure l’impact sur le changement climatique des consommations d’énergie du bâtiment pendant une durée conventionnelle de 50 ans, en kilogrammes d’équivalent CO2 par mètre carré de surface habitable. Il couvre le chauffage, le refroidissement, l’eau chaude, l’éclairage, la ventilation et les auxiliaires. Chaque kilowattheure consommé est multiplié par le facteur d’émission réglementaire de son énergie.\n## L’ordre de grandeur\nLe plafond moyen, avant modulation selon la zone climatique et la surface, vaut 160 kg par mètre carré en maison depuis 2022. En logement collectif, il est passé de 560 à 260 kg en 2025, avec un palier à 320 kg jusqu’à fin 2027 pour les immeubles raccordés à un réseau de chaleur. Un calcul de coin de table montre l’effet : à 227 g par kilowattheure, chaque kilowattheure de gaz consommé par mètre carré et par an pèse environ 11 kg sur 50 ans. Un plafond de 560 kg tolère donc près de 50 kWh de gaz par mètre carré et par an, un plafond de 260 kg à peine 23, et celui de 160 kg environ 14, ce qui ne suffit plus au chauffage et à l’eau chaude.\n## La confusion à éviter\nL’Ic énergie n’est pas l’Ic construction, qui compte les émissions des produits, des équipements et du chantier, et dont le plafond est bien plus élevé (530 kg par mètre carré en maison depuis 2025). Il ne se compare pas non plus à l’étiquette climat du diagnostic de performance énergétique, exprimée par an et non sur 50 ans. Enfin, il ne faut pas le confondre avec le seuil de 79 g par kilowattheure du décret sur le gaz dans le neuf : l’un juge le bilan du bâtiment, l’autre l’énergie de chaque équipement.",
+   "r": "L’Ic énergie cumule sur 50 ans les émissions des consommations d’un bâtiment neuf, en kg CO2 par m² ; son plafond a écarté le gaz du chauffage principal.",
+   "m": "Un kWh de gaz par m² et par an, c’est environ 11 kg de CO2 par m² au bout de 50 ans ; le plafond d’une maison est de 160.",
+   "p": "Le calcul de coin de table néglige les modulations du plafond et les détails de la méthode. Les facteurs d’émission sont conventionnels et figés depuis 2021 : celui de l’électricité de chauffage, 79 g, reste discuté, et le biométhane est compté comme le gaz fossile.",
+   "q": "Quelle différence entre l’Ic énergie et le seuil de 79 g CO2/kWh applicable aux logements neufs en 2027 ?",
+   "a": "L’Ic énergie est un bilan du bâtiment sur 50 ans, en kg CO2/m² ; le seuil de 79 g porte sur le facteur d’émission de chaque énergie utilisée par un équipement.",
+   "u": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/guide_re_2020_16mai2025.pdf",
+   "s": "Ministère, guide RE2020, version du 16 mai 2025",
+   "l": [
+    [
+     "FFB, les deux indicateurs carbone de la RE2020, août 2026",
+     "https://www.ffbatiment.fr/techniques-batiment/reglementation-construction/reglementation-thermique-environnementale/dossier/quels-sont-les-deux-indicateurs-carbone-de-la-re2020"
+    ],
+    [
+     "Selectra, facteurs d’émission par énergie, 14 sept. 2026",
+     "https://selectra.info/energie/actualites/renovation-energetique/chaudiere-gaz-seuil-79-grammes-neuf-ancien-2027"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "Les deux indicateurs carbone de la RE2020",
+    "a": {
+     "t": "Ic énergie",
+     "l": [
+      "Énergie consommée pendant 50 ans d’usage",
+      "Dépend surtout du vecteur énergétique",
+      "Plafond moyen en maison : 160 kg CO2/m²",
+      "Issu du calcul thermique réglementaire"
+     ]
+    },
+    "b": {
+     "t": "Ic construction",
+     "l": [
+      "Produits, équipements et chantier",
+      "Dépend des matériaux et des quantités",
+      "Plafond moyen en maison : 530 kg CO2/m² (2025)",
+      "Issu de l’analyse de cycle de vie"
+     ]
+    }
+   }
+  }
+ ]
+}
