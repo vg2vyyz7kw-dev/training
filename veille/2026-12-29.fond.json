@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Finances publiques",
+   "h": "politique",
+   "t": "Budget de l’État : d’où vient l’argent, où il va, et ce que sont déficit et dette",
+   "r": "En 2027, l’État prévoit 316 Md€ de recettes nettes pour 475 Md€ de dépenses : il finance un tiers de son budget par l’emprunt, et paie 76 Md€ d’intérêts.",
+   "n": "Déficit de l’État prévu en 2027 : 160 Md€",
+   "m": "Un robinet et une baignoire : le déficit est le débit du robinet sur un an, la dette est le niveau de l’eau.",
+   "p": "Personne ne sait dire à partir de quel niveau une dette devient dangereuse : tout dépend de l’écart entre taux d’intérêt et croissance, que nul ne prévoit à dix ans. Et la moitié de la dépense publique, ou presque, celle de la Sécurité sociale, échappe au budget de l’État.",
+   "q": "Quelle différence entre le déficit budgétaire de l’État et le déficit public ?",
+   "a": "Le premier compte en euros les recettes et dépenses de l’État seul (160 Md€ prévus en 2027). Le second couvre toutes les administrations, Sécurité sociale et collectivités comprises, en % du PIB (5 %).",
+   "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+   "s": "Sénat, projet de loi de finances pour 2027 (déc. 2026)",
+   "l": [
+    [
+     "Insee : comptes des administrations publiques 2025",
+     "https://www.insee.fr/fr/statistiques/8956575"
+    ],
+    [
+     "Vie publique : la Cour des comptes sur 2025 (juin 2026)",
+     "https://www.vie-publique.fr/en-bref/303830-finances-publiques-en-2025-une-reduction-insuffisante-du-deficit"
+    ],
+    [
+     "Chiffres publics : le texte adopté, mission par mission",
+     "https://chiffrespublics.fr/budget-2027/"
+    ],
+    [
+     "iFRAP : les chiffres clés du budget 2027",
+     "https://www.ifrap.org/budget-et-fiscalite/les-chiffres-cles-du-budget-2027"
+    ],
+    [
+     "MoneyVox / AFP : la note de l’OFCE (9 déc. 2026)",
+     "https://www.moneyvox.fr/votre-argent/actualites/111642/la-moitie-de-la-hausse-de-la-dette-depuis-2017-due-aux-choix-politiques-selon-des-economistes"
+    ],
+    [
+     "Olivier Blanchard (École d’économie de Paris) : la dette",
+     "https://www.parisschoolofeconomics.eu/app/uploads/2026/01/TRIBUNE_Blanchard_FR.pdf"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "Finances publiques",
+     "a": "Franck Waserman (dir.)",
+     "y": 2023,
+     "w": "Un manuel par questions et réponses, à jour de la réforme de la LOLF : État, collectivités, Sécurité sociale, Europe.",
+     "u": "https://www.mollat.com/livres/2769830/finances-publiques"
+    }
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Budget 2027 de l’État : les six premières missions, hors remboursements d’impôts",
+    "unit": "Md€",
+    "data": [
+     [
+      "Enseignement scolaire",
+      91.0
+     ],
+     [
+      "Engagements financiers (dette)",
+      77.4
+     ],
+     [
+      "Défense",
+      72.9
+     ],
+     [
+      "Recherche et enseignement supérieur",
+      32.3
+     ],
+     [
+      "Solidarité et insertion",
+      32.2
+     ],
+     [
+      "Sécurités",
+      26.6
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "Deux périmètres à ne pas confondre (chiffres 2025)",
+     "a": {
+      "t": "L’État seul",
+      "l": [
+       "Déficit budgétaire : 124,2 Md€",
+       "Dépenses nettes : 441,2 Md€",
+       "Dette : 2 822,7 Md€",
+       "Voté en loi de finances"
+      ]
+     },
+     "b": {
+      "t": "Toutes les administrations",
+      "l": [
+       "Déficit public : 152,5 Md€, 5,1 % du PIB",
+       "Dépenses : 1 694 Md€, 56,6 % du PIB",
+       "Dette : 3 460,5 Md€, 115,6 % du PIB",
+       "État, Sécurité sociale, collectivités"
+      ]
+     }
+    },
+    {
+     "type": "line",
+     "title": "Dette publique française, de 2017 à la prévision pour 2027",
+     "unit": "% du PIB",
+     "data": [
+      [
+       "2017",
+       98.8
+      ],
+      [
+       "2024",
+       112.6
+      ],
+      [
+       "2025",
+       115.6
+      ],
+      [
+       "sept. 2026",
+       119.6
+      ],
+      [
+       "2027 (prév.)",
+       122.0
+      ]
+     ]
+    }
+   ],
+   "x": "## De quoi parle-t-on\nChaque automne, le Parlement examine le texte qui autorise l’État à lever l’impôt et à dépenser pendant un an : la loi de finances. Celle de 2027 a connu un parcours heurté. Déposée le 1er octobre 2026, rejetée par l’Assemblée nationale le 4 novembre, adoptée dans une autre version par le Sénat le 9 décembre, elle n’a pas fait l’objet d’un accord entre les deux chambres. Le gouvernement a alors engagé sa responsabilité, comme le permet l’article 49, alinéa 3, de la Constitution, et le texte a été considéré comme adopté le 18 décembre, une fois les motions de censure rejetées. Au 29 décembre, il n’est pas encore promulgué : le Conseil constitutionnel, saisi le 21, doit rendre sa décision le 30, d’après l’Agence France-Presse. Les montants cités ici sont donc ceux du texte adopté, susceptibles de retouches.\nPour lire ce budget, il faut d’abord écarter trois confusions. La première porte sur le périmètre. L’État n’est qu’une partie des administrations publiques, qui comprennent aussi la Sécurité sociale, les collectivités locales et des organismes rattachés à l’État, comme les universités ou les agences. En 2025, la dépense publique totale a atteint 1 694 milliards d’euros, soit 56,6 % du produit intérieur brut (PIB), selon la Cour des comptes. Les dépenses nettes du budget général de l’État tournent, elles, autour de 475 milliards pour 2027 : moins d’un tiers de l’ensemble. Les retraites et l’assurance maladie relèvent pour l’essentiel de la Sécurité sociale, qui a sa propre loi de financement.\nLa deuxième confusion mélange déficit et dette. Le déficit est un flux : ce qui manque sur une année. La dette est un stock : la somme des emprunts passés qui restent à rembourser. La troisième tient au thermomètre. Le déficit budgétaire compte en euros ce que l’État seul encaisse et décaisse. Le déficit public, celui que surveille l’Union européenne depuis le traité de Maastricht, couvre toutes les administrations et s’exprime en pourcentage du PIB.\n\n## Comment ça marche\nCôté recettes, l’État vit de l’impôt. Le texte adopté prévoit 373,6 milliards d’euros de recettes fiscales nettes en 2027. Trois impôts en fournissent plus des deux tiers : l’impôt sur le revenu (106,3 milliards), la taxe sur la valeur ajoutée ou TVA (103,4 milliards pour la part qui revient à l’État, une autre part étant affectée à la Sécurité sociale et aux collectivités) et l’impôt sur les sociétés (57,1 milliards). Le mot « nettes » compte : ces sommes s’entendent après les remboursements que l’État verse aux contribuables, par exemple la TVA rendue aux entreprises ou les crédits d’impôt. S’y ajoutent 16,4 milliards de recettes non fiscales, comme des dividendes ou des amendes. L’État reverse ensuite 73,8 milliards avant même de dépenser : ce sont les prélèvements sur recettes, au profit des collectivités locales et de l’Union européenne (30,6 milliards pour cette dernière, selon le cadrage de juillet). Restent 316,2 milliards de recettes nettes.\nCôté dépenses, la loi organique relative aux lois de finances de 2001, la LOLF, a remplacé le classement par ministère et par nature de dépense par un classement par politique publique. Les crédits sont votés par mission, une trentaine au total, et répartis en programmes, environ cent cinquante, chacun confié à un seul ministère et assorti d’objectifs. Quelques principes anciens encadrent l’exercice. L’annualité : l’autorisation ne vaut qu’un an. L’unité : tout doit figurer dans un seul document. La spécialité : un crédit ne peut servir qu’à l’usage voté. La sincérité : les prévisions doivent être honnêtes. Et l’universalité, la plus contre-intuitive : l’ensemble des recettes finance l’ensemble des dépenses, sans lien entre un impôt et un usage. Dire « ma taxe sur les carburants paie les routes » n’a donc pas de sens budgétaire.\nLes dépenses nettes du budget général sont fixées à 475,2 milliards. Avec 316,2 milliards de recettes, et un petit solde négatif des comptes spéciaux, le déficit de l’État atteint 160 milliards. Autrement dit, l’État ne couvre que les deux tiers de ses dépenses par ses recettes.\nLe tiers manquant est emprunté. L’Agence France Trésor, un service du ministère de l’Économie, vend aux investisseurs des titres de dette, dont les obligations assimilables du Trésor (OAT). Le besoin de financement de 2027 est évalué à 337,1 milliards : il additionne le déficit de l’année et le remboursement des emprunts anciens qui arrivent à échéance. L’État ne rembourse donc pas sa dette au sens courant du terme, il la renouvelle, au taux du moment.\n\n## Les chiffres\n[schéma 1]\nLe dernier exercice clos est 2025. L’État a terminé l’année avec un déficit budgétaire de 124,2 milliards d’euros. À l’échelle de toutes les administrations, l’Insee, l’institut national de la statistique, a mesuré le 27 mars 2026 un déficit public de 152,5 milliards, soit 5,1 % du PIB, après 5,8 % en 2024. La répartition est instructive : 128,1 milliards pour l’État, 15,6 pour les collectivités locales, 6,7 pour la Sécurité sociale, 2,1 pour les organismes rattachés à l’État. L’État porte donc à lui seul 84 % du déficit public. Une précision : il finance aussi, par ses transferts et ses dotations, une partie des dépenses des autres administrations.\nLa dette suit la même géographie. Fin 2025, elle s’élevait à 3 460,5 milliards d’euros, soit 115,6 % du PIB, dont 2 822,7 milliards pour l’État, 293,1 pour la Sécurité sociale et 275,7 pour les collectivités. Fin septembre 2026, elle atteignait 3 631,2 milliards, soit 119,6 % du PIB, selon le chiffre publié par l’Insee le 18 décembre. Les prélèvements obligatoires, c’est-à-dire l’ensemble des impôts et des cotisations sociales, représentaient 43,6 % du PIB en 2025, le ratio le plus élevé de la zone euro d’après la Cour des comptes.\nLes intérêts sont le poste qui bouge le plus vite. En 2025, les administrations publiques en ont payé 64,7 milliards, soit 2,2 % du PIB, selon l’Insee. La raison est mécanique : l’État empruntait à un taux moyen proche de 0 % en 2021 et de 3,35 % en 2025. Chaque emprunt ancien arrivé à échéance est remplacé par un emprunt plus cher. Pour 2027, la charge de la dette de l’État est inscrite à 75,9 milliards, en hausse de 13,3 milliards sur un an.\n[schéma 2]\n\n## Ce que ça change\nLa première conséquence est la rigidité. D’après la fondation iFRAP, qui s’appuie sur le rapport de la Cour des comptes d’avril 2026, près de 80 % des dépenses de l’État sont difficiles à modifier d’une année sur l’autre (salaires, pensions, engagements pris), et plus de 90 % si l’on y ajoute les intérêts. Les arbitrages se jouent sur la marge restante. Le cadrage envoyé au Parlement en juillet 2026 en donne l’image : 6,4 milliards de plus pour les armées, près de 10 milliards de plus pour les intérêts, et une hausse de 0,4 % seulement pour l’ensemble des autres ministères, moins que l’inflation.\nLa deuxième touche à la transition énergétique, qui pèse des deux côtés du budget. En dépenses, le soutien aux énergies renouvelables passe par la mission Écologie : le texte adopté lui retire près de 3,5 milliards par rapport au projet initial, surtout sur le service public de l’énergie, et le Haut Conseil des finances publiques, l’organisme indépendant placé auprès de la Cour des comptes, juge cette baisse incertaine. En recettes, les accises sur les énergies, ces taxes assises pour l’essentiel sur les carburants, étaient évaluées à 24,7 milliards dans le projet de budget pour 2026 : une ressource appelée à s’éroder à mesure que les moteurs s’électrifient.\nLa troisième est européenne. La France fait l’objet d’une procédure pour déficit excessif et s’est engagée à revenir sous 3 % du PIB en 2029. La Cour des comptes a chiffré le chemin dans son rapport du 25 juin 2026 : pour simplement stabiliser le poids de la dette, le déficit de 2025 aurait dû être limité à 62,9 milliards. Il manquait 89,6 milliards, environ 3 points de PIB.\n\n## Le débat\nPremier désaccord : est-ce un problème de dépenses ou de recettes ? Pour l’iFRAP, cercle de réflexion libéral, le diagnostic tient en un constat : le déficit de l’État a reculé en 2025 grâce à 14,4 milliards de mesures fiscales nouvelles, tandis que les économies durables n’ont pas dépassé 3,7 milliards. Dans un pays aux prélèvements déjà très élevés, l’effort doit venir de la dépense. Les économistes de l’OFCE, institut rattaché à Sciences Po et de tradition keynésienne, défendent une autre lecture dans une note de décembre 2026 : sur les 20 points de PIB de dette supplémentaire accumulés entre 2017 et 2026, près de la moitié s’expliquerait par des choix de politique économique, d’abord des baisses d’impôts non compensées par des baisses de dépenses, équivalentes à 1,3 point de PIB pour les ménages (dont la suppression de la taxe d’habitation) et 0,3 point pour les entreprises.\nDeuxième désaccord : faut-il aller vite ? Le ministre des Comptes publics, David Amiel, évoquait en juillet un très grand risque en l’absence d’économies importantes. L’économiste Olivier Blanchard, ancien chef économiste du Fonds monétaire international, juge au contraire qu’une dette stable coûte peu à l’économie et que le danger commence quand elle monte sans perspective d’arrêt. Tant que le taux d’intérêt reste voisin du taux de croissance, il n’y a pas d’emballement automatique ; il suffit de ramener à zéro le déficit hors intérêts, dit primaire. Cela représente près de 4 points de PIB, qu’il propose d’étaler sur cinq à dix ans : tout faire en un an serait, selon lui, une erreur qui casserait la croissance.\nTroisième désaccord : à qui doit-on cet argent ? Début 2025, 54,7 % de la dette négociable de l’État étaient détenus par des non-résidents, dont environ la moitié dans la zone euro. Un rapport parlementaire porté en 2024 par le député du Rassemblement national Kévin Mauvieux y voit une vulnérabilité en cas de crise de confiance. Le gouvernement de l’époque et l’Agence France Trésor y voient un atout : plus les acheteurs sont nombreux et variés, moins l’emprunt coûte cher.\n\n## Et demain ?\nTrois signaux méritent d’être suivis. Le premier est immédiat : la décision du Conseil constitutionnel, puis la promulgation, qui doit intervenir avant le 31 décembre pour que le budget s’applique au 1er janvier. Le deuxième est la croissance. Le gouvernement a ramené sa prévision pour 2027 de 1 % à 0,5 %, un chiffre que le Haut Conseil des finances publiques juge réaliste, tout en estimant que le retour du déficit public à 5 % du PIB reste exposé à des risques surtout défavorables. Le troisième est le taux d’emprunt. L’État prévoit d’émettre 340 milliards d’euros de titres à moyen et long terme en 2027, un record, et l’iFRAP relève que près de la moitié du stock d’obligations devra être renouvelée entre 2027 et 2032.\nLes scénarios se déduisent de ces variables. Un ajustement graduel, celui que chiffre l’OFCE, demanderait 3,4 points de PIB d’effort cumulé d’ici 2032, environ 105 milliards, pour ramener la dette vers 120 % du PIB. Une hausse des taux ou une croissance durablement faible alourdirait la facture sans qu’aucune décision ne soit prise. Le gouvernement attend déjà une dette proche de 122 % du PIB fin 2027, et l’élection présidentielle du printemps rouvrira le choix entre impôts et dépenses.\n\n## À raconter\nEn 2027, l’État français prévoit d’emprunter sur les marchés 340 milliards d’euros à moyen et long terme, alors que ses recettes nettes n’atteindront que 316 milliards. Il empruntera donc davantage qu’il n’encaissera, la plus grande partie servant à rembourser des emprunts précédents. Et la plus grosse mission de son budget, 147 milliards, n’achète rien : elle sert à rendre des impôts aux contribuables.\n\n## En une phrase simple\nL’État est comme un foyer qui gagne deux euros quand il en dépense trois, et qui souscrit chaque année un nouveau prêt pour combler l’écart et rembourser les précédents : le budget est le compte de l’année, la dette est le total de tous les prêts encore en cours."
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "sciences",
+   "t": "L’enzyme qui fabrique le méthane de la planète enfin vue en état de marche",
+   "r": "Après près de quarante ans de recherche, la forme active de l’enzyme MCR, source de l’essentiel du méthane biologique, a été décrite atome par atome fin 2026.",
+   "m": "Un cristal vert qui jaunit à la moindre trace d’air : la couleur dit si l’enzyme vit encore.",
+   "q": "Pourquoi était-il si difficile d’observer la forme active de l’enzyme MCR ?",
+   "a": "Son atome de nickel perd un électron au contact de l’oxygène, ce qui l’éteint aussitôt. Il a fallu cristalliser et mesurer l’enzyme entièrement à l’abri de l’air.",
+   "u": "https://michiganmedicine.org/health-lab/x-rays-capture-active-form-earths-main-methane-maker",
+   "s": "Université du Michigan / SLAC, déc. 2026",
+   "x": "## La découverte\nUne équipe américaine a obtenu la première image, atome par atome, de la forme active de l’enzyme qui fabrique l’essentiel du méthane biologique de la planète. Cette protéine, la méthyl-coenzyme M réductase, ou MCR, travaille dans des microbes qui vivent sans oxygène : tourbières, rizières, sources chaudes du fond des mers, estomac des vaches. Les biochimistes cherchaient à la voir en état de marche depuis près de quarante ans. Le résultat, signé notamment par Christopher Ohmer et Stephen Ragsdale, de l’université du Michigan, avec le laboratoire SLAC, a paru dans la revue Nature le 23 décembre 2026.\n\n## Comment c’est possible\nToute la difficulté tient à un électron. Au cœur de l’enzyme se trouve un atome de nickel ; au contact de l’oxygène, il perd un électron et la machine s’arrête. On n’avait donc pu décrire jusqu’ici que la forme éteinte. Les chercheurs ont fait pousser leurs cristaux dans des tubes de quartz fins comme un cheveu, à l’abri de l’air, puis les ont scellés à la colle époxy. La couleur sert de témoin : vert vif quand l’enzyme est active, jaune dès que l’oxygène est passé. Deux instruments ont ensuite donné la même structure : un faisceau de rayons X classique, et un laser à rayons X dont les impulsions très brèves saisissent chaque cristal, à température ambiante, avant que le rayonnement ne l’abîme. Dans l’enzyme active, le nickel n’est plus attaché à la protéine : une seule molécule d’eau occupe la place. À l’inverse, la perte de l’électron déclenche une réaction en chaîne qui referme le tunnel par lequel entrent les molécules à transformer.\n\n## Ce que ça change\nLe méthane est un puissant gaz à effet de serre, et celui des rizières ou des ruminants sort de cette enzyme. En connaître la forme active permet d’envisager des molécules conçues pour la bloquer, ou à l’inverse des procédés qui l’imitent pour produire du méthane comme carburant. Rien de cela n’existe encore : c’est un plan, pas un remède. La méthode, elle, pourra servir à d’autres enzymes que l’oxygène détruit. Détail supplémentaire : certains microbes font tourner la même enzyme à l’envers, et consomment du méthane au lieu d’en produire."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "payer en monnaie de singe",
+   "r": "Se dérober à une dette par des grimaces, des plaisanteries ou de belles paroles, au lieu de payer ce que l’on doit.",
+   "x": "Payer quelqu’un en monnaie de singe, c’est le berner : on lui offre des grimaces ou des promesses à la place de l’argent dû. Le Dictionnaire de l’Académie française classe l’expression dans le registre familier.\nExemple : L’artisan attendait son solde depuis six mois ; le promoteur le payait en monnaie de singe, d’excuses en reports.\nOrigine : selon l’Académie française, l’expression renvoie aux bateleurs, ces montreurs d’animaux qui s’acquittaient de l’octroi, la taxe perçue à l’entrée des villes, en faisant gambader leur singe devant le péager.",
+   "q": "Que veut dire « payer en monnaie de singe » ?",
+   "a": "Esquiver un paiement par des grimaces ou de belles paroles. L’image vient des montreurs de singes, qui payaient l’octroi par un tour de leur animal."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "tirer à hue et à dia",
+   "r": "Agir dans des directions opposées, de manière contradictoire, au point de ne plus avancer.",
+   "x": "Tirer à hue et à dia, c’est tirer dans deux sens contraires. L’expression s’emploie pour un groupe dont les membres poursuivent des buts incompatibles, ou pour une personne qui change sans cesse de cap.\nExemple : Entre le maire, l’architecte et les riverains, chacun tirait à hue et à dia, et le chantier de l’école a pris deux ans de retard.\nOrigine : hue et dia sont deux cris de charretier. D’après le dictionnaire Larousse, hue faisait avancer les chevaux ou les faisait tourner à droite ; dia les faisait tourner à gauche. Un attelage qui reçoit les deux ordres à la fois n’avance plus.",
+   "q": "Que veut dire « tirer à hue et à dia » ?",
+   "a": "Agir dans des sens opposés, de façon contradictoire. Hue et dia étaient les cris des charretiers pour faire tourner les chevaux à droite et à gauche."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "concussion",
+   "r": "Profit illicite qu’un agent public tire sciemment de ses fonctions, notamment en exigeant une somme qui n’est pas due.",
+   "x": "La concussion est, en droit, le profit illicite qu’un agent public obtient sciemment dans ses fonctions, typiquement en réclamant une somme non due. Dans la corruption, au contraire, c’est un tiers qui paie l’agent. Faux ami : en anglais, concussion désigne une commotion cérébrale.\nExemple : Le régisseur, qui majorait les droits de place du marché et gardait la différence, a été poursuivi pour concussion.\nOrigine : du latin concussio, « secousse » et, au figuré, « extorsion ». Selon le Dictionnaire de l’Académie française, le mot apparaît au XIVe siècle, d’abord au sens de forte secousse.",
+   "q": "Que veut dire « concussion » ?",
+   "a": "Le fait, pour un agent public, de tirer sciemment un profit illicite de ses fonctions, par exemple en percevant une somme non due. Ce n’est pas la corruption."
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "La fenêtre d’Overton",
+   "r": "À un moment donné, seules les mesures que l’opinion juge acceptables sont défendables par un élu : c’est cette plage, mobile, qu’on appelle la fenêtre.",
+   "x": "La fenêtre d’Overton est un modèle politique : sur chaque sujet, les mesures possibles s’étalent d’un extrême à l’autre, mais les élus ne soutiennent que celles que l’opinion tient pour légitimes. Joseph Overton, vice-président d’un cercle de réflexion libéral américain, le Mackinac Center, l’a formulé au milieu des années 1990. Selon lui, les politiques suivent la fenêtre plus qu’ils ne la déplacent : ce sont les idées et les mouvements sociaux qui la font glisser.\nExemple : la prohibition fédérale de l’alcool aux États-Unis, jadis dans la fenêtre, en est aujourd’hui sortie.\nAujourd’hui : l’expression sert à décrire la banalisation d’idées naguère marginales, souvent pour accuser un adversaire de la provoquer par la surenchère. Principale limite : c’est une image plus qu’une théorie testée ; rien ne dit comment mesurer la fenêtre ni à qui attribuer son déplacement.",
+   "q": "Selon le modèle d’Overton, qui déplace la fenêtre des idées acceptables ?",
+   "a": "Moins les élus, qui se tiennent dans ce que l’opinion juge légitime, que les idées, les mouvements sociaux et les événements qui font évoluer cette opinion.",
+   "u": "https://www.mackinac.org/OvertonWindow"
+  }
+ ]
+}

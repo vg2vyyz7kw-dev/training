@@ -7,6 +7,10 @@
   [
    "2026-12-28",
    "Paradoxe de Jevons : quand l’efficacité énergétique fait consommer plus"
+  ],
+  [
+   "2026-12-29",
+   "Budget de l’État : d’où vient l’argent, où il va, et ce que sont déficit et dette"
   ]
  ],
  "zoom": [
@@ -27,6 +31,10 @@
   [
    "2026-12-28",
    "Électricité statique : une couche de carbone invisible décide du sens de la charge"
+  ],
+  [
+   "2026-12-29",
+   "L’enzyme qui fabrique le méthane de la planète enfin vue en état de marche"
   ]
  ],
  "expressions": [
@@ -36,7 +44,9 @@
   "de guerre lasse",
   "faire florès",
   "battre sa coulpe",
-  "à l’envi"
+  "à l’envi",
+  "payer en monnaie de singe",
+  "tirer à hue et à dia"
  ],
  "mots": [
   "étiage",
@@ -44,13 +54,15 @@
   "thuriféraire",
   "palimpseste",
   "atermoyer",
-  "impéritie"
+  "impéritie",
+  "concussion"
  ],
  "concepts": [
   "L’effet Matthieu",
   "Le voile d’ignorance",
   "La dépendance au sentier",
-  "L’affordance"
+  "L’affordance",
+  "La fenêtre d’Overton"
  ],
  "parcours": []
 }
