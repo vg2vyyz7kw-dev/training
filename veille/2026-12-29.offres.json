@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 76",
+   "k": [
+    24,
+    27,
+    11,
+    9,
+    5
+   ],
+   "t": "Streem Energy — Data scientist, énergies renouvelables et prévision",
+   "n": "Paris 13e · CDI · télétravail fréquent · salaire non précisé",
+   "x": "Construire, déployer et maintenir les modèles au cœur d’un SaaS destiné aux gestionnaires de parcs éoliens et solaires : prévision de production, détection d’anomalies sur les revenus, modèles de prix, de l’ingestion des données à la mise en production et au suivi. Outils : Python, machine learning, séries temporelles, pipelines de données.\nPoste data de bout en bout dans l’énergie, avec forte autonomie, ouvert de 0 à 5 ans d’expérience. À vérifier : annonce lue sur une copie de début novembre 2026 où elle datait déjà d’environ 10 mois, ouverture actuelle non confirmée ; salaire non précisé.",
+   "u": "https://www.welcometothejungle.com/fr/companies/streem-energy/jobs/data-scientist-renewable-energy-forecasting_paris",
+   "s": "Welcome to the Jungle, vers début 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 70",
+   "k": [
+    32,
+    17,
+    6,
+    8,
+    7
+   ],
+   "t": "ENGIE Lab Crigen — Ingénieur de recherche réseaux énergétiques, quartier et ville",
+   "n": "Stains (93) · CDI · 1 à 2 jours de télétravail par semaine",
+   "x": "Au laboratoire bâtiment et ville de demain, développer des composants de modélisation et de simulation des bâtiments et des réseaux d’énergie, concevoir des architectures de réseaux de chaleur et de froid avec les collectivités, mener les calculs technico-économiques (part renouvelable, CO2, coûts). Outils : Dymola, Simulink, Pléiades Comfie, Python, C/C++, R, MATLAB.\nModélisation énergétique à l’échelle du quartier en centre de R&D francilien. À vérifier : annonce lue sur un site relais, sans date de publication, ouverture actuelle non confirmée ; profil junior demandé (moins de 3 ans), salaire non précisé.",
+   "u": "https://www.wizbii.com/company/engie/job/ingenieur-de-recherche-reseaux-energetiques-a-l-echelle-du-quartier-et-de-la-ville-details-du-poste-engie",
+   "s": "Wizbii, reprise d’une offre ENGIE, date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 66",
+   "k": [
+    18,
+    27,
+    11,
+    4,
+    6
+   ],
+   "t": "EnBW — Senior data engineer, energy trading",
+   "n": "Karlsruhe (Allemagne) · contrat non précisé · hybride",
+   "x": "Piloter le développement d’une plateforme de données cloud servant à la facturation, aux indicateurs, à l’analyse de performance et à la valorisation des énergies renouvelables : pipelines Python et PySpark, logique de calcul pour les équipes finance et règlement, qualité des données, tests automatisés, revues de code. Outils : Python, PySpark, SQL, AWS (S3, Glue, Lambda, Step Functions), CI/CD.\nData engineering en production chez un grand énergéticien, avec un rôle de référent technique. À vérifier : caractère permanent du contrat et temps de travail non précisés, langue de travail, salaire non affiché ; poste en Allemagne, annonce lue sur un site relais.",
+   "u": "https://rejobs.org/en/renewable-energy-jobs/166073-senior-data-engineer-mfd-energy-trading-enbw-karlsruhe-germany",
+   "s": "Rejobs, reprise d’une offre EnBW, 16 décembre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 66",
+   "k": [
+    20,
+    19,
+    13,
+    7,
+    7
+   ],
+   "t": "Artelys — Senior Java software engineer, power systems",
+   "n": "Paris · CDI · jusqu’à 2 jours de télétravail par semaine",
+   "x": "Concevoir et développer, surtout en Java, les solutions logicielles de l’activité énergie consacrées aux systèmes électriques, appuyer techniquement les équipes de développement, aider les chefs de projet sur les plannings et les chiffrages, maintenir les outils en exploitation et assurer le support de niveau 3. Outils : Java ou C++, Kubernetes, Docker, GitLab, CI/CD.\nPoste logiciel chez un spécialiste de l’optimisation et de la modélisation des systèmes énergétiques, pour plus de 5 ans d’expérience. À vérifier : dominante Java plutôt que Python, part de modélisation énergétique, salaire et date de publication non précisés.",
+   "u": "https://taleez.com/apply/senior-java-software-engineer-power-systems-paris-artelys-cdi",
+   "s": "Site carrières Artelys (Taleez), date non précisée"
+  }
+ ]
+}
