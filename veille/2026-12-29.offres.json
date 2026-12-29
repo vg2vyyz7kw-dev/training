@@ -38,6 +38,23 @@
   {
    "c": "offres",
    "w": "offres",
+   "g": "Offre · 67",
+   "k": [
+    22,
+    27,
+    10,
+    3,
+    5
+   ],
+   "t": "GlobalLogic (groupe Hitachi) — Lead power system software engineer",
+   "n": "Roumanie · contrat non précisé · télétravail complet",
+   "x": "Encadrer une petite équipe et développer les logiciels d’analyse de fiabilité et de sécurité des réseaux électriques : répartition de charge, répartition optimale, analyse de contingences, stabilité de tension et transitoire, accélération par calcul parallèle. Outils : Python, C/C++, Go ou Rust, MPI, OpenMP, CUDA, matrices creuses, Pyomo.\nCalcul scientifique appliqué aux réseaux d’énergie, pour 5 à 10 ans d’expérience. À vérifier : type de contrat et salaire non précisés, télétravail possiblement limité à la Roumanie, annonce datée d’août 2026.",
+   "u": "https://www.globallogic.com/careers/lead-power-system-software-engineer-irc302592/",
+   "s": "Site carrières GlobalLogic, 24 août 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
    "g": "Offre · 66",
    "k": [
     18,
