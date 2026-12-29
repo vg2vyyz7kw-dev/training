@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "politique",
+   "t": "Le BHV a fermé définitivement à Paris, faute de repreneur, après 170 ans",
+   "n": "Environ 650 salariés ; liquidation attendue le 11 janvier",
+   "x": "Le BHV Marais, grand magasin ouvert en 1856 face à l’Hôtel de Ville de Paris, a baissé le rideau pour de bon dimanche 27 décembre. Son second magasin, à Parly 2 dans les Yvelines, a fermé le même jour. Environ 650 salariés sont concernés.\nLa société était en redressement judiciaire depuis début novembre. Le 18 décembre, aucune des trois offres de reprise ne remplissait les conditions pour poursuivre l’activité. La fermeture, prévue le 11 janvier, a été avancée le 24 décembre : la trésorerie ne permettait pas de tenir au-delà de la fin du mois. Le tribunal des activités économiques de Paris doit se prononcer sur la liquidation le 11 janvier.\nLe magasin avait changé de mains deux fois en trois ans : vendu par les Galeries Lafayette en 2023, puis cédé à des cadres en juin 2026. Fin 2025, l’arrivée de Shein dans ses rayons avait fait partir une vingtaine de marques.",
+   "r": "Le BHV a fermé le 27 décembre 2026 sans repreneur ; ses 650 salariés ne seront licenciés qu’après la décision du tribunal, attendue le 11 janvier.",
+   "m": "Un locataire à court d’argent et un propriétaire qui réclame ses loyers : le magasin ferme avant que le juge ait tranché.",
+   "p": "Les responsabilités sont disputées. La direction dit qu’il lui manque 31,5 M€ attendus de Brookfield, propriétaire des murs. Le fonds conteste et réclame plus de 26 M€ d’impayés. Le maire de Paris Centre cite aussi le commerce en ligne et des erreurs de stratégie. Le sort du bâtiment n’est pas connu.",
+   "q": "Pourquoi le BHV a-t-il fermé le 27 décembre, avant même la décision du tribunal ?",
+   "a": "Aucune offre de reprise n’était recevable et la trésorerie ne permettait pas de tenir après le 31 décembre. La liquidation doit être examinée le 11 janvier 2027.",
+   "u": "https://mesinfos.fr/75000-paris/le-bhv-marais-a-ferme-definitivement-ses-portes-apres-170-ans-d-histoire-a-paris-346057.html",
+   "s": "Affiches Parisiennes avec AFP, 28 décembre 2026",
+   "l": [
+    [
+     "Économie Matin",
+     "https://economiematin.fr/fermeture-bhv-marais-liquidation-tresorerie"
+    ],
+    [
+     "Luxe.net",
+     "https://luxe.net/fermeture-du-bhv/"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "BHV : de la reprise à la fermeture",
+    "data": [
+     [
+      "2023",
+      "Les Galeries Lafayette vendent le BHV à la SGM"
+     ],
+     [
+      "Juin 2026",
+      "Revente à des cadres, plan de relance"
+     ],
+     [
+      "Nov. 2026",
+      "Redressement judiciaire"
+     ],
+     [
+      "27 déc. 2026",
+      "Fermeture définitive des deux magasins"
+     ],
+     [
+      "11 janv. 2027",
+      "Le tribunal examine la liquidation"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "monde",
+   "t": "Les États-Unis ont bombardé une installation militaire dans le port de La Havane",
+   "n": "32 bombes selon Trump, 1 blessé selon La Havane (28 déc.)",
+   "x": "Dans la nuit de dimanche à lundi 28 décembre, l’aviation américaine a frappé une installation militaire et un chantier naval dans le port de La Havane. Donald Trump parle d’une « frappe de précision » de 32 bombes contre un programme de drones et de missiles qui menaçait directement les États-Unis. Le Pentagone dit avoir engagé des F-35.\nLe président cubain Miguel Díaz-Canel fait état d’un blessé et de dégâts sur un site de l’armée. Il nie que Cuba détienne des armes offensives. La Havane a rompu ses relations diplomatiques avec Washington et demandé une réunion d’urgence du Conseil de sécurité de l’ONU.\nLa frappe arrive après un an de pression : capture du président vénézuélien Nicolás Maduro, allié et fournisseur de pétrole de l’île, en janvier, puis blocus des livraisons de carburant. Russie, Chine, Mexique et France ont condamné l’attaque ; la Colombie l’a soutenue.",
+   "r": "Le 28 décembre 2026, les États-Unis ont frappé le port de La Havane au nom d’une menace de drones que Cuba nie ; l’île a rompu ses relations diplomatiques avec Washington.",
+   "m": "La Havane est à environ 145 km de la Floride : moins que Paris-Lille à vol d’oiseau.",
+   "p": "L’existence du programme de drones repose sur les seules déclarations et images américaines. Washington parle d’une opération préventive et terminée, sauf riposte. Des élus des deux partis demandent pourquoi le Congrès n’a pas été consulté. On ne sait pas si la frappe restera isolée ni quel est le but : désarmer ou faire tomber le régime.",
+   "q": "Quelle justification Washington donne-t-il à la frappe sur La Havane, et que répond Cuba ?",
+   "a": "Washington dit avoir détruit un programme de drones et de missiles menaçant son territoire. Cuba nie détenir des armes offensives et dénonce une violation du droit international.",
+   "u": "https://www.koreatimes.co.kr/world/20261229/what-we-know-so-far-about-us-strikes-on-cuba",
+   "s": "Reuters, repris par The Korea Times, 28 décembre 2026",
+   "l": [
+    [
+     "Le Grand Continent",
+     "https://legrandcontinent.eu/fr/2026/12/28/les-etats-unis-de-donald-trump-viennent-dattaquer-cuba/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    ],
+    [
+     "Ouest-France, direct",
+     "https://www.ouest-france.fr/monde/cuba/direct-cuba-l-attaque-des-etats-unis-viole-le-droit-international-denonce-la-havane-4f47cd63-bd03-408e-85f4-d30fe2173a68"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Cuba et États-Unis : un an d’escalade",
+    "data": [
+     [
+      "3 janv. 2026",
+      "Capture de Maduro, fin du pétrole vénézuélien"
+     ],
+     [
+      "Fin janv.",
+      "Décret américain contre les pays livrant du pétrole à Cuba"
+     ],
+     [
+      "14 mai",
+      "Cuba annonce ne plus avoir ni pétrole ni diesel"
+     ],
+     [
+      "11 déc.",
+      "La presse révèle un ultimatum aux dirigeants cubains"
+     ],
+     [
+      "28 déc.",
+      "Frappe américaine sur le port de La Havane"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Tech",
+   "h": "data",
+   "t": "Mistral AI confirme une intrusion dans les espaces de travail de son assistant Vibe",
+   "n": "Environ 50 jours entre l’intrusion et l’alerte aux clients",
+   "x": "Le français Mistral AI a reconnu une intrusion dans Vibe, son assistant qui exécute des tâches de code et de bureautique. Un inconnu a accédé à un nombre limité de « sandboxes », des espaces de travail temporaires dans le cloud, créés les 3 et 4 novembre. Les clients touchés ont été prévenus par courriel le 24 décembre.\nSelon la tâche, un tel espace peut contenir du code tiré de dépôts GitHub, des fichiers déposés et l’historique des sessions. Mistral dit avoir contenu l’accès en quelques heures, révoqué les identifiants volés et supprimé les espaces touchés. Mais l’entreprise écrit ne pas pouvoir confirmer ce qui s’y trouvait ni ce qui a été copié.\nElle demande donc aux clients concernés de remplacer les clés et mots de passe qui ont pu y transiter. C’est le risque des assistants qui agissent : ils reçoivent de vrais accès au code.",
+   "r": "Un intrus a accédé début novembre à des espaces de travail de Vibe, l’assistant de Mistral ; faute de savoir ce qui a été copié, les clients touchés doivent changer leurs clés.",
+   "m": "Un artisan à qui tu confies ton trousseau : si son atelier est visité, tu changes toutes les serrures sans attendre de savoir ce qui a été pris.",
+   "p": "On ignore comment l’intrus est entré, combien de clients sont touchés et pourquoi l’alerte est partie environ cinquante jours après les faits. Lundi, aucun avis public n’était en ligne sur le site de Mistral. Rien n’indique à ce stade qu’une clé volée ait servi, mais ce constat ne prouve pas qu’aucune donnée n’a été lue.",
+   "q": "Pourquoi Mistral demande-t-il aux clients touchés de remplacer leurs clés et mots de passe ?",
+   "a": "Parce que l’entreprise ne peut pas établir ce que contenaient les espaces visités ni ce qui a été copié : dans le doute, tout secret qui a pu y passer est considéré comme compromis.",
+   "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "s": "The Hacker News, 28 décembre 2026",
+   "l": [
+    [
+     "L’Informatique",
+     "https://www.linformatique.org/mistral-ai-incident-securite-novembre-plateforme/"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Intrusion chez Mistral : les dates connues",
+    "data": [
+     [
+      "3-4 nov.",
+      "Création des espaces de travail visités par l’intrus"
+     ],
+     [
+      "24 déc.",
+      "Courriel d’alerte aux clients touchés"
+     ],
+     [
+      "27 déc.",
+      "Mistral confirme l’incident à l’AFP"
+     ],
+     [
+      "28 déc.",
+      "Toujours pas d’avis public sur son site"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Notion du jour",
+   "h": "histoire",
+   "t": "La doctrine Monroe : l’Amérique aux Américains, puis le droit d’y intervenir",
+   "n": "2 décembre 1823 : message de Monroe au Congrès",
+   "x": "La doctrine Monroe est un principe de politique étrangère énoncé par le président américain James Monroe le 2 décembre 1823, devant le Congrès. Elle tient en trois idées : le continent américain n’est plus ouvert à la colonisation européenne ; les États-Unis ne se mêlent ni des colonies existantes ni des guerres d’Europe ; toute tentative européenne de soumettre un État américain devenu indépendant sera tenue pour un acte hostile.\nAu départ, le texte est défensif. Tout change en décembre 1904. Theodore Roosevelt y ajoute un « corollaire » : les États-Unis peuvent intervenir eux-mêmes, en dernier recours, chez un voisin incapable de payer ses dettes. Le pays se donne un rôle de police régionale.\nExemple : au nom de cette logique, des troupes américaines sont envoyées à Cuba, au Nicaragua, en Haïti et en République dominicaine au début du XXe siècle.",
+   "r": "La doctrine Monroe (1823) interdit l’Amérique aux puissances européennes ; le corollaire Roosevelt (1904) y ajoute le droit des États-Unis d’intervenir chez leurs voisins.",
+   "m": "Un panneau « propriété privée, défense d’entrer » planté en 1823 ; en 1904, celui qui l’a posé s’autorise à entrer chez les voisins.",
+   "p": "Ce n’est ni une loi ni un traité : une déclaration unilatérale, que chaque président interprète. Vue de Washington, elle protège le continent ; vue d’Amérique latine, elle a souvent servi à justifier des ingérences. Connaître cette histoire aide à lire l’actualité, sans suffire à expliquer une décision prise en 2026.",
+   "q": "Que change le corollaire Roosevelt de 1904 à la doctrine Monroe de 1823 ?",
+   "a": "La doctrine de 1823 était défensive : tenir les Européens à l’écart du continent. Le corollaire donne aux États-Unis un rôle de police régionale, avec le droit d’intervenir chez leurs voisins.",
+   "u": "https://www.archives.gov/milestone-documents/monroe-doctrine",
+   "s": "Archives nationales des États-Unis, Monroe Doctrine",
+   "l": [
+    [
+     "Office of the Historian",
+     "https://history.state.gov/milestones/1899-1913/roosevelt-and-monroe-doctrine"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "La doctrine Monroe, de la défense à l’intervention",
+    "data": [
+     [
+      "1823",
+      "Monroe : plus de colonisation européenne en Amérique"
+     ],
+     [
+      "1865",
+      "Soutien à Juárez contre Maximilien, installé par la France"
+     ],
+     [
+      "1904",
+      "Corollaire Roosevelt : un pouvoir de police régionale"
+     ],
+     [
+      "1962",
+      "Crise des missiles : quarantaine navale de Cuba"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Le saviez-vous",
+   "h": "sciences",
+   "t": "29 décembre 1959 : Feynman promet 1 000 dollars pour un moteur de 0,4 mm",
+   "n": "Moteur de 250 microgrammes, 13 pièces (1960)",
+   "x": "Le 29 décembre 1959, au Caltech, le physicien Richard Feynman donne une conférence au titre resté célèbre : il y a « plein de place en bas ». Il y imagine qu’on puisse manipuler la matière atome par atome, faire tenir une encyclopédie sur une tête d’épingle et fabriquer des machines minuscules.\nPour lancer le mouvement, il offre deux prix de 1 000 dollars. Le premier pour un moteur électrique tenant dans un cube de 1/64 de pouce de côté, soit environ 0,4 mm. Le second pour une page de livre réduite 25 000 fois, lisible au microscope électronique.\nLe premier prix tombe dès 1960 : l’ingénieur William McLellan construit le moteur avec des outils classiques, sans rien inventer. Le second attend 1985 : Thomas Newman, étudiant à Stanford, grave à cette échelle le début d’un roman de Dickens. Le mot « nanotechnologie », lui, n’apparaît qu’en 1974.",
+   "r": "En 1959, Feynman a offert deux prix de 1 000 dollars pour miniaturiser un moteur et un texte : le premier a été gagné en un an, le second en vingt-six ans.",
+   "m": "Un moteur de la taille d’un grain de sel, et une page de roman plus petite qu’un point sur un i.",
+   "p": "Les historiens nuancent la légende : la conférence a été citée moins de dix fois avant 1980, et la nanotechnologie s’est surtout développée par d’autres chemins. Un texte peut devenir fondateur après coup, une fois le domaine installé. Qui raconte l’histoire, et depuis quand ?",
+   "q": "Quels étaient les deux défis lancés par Feynman en 1959, et quand ont-ils été relevés ?",
+   "a": "Un moteur tenant dans un cube d’environ 0,4 mm de côté, construit en 1960 par William McLellan, et une page réduite 25 000 fois, réalisée en 1985 par Thomas Newman.",
+   "u": "https://www.livescience.com/physics-mathematics/particle-physics/science-history-richard-feynman-gives-a-fun-little-lecture-and-dreams-up-an-entirely-new-field-of-physics-dec-29-1959",
+   "s": "Live Science, Science history, 29 décembre 1959",
+   "l": [
+    [
+     "Wikipédia (en)",
+     "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Les deux paris de Feynman",
+    "data": [
+     [
+      "1959",
+      "Conférence au Caltech, deux prix de 1 000 dollars"
+     ],
+     [
+      "1960",
+      "McLellan construit le moteur miniature"
+     ],
+     [
+      "1974",
+      "Taniguchi forge le mot « nanotechnologie »"
+     ],
+     [
+      "1985",
+      "Newman réduit une page 25 000 fois"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "esprit",
+   "w": "actu",
+   "g": "Esprit critique",
+   "h": "esprit",
+   "t": "L’absence de preuve n’est pas la preuve de l’absence",
+   "n": "100 patients inclus pour 1 800 nécessaires (BMJ, 1995)",
+   "x": "« Nous n’avons rien trouvé » ne veut pas dire « il n’y a rien ». Tout dépend d’une question : si la chose existait, le test avait-il une bonne chance de la voir ?\nEn 1995, les statisticiens Douglas Altman et Martin Bland en ont fait une note célèbre dans le BMJ. Ils citent un essai comparant deux traitements sur 100 patients, alors qu’il en aurait fallu environ 1 800. L’essai n’avait que 5 % de chances de détecter la différence recherchée. Il ne trouve rien, et ses auteurs concluent à tort que les traitements se valent.\nL’actualité en donne un autre cas. Après l’intrusion chez Mistral AI, un client peut ne voir aucune activité suspecte dans son journal GitHub. Or, selon The Hacker News, GitHub ne garde les traces de clonage et d’envoi de code que sept jours, et la lecture d’une copie déjà clonée n’en laisse aucune. Un journal vide ne prouve donc pas que le code n’a pas été lu.",
+   "r": "Un résultat négatif ne vaut preuve d’absence que si le test avait de bonnes chances de détecter la chose ; sinon, il dit seulement qu’on n’a pas vu.",
+   "m": "Chercher ses clés sous le seul lampadaire allumé : ne rien trouver là ne dit rien du reste de la rue.",
+   "p": "La règle a son envers : quand le test est sensible et qu’on a bien cherché, ne rien trouver devient un vrai indice d’absence. Le bon réflexe n’est pas de douter de tout résultat négatif, mais de demander la puissance du test : taille de l’échantillon, durée de conservation des traces, intervalle de confiance.",
+   "q": "Quelle question poser devant un « on n’a rien trouvé » ?",
+   "a": "Si la chose existait, ce test avait-il une bonne chance de la détecter ? Un essai trop petit ou un journal effacé au bout de sept jours ne peuvent pas prouver une absence.",
+   "u": "https://www.acsu.buffalo.edu/~wdmccall/os512d/EvidAbs.html",
+   "s": "Altman et Bland, BMJ 1995;311:485",
+   "l": [
+    [
+     "Référence PubMed Central",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2550545"
+    ],
+    [
+     "The Hacker News",
+     "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    ]
+   ],
+   "v": {
+    "type": "part",
+    "title": "Essai cité par Altman et Bland : trop petit pour conclure",
+    "value": 100,
+    "total": 1800,
+    "label": "patients inclus sur les 1 800 nécessaires"
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Tests unitaires avec pytest : une fonction, des cas connus, une vérification automatique",
+   "x": "Un test unitaire est un petit programme qui appelle une fonction avec une entrée connue et vérifie la sortie attendue. Avec pytest, c’est une fonction dont le nom commence par test_ et qui contient un assert.\nExemple : dju(temperatures, base=18) calcule des degrés-jours de chauffage, en version simplifiée la somme des écarts positifs entre 18 °C et la température moyenne de chaque jour. Cas à tester : [10, 20, 18] donne 8 ; une semaine d’été donne 0 ; une liste vide donne 0. Le décorateur @pytest.mark.parametrize(\"temperatures, attendu\", [([10, 20, 18], 8), ([25, 30], 0), ([], 0)]) relance le même test pour chaque cas et nomme celui qui casse.\nPour des décimaux, on compare avec pytest.approx : en virgule flottante, 0.1 + 0.2 == 0.3 est faux, mais 0.1 + 0.2 == approx(0.3) est vrai. Quand tu modifies la fonction, les tests disent aussitôt si un résultat a changé.",
+   "r": "Un test unitaire fige un cas dont on connaît la réponse ; relancé à chaque modification, il signale tout de suite qu’un calcul a changé.",
+   "m": "Les cas tests d’un code de simulation thermique, en miniature : une entrée connue, une sortie attendue, rejoués à chaque version.",
+   "p": "Un test ne prouve que ce qu’il vérifie : des tests tous verts sur trois cas ne garantissent rien sur le quatrième. Les erreurs se logent aux bords : liste vide, valeur manquante, journée pile à 18 °C, changement d’heure. Mieux vaut peu de tests sur ces cas limites que beaucoup sur le cas moyen.",
+   "q": "À quoi sert @pytest.mark.parametrize ?",
+   "a": "À relancer le même test sur plusieurs jeux d’entrées et de sorties attendues. Chaque jeu compte comme un test, et pytest indique précisément lequel échoue.",
+   "u": "https://docs.pytest.org/parametrize.html",
+   "s": "Documentation pytest, How to parametrize",
+   "l": [
+    [
+     "pytest, référence approx",
+     "https://docs.pytest.org/en/6.2.x/reference.html"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Tester un calcul de degrés-jours avec pytest",
+    "data": [
+     "Écrire la fonction dju(temperatures, base=18)",
+     "Lister les cas : hiver, été, liste vide, jour à 18 °C",
+     "Écrire un test paramétré, une ligne par cas",
+     "Lancer pytest à chaque modification du code",
+     "Si un cas échoue, pytest affiche lequel et l’écart"
+    ]
+   }
+  }
+ ]
+}
