@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "politique",
+   "t": "Paracétamol : la molécule sera de nouveau fabriquée en France à partir de l’été 2027",
+   "n": "Objectif : 80 % des boîtes d’ici 2028",
+   "x": "Le gouvernement a annoncé lundi 28 décembre un accord entre trois industriels. Seqens produira le principe actif du paracétamol dans son usine de Roussillon, en Isère. Opella (Doliprane) et UPSA (Dafalgan, Efferalgan) s’engagent à le lui acheter pendant cinq ans. Les premiers lots sont attendus à l’été 2027.\nCes médicaments sont déjà mis en comprimés en France. Ce qui manquait, c’est la molécule elle-même : Roussillon a cessé d’en produire en 2008 et elle vient surtout de Chine et d’Inde, où elle coûte moins cher. Les pénuries de l’hiver 2022-2023 ont montré cette dépendance.\nPour combler l’écart de coût, l’État apporte 42 millions d’euros et relève de 6 centimes le prix payé aux laboratoires par boîte, sans hausse pour le patient selon le gouvernement. La France en consomme plus de 430 millions de boîtes par an.",
+   "r": "Le paracétamol était déjà conditionné en France ; à partir de l’été 2027, sa molécule doit aussi y être produite, à Roussillon, contre 6 centimes de plus par boîte.",
+   "m": "Un gâteau cuit en France avec une farine venue d’Asie : on relocalise maintenant le moulin, pas la pâtisserie.",
+   "p": "L’objectif de 80 % et le prix stable sont des engagements, pas des résultats. Le coût pour l’Assurance maladie n’est pas chiffré : 6 centimes sur 430 millions de boîtes feraient au plus 26 millions d’euros par an (calcul indicatif). Les livraisons dépendent encore de validations par les clients et les autorités.",
+   "q": "Qu’est-ce qui sera relocalisé en France pour le paracétamol, et qu’est-ce qui y était déjà fait ?",
+   "a": "Le principe actif, c’est-à-dire la molécule, produit à Roussillon dès l’été 2027. La fabrication des comprimés et des boîtes se faisait déjà en France.",
+   "u": "https://pharmactu.fr/articles/paracetamol-principe-actif-francais-roussillon-ete-2027-accord-upsa-opella",
+   "s": "Pharmactu, 29 décembre 2026",
+   "l": [
+    [
+     "Revue économique de France",
+     "https://refrance.fr/paracetamol-letat-revalorise-de-6-centimes-la-boite-pour-relancer-a-roussillon-la-fabrication-du-principe-actif/"
+    ],
+    [
+     "RiskAssur",
+     "https://www.riskassur-hebdo.com/actu01/actu_auto.php?adr=2912260750"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Paracétamol : de l’arrêt à la relance de Roussillon",
+    "data": [
+     [
+      "2008",
+      "Roussillon cesse de produire le principe actif"
+     ],
+     [
+      "Hiver 2022-2023",
+      "Pénuries de paracétamol en France"
+     ],
+     [
+      "28 déc. 2026",
+      "Accord Seqens, Opella et UPSA annoncé"
+     ],
+     [
+      "Été 2027",
+      "Premiers lots attendus, boîte revalorisée de 6 centimes"
+     ],
+     [
+      "2028",
+      "Objectif : 80 % des boîtes avec la molécule française"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "monde",
+   "t": "Détroit d’Ormuz : quatre pétroliers touchés en trois jours, le baril autour de 91 dollars",
+   "n": "Brent février : environ 91 $ le 29 décembre 2026",
+   "x": "Les attaques de navires se poursuivent à l’entrée du golfe Persique. L’agence britannique UKMTO, qui suit la sécurité maritime, a signalé un pétrolier touché le 27 décembre, deux le 28 au large d’Oman, dont un blessé et un incendie maîtrisé, puis un autre le 29. Elle ne désigne aucun responsable. Lundi, l’armée américaine a dit avoir détruit un drone naval iranien soupçonné de poser des mines.\nLes États-Unis et l’Iran sont en conflit depuis 2026. Washington bloque les ports iraniens ; Téhéran restreint le passage du détroit et refuse de négocier tant que le blocus et les sanctions ne sont pas levés.\nLe pétrole réagit : le Brent a clôturé à 90,15 dollars lundi et s’échangeait autour de 91 dollars mardi. Il a pris près de 50 % en 2026. Les réserves stratégiques américaines, à 255,7 millions de barils, sont au plus bas depuis 1982.",
+   "r": "Fin décembre 2026, des pétroliers sont touchés presque chaque jour près d’Ormuz et le Brent tient autour de 90 dollars, près de 50 % de plus qu’en début d’année.",
+   "m": "Un couloir d’immeuble par où passe tout le monde : il suffit d’y laisser traîner quelques obstacles pour que chacun hésite.",
+   "p": "Personne n’a revendiqué ces tirs et l’UKMTO ne les attribue pas. Donald Trump dit que les États-Unis ne se battent pas en ce moment avec l’Iran, ce qui limite la hausse. Attention aux cours : le contrat de février expire cette semaine et celui de mars cote environ 2 dollars de moins, sans que le marché ait baissé.",
+   "q": "Pourquoi quelques navires touchés près d’Oman font-ils monter le prix mondial du pétrole ?",
+   "a": "Parce qu’ils sortent du détroit d’Ormuz, passage obligé du pétrole du Golfe. Le risque sur ce couloir fait craindre un manque d’offre, alors que les réserves américaines sont au plus bas depuis 1982.",
+   "u": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+   "s": "Gulf News, 30 décembre 2026",
+   "l": [
+    [
+     "EnergyNow",
+     "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/"
+    ],
+    [
+     "The Company Chronicle",
+     "https://thecompanychronicle.com/story/oil-brent-steady-hormuz-tanker-strikes-december-29-2026"
+    ],
+    [
+     "Eastern Herald",
+     "https://easternherald.com/market/oil-prices-today-december-29-2026"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Ormuz : quatre jours d’incidents signalés",
+    "data": [
+     [
+      "27 déc.",
+      "Un pétrolier touché, équipage sauf"
+     ],
+     [
+      "28 déc.",
+      "Deux pétroliers touchés au large d’Oman, un marin blessé"
+     ],
+     [
+      "28 déc.",
+      "Washington dit avoir détruit un drone naval iranien"
+     ],
+     [
+      "29 déc.",
+      "Nouveau pétrolier touché ; Brent autour de 91 dollars"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Science",
+   "h": "sciences",
+   "t": "Traînées d’avion : un modèle ouvert prédit où elles se forment avec la seule météo",
+   "n": "Score F1 de 0,801 ; étude publiée le 16 déc. 2026",
+   "x": "Des chercheurs des universités d’Exeter et de Birmingham et du Met Office britannique ont publié le 16 décembre un outil qui estime la probabilité qu’un avion laisse une traînée de condensation. Il n’utilise que deux grandeurs : la pression, donc l’altitude, et l’humidité de l’air par rapport à la glace. Il a été calé sur plus de 50 000 traînées repérées à la main sur des images satellite des États-Unis.\nPourquoi s’y intéresser ? Les traînées qui durent se transforment en nuages fins qui retiennent la chaleur. Selon les estimations reprises par l’étude, elles pèsent environ 57 % de l’effet réchauffant de l’aviation, davantage que son CO2.\nOr seule une minorité de vols en produit. Si l’on sait prévoir où l’air est assez humide et froid, on peut faire voler ces avions un peu plus haut ou plus bas. Encore faut-il une prévision fiable et simple : c’est ce que vise ce modèle.",
+   "r": "Les traînées de condensation pèsent plus de la moitié de l’effet réchauffant de l’aviation ; prévoir où elles se forment permettrait de les éviter en changeant un peu d’altitude.",
+   "m": "La buée qui sort de la bouche en hiver : elle n’apparaît que si l’air est assez froid et humide. Même logique à 10 km d’altitude.",
+   "p": "Le modèle prédit la formation d’une traînée, pas sa durée ni son effet sur le climat. Il est calé sur les États-Unis et doit être réentraîné ailleurs. Aucune compagnie ne l’utilise. Dévier un vol consomme aussi un peu plus de carburant : le gain net reste à démontrer en conditions réelles.",
+   "q": "Pourquoi cherche-t-on à prédire où se forment les traînées de condensation des avions ?",
+   "a": "Parce qu’elles représentent environ 57 % de l’effet réchauffant de l’aviation et que seule une minorité de vols en produit : un léger changement d’altitude suffirait à en éviter.",
+   "u": "https://acp.copernicus.org/articles/26/17931/2026/",
+   "s": "Atmospheric Chemistry and Physics, 16 déc. 2026",
+   "l": [
+    [
+     "Karmactive",
+     "https://www.karmactive.com/aviation-contrail-predictor-model-exeter-humidity-study/"
+    ],
+    [
+     "Université de Cambridge",
+     "https://www.eng.cam.ac.uk/news/changing-flight-paths-could-slash-aviation-s-climate-impact-study-suggests"
+    ]
+   ],
+   "v": {
+    "type": "part",
+    "title": "Part des traînées dans l’effet réchauffant de l’aviation (2018)",
+    "value": 57.4,
+    "total": 100.9,
+    "label": "57,4 sur 100,9 mW/m² : traînées et cirrus induits"
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Notion du jour",
+   "h": "energie",
+   "t": "Point de passage obligé : quand la géographie tient le commerce du pétrole",
+   "n": "Ormuz : 20,9 millions de barils par jour (1er sem. 2025)",
+   "x": "En géographie, un point de passage obligé, ou goulet d’étranglement, est un chenal étroit sur une grande route maritime. Les navires n’ont pas d’autre chemin court. Celui qui le contrôle, ou qui le menace, pèse sur des échanges qui le dépassent largement.\nExemple : le détroit d’Ormuz, entre l’Iran et Oman. Au premier semestre 2025, il y passait 20,9 millions de barils de pétrole par jour, selon l’agence américaine de l’énergie. C’est environ 20 % de la consommation mondiale et un quart du pétrole transporté par mer. Le détroit de Malacca, entre l’océan Indien et le Pacifique, en voit passer encore plus : 23,2 millions.\nTout dépend des détours possibles. Autour de Suez, on peut contourner l’Afrique, au prix de jours de mer. Autour d’Ormuz, deux oléoducs saoudien et émirien offrent environ 4,7 millions de barils par jour : moins d’un quart du flux.",
+   "r": "Un goulet d’étranglement maritime compte moins par sa largeur que par l’absence de détour : Ormuz voit passer 20 % du pétrole mondial et se contourne mal.",
+   "m": "Le sablier : peu importe la taille des deux ampoules, c’est le col qui fixe le débit.",
+   "p": "Ces chiffres datent de 2025, avant la guerre : ils disent l’enjeu, pas le trafic d’aujourd’hui. Les volumes ne disent pas non plus qui dépend le plus du passage. Et un détroit est rarement fermé pour de bon : le risque, l’assurance et les détours suffisent à renchérir le pétrole.",
+   "q": "Qu’est-ce qui rend un goulet d’étranglement maritime vraiment critique ?",
+   "a": "Le volume qui y passe et surtout le manque de détour. À Ormuz, environ 20 % du pétrole mondial transite, et les oléoducs de contournement n’en couvrent même pas un quart.",
+   "u": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+   "s": "EIA, World Oil Transit Chokepoints, mars 2026",
+   "v": {
+    "type": "bar",
+    "title": "Pétrole passant par les grands détroits, 1er semestre 2025",
+    "unit": "millions de barils par jour",
+    "data": [
+     [
+      "Malacca",
+      23.2
+     ],
+     [
+      "Ormuz",
+      20.9
+     ],
+     [
+      "Suez et Sumed",
+      4.9
+     ],
+     [
+      "Détroits danois",
+      4.9
+     ],
+     [
+      "Bab el-Mandeb",
+      4.2
+     ],
+     [
+      "Détroits turcs",
+      3.7
+     ]
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Le saviez-vous",
+   "h": "corps",
+   "t": "Le paracétamol a été synthétisé en 1878, puis délaissé pendant près de 60 ans",
+   "n": "1878 : synthèse ; 1955 : autorisation aux États-Unis",
+   "x": "Le médicament le plus vendu en France a failli ne jamais servir. Le chimiste américain Harmon Northrop Morse le synthétise en 1878, sans le commercialiser. En 1893, le médecin allemand Joseph von Mering le compare à un cousin chimique, la phénacétine, vendue par Bayer depuis 1887. Il conclut, à tort, que le paracétamol est plus dangereux pour les reins. La molécule est mise de côté.\nLa phénacétine règne alors pendant des décennies. À la fin des années 1940, les Américains Bernard Brodie et Julius Axelrod montrent que, dans le corps, elle se transforme justement en paracétamol : c’est lui qui calme la douleur. Les autorités américaines l’autorisent en 1955.\nIronie de l’histoire : c’est la phénacétine qui s’est révélée toxique pour les reins. Elle a été retirée du marché.",
+   "r": "Synthétisé en 1878, le paracétamol a été écarté sur une conclusion erronée de 1893, puis réhabilité vers 1949 et autorisé aux États-Unis en 1955.",
+   "m": "Le remplaçant laissé sur le banc pendant 60 ans, alors que c’est lui qui marquait les buts du titulaire.",
+   "p": "Une seule étude comparative a suffi à écarter la molécule pendant deux générations : personne n’a refait l’essai. Un verdict jamais revérifié peut durer longtemps, dans un sens comme dans l’autre.",
+   "q": "Pourquoi le paracétamol, synthétisé en 1878, n’a-t-il été utilisé largement qu’à partir des années 1950 ?",
+   "a": "En 1893, von Mering l’a jugé à tort plus toxique pour les reins que la phénacétine. Brodie et Axelrod l’ont réhabilité à la fin des années 1940.",
+   "u": "https://www.inspq.qc.ca/toxicologie-clinique/historique-de-l-acetaminophene",
+   "s": "INSPQ (Québec), Historique de l’acétaminophène, 2011",
+   "v": {
+    "type": "time",
+    "title": "Paracétamol : 77 ans entre le laboratoire et la pharmacie",
+    "data": [
+     [
+      "1878",
+      "Morse synthétise la molécule"
+     ],
+     [
+      "1887",
+      "Bayer commercialise la phénacétine"
+     ],
+     [
+      "1893",
+      "Von Mering juge à tort le paracétamol plus toxique"
+     ],
+     [
+      "Vers 1949",
+      "Brodie et Axelrod le réhabilitent"
+     ],
+     [
+      "1955",
+      "Autorisation aux États-Unis"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "esprit",
+   "w": "actu",
+   "g": "Esprit critique",
+   "h": "esprit",
+   "t": "Précision et rappel : un détecteur a deux façons de se tromper",
+   "n": "Précision 0,831 ; rappel 0,774 (étude du 16 déc. 2026)",
+   "x": "« Fiable à 80 % » ne veut rien dire tant qu’on ne sait pas de quoi on parle. Un détecteur peut se tromper de deux façons : sonner pour rien (fausse alerte) ou se taire à tort (cas manqué). Deux mesures les séparent.\nLa précision répond à : quand il sonne, a-t-il raison ? Le rappel répond à : parmi les vrais cas, combien en attrape-t-il ? L’étude sur les traînées d’avion publiée le 16 décembre donne les deux. Précision 0,831 : sur 100 traînées annoncées, 83 existent. Rappel 0,774 : sur 100 traînées réelles, 77 étaient annoncées, 23 ont échappé au modèle. Le score F1, 0,801, est une moyenne des deux qui pénalise le plus faible.\nOn peut toujours gonfler l’un en sacrifiant l’autre. Un détecteur qui sonne tout le temps a un rappel parfait et une précision nulle. Devant un test, une alarme ou une IA, demande donc les deux chiffres, et lequel des deux types d’erreur coûte le plus cher.",
+   "r": "Un détecteur se juge sur deux chiffres : la précision (quand il alerte, a-t-il raison ?) et le rappel (combien de vrais cas attrape-t-il ?).",
+   "m": "Le filet de pêche : mailles larges, il ne prend que du poisson mais en laisse filer ; mailles fines, il prend tout, algues comprises.",
+   "p": "Ces scores dépendent du seuil choisi et des données de test : ils ne se transposent pas tels quels à une autre région ou une autre saison. Le bon compromis dépend du coût des erreurs : pour un dépistage, manquer un cas est grave ; pour un filtre antispam, c’est la fausse alerte qui gêne.",
+   "q": "Quelle différence entre la précision et le rappel d’un détecteur ?",
+   "a": "La précision est la part des alertes qui sont justes. Le rappel est la part des vrais cas qui ont été détectés. On peut améliorer l’un en dégradant l’autre.",
+   "u": "https://acp.copernicus.org/articles/26/17931/2026/",
+   "s": "Williams et al., ACP, 16 décembre 2026",
+   "l": [
+    [
+     "Karmactive",
+     "https://www.karmactive.com/aviation-contrail-predictor-model-exeter-humidity-study/"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "Deux questions à poser à tout détecteur",
+    "a": {
+     "t": "Précision : 0,831",
+     "l": [
+      "Quand il alerte, a-t-il raison ?",
+      "Sur 100 traînées annoncées, 83 existent",
+      "L’erreur comptée : la fausse alerte",
+      "Parfaite si l’on n’alerte que dans les cas sûrs"
+     ]
+    },
+    "b": {
+     "t": "Rappel : 0,774",
+     "l": [
+      "Combien de vrais cas attrape-t-il ?",
+      "Sur 100 traînées réelles, 77 annoncées",
+      "L’erreur comptée : le cas manqué",
+      "Parfait si l’on alerte tout le temps"
+     ]
+    }
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Intégration continue : faire tourner les tests à chaque envoi de code",
+   "x": "L’intégration continue, ou CI, consiste à envoyer souvent son code dans un dépôt partagé, où chaque envoi est construit et testé automatiquement. Une machine lance les tests à ta place, à chaque fois.\nL’erreur se voit tôt, et il y a peu de code à relire pour la trouver. Avec GitHub Actions, un fichier décrit le déroulé. Un événement, par exemple un envoi de code, le déclenche. Une machine virtuelle récupère le dépôt, installe les dépendances et lance les tests. Le résultat s’affiche sur la demande de fusion : vert, on peut relire et fusionner ; rouge, une modification a cassé quelque chose.\nExemple : un dépôt qui convertit des relevés de compteurs au pas de 10 minutes en consommations horaires. Un collègue modifie la gestion du changement d’heure. La CI relance le test de la journée de 23 heures, fin mars : il échoue avant la fusion, pas dans le bilan annuel.",
+   "r": "L’intégration continue lance automatiquement les tests à chaque envoi de code, pour qu’une erreur soit repérée tout de suite et près de sa cause.",
+   "m": "Le contrôle technique fait à chaque sortie du garage plutôt qu’une fois tous les deux ans.",
+   "p": "La CI ne vaut que ce que valent les tests : une suite vide passe toujours au vert. Elle ne vérifie pas que le calcul est physiquement juste, seulement qu’il se comporte comme prévu sur les cas écrits. Et des tests trop lents finissent par être contournés : mieux vaut une suite courte, lancée à chaque fois.",
+   "q": "Que fait l’intégration continue, et qu’est-ce qu’elle ne garantit pas ?",
+   "a": "Elle construit et teste automatiquement le code à chaque envoi, ce qui repère tôt les régressions. Elle ne garantit rien sur ce que les tests ne couvrent pas.",
+   "u": "https://docs.github.com/fr/enterprise-cloud@latest/actions/get-started/continuous-integration",
+   "s": "Documentation GitHub, Intégration continue",
+   "v": {
+    "type": "steps",
+    "title": "Ce qui se passe à chaque envoi de code",
+    "data": [
+     "Un envoi de code déclenche le workflow",
+     "Une machine virtuelle récupère le dépôt",
+     "Elle installe les dépendances et lance les tests",
+     "Le résultat s’affiche sur la demande de fusion",
+     "Vert : on fusionne. Rouge : on corrige d’abord"
+    ]
+   }
+  }
+ ]
+}
