@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Parcours · Arbres et forêts · 1/5",
+   "h": "nature",
+   "pc": "arbres",
+   "pn": 1,
+   "pt": 5,
+   "t": "Comment un arbre fait monter l’eau à trente mètres sans pompe",
+   "r": "L’eau monte dans l’arbre parce que la transpiration des feuilles tire une colonne continue de sève sous tension : le soleil fournit l’énergie, l’arbre ne pompe rien.",
+   "n": "Sève du chêne : 5 à 50 m/h, sous −0,5 à −2 MPa (2009)",
+   "m": "Une paille de trente mètres que le soleil aspire par le haut : tant que le fil d’eau ne casse pas, tout monte.",
+   "p": "On sait mesurer quand un conduit se vide, beaucoup moins s’il peut se remplir à nouveau : la réparation de l’embolie reste discutée, certaines observations s’étant révélées des artefacts de mesure. Or c’est elle qui décide si un arbre se remet d’une sécheresse.",
+   "q": "Pourquoi une pompe aspirante ne peut-elle pas expliquer la montée de la sève dans un arbre de trente mètres ?",
+   "a": "La pression atmosphérique ne soutient qu’une colonne d’eau de 10,4 m. La sève est tirée par la transpiration des feuilles : elle monte sous tension, en colonne continue tenue par la cohésion de l’eau.",
+   "u": "https://silva.nancy.hub.inrae.fr/Media/Files/francois-lebourgeois/enseignement/lebourgeois_foncthydrique_2009.pdf",
+   "s": "F. Lebourgeois, unité Silva (INRAE, Nancy), 2009",
+   "l": [
+    [
+     "Nature : la hauteur limite des arbres (2004)",
+     "https://www.nature.com/news/2004/040419/full/news040419-5.html"
+    ],
+    [
+     "Choat et al., Nature : forêts et sécheresse (2012)",
+     "https://www.nature.com/articles/nature11688"
+    ],
+    [
+     "Ressources naturelles Canada : l’eau dans l’arbre (2026)",
+     "https://ressources-naturelles.canada.ca/sites/admin/files/documents/2026-02/Water-in-their-veins_FR-Article_8-pages-flyers-web.pdf"
+    ],
+    [
+     "Universalis : la sève brute",
+     "https://www.universalis.fr/encyclopedie/seves/1-la-seve-brute/"
+    ],
+    [
+     "H. Cochard, Comptes Rendus Physique : la cavitation (2006)",
+     "https://comptes-rendus.academie-sciences.fr/physique/articles/10.1016/j.crhy.2006.10.012/"
+    ],
+    [
+     "H. Brown : histoire de la théorie (arXiv, 2014)",
+     "https://arxiv.org/pdf/1404.3066"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "Dans la peau d’un arbre",
+     "a": "Catherine Lenne",
+     "y": 2021,
+     "w": "Par une enseignante-chercheuse en biologie végétale : comment l’arbre grandit, se reproduit, perçoit et s’adapte.",
+     "u": "https://www.inrae.fr/actualites/peau-dun-arbre"
+    }
+   ],
+   "v": {
+    "type": "steps",
+    "title": "De la feuille à la racine : la sève est tirée, pas poussée",
+    "data": [
+     "Le soleil évapore l’eau des feuilles par les stomates",
+     "Chaque molécule qui part tire sur sa voisine",
+     "La traction se transmet le long du fil d’eau du bois",
+     "La sève brute monte sous tension dans le xylème",
+     "Les racines prélèvent l’eau du sol pour la remplacer"
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "Deux façons d’expliquer la montée de la sève",
+     "a": {
+      "t": "Pousser d’en bas (idée reçue)",
+      "l": [
+       "Les racines joueraient le rôle de pompe",
+       "Limite d’une aspiration ordinaire : 10,4 m",
+       "Poussée racinaire réelle, mais faible",
+       "Capillarité seule : environ 3 m"
+      ]
+     },
+     "b": {
+      "t": "Tirer d’en haut (cohésion-tension)",
+      "l": [
+       "L’évaporation dans les feuilles tire la colonne",
+       "L’eau tient par la cohésion de ses molécules",
+       "Chêne : −0,5 à −2 MPa dans les feuilles",
+       "Énergie fournie par le soleil, pas par l’arbre"
+      ]
+     }
+    },
+    {
+     "type": "bar",
+     "title": "Vitesse maximale de la sève selon le type de bois (Lebourgeois, 2009)",
+     "unit": "m/h",
+     "data": [
+      [
+       "Chêne (gros vaisseaux)",
+       50
+      ],
+      [
+       "Hêtre, charme, peuplier",
+       5
+      ],
+      [
+       "Pins, sapins, douglas",
+       2
+      ]
+     ]
+    }
+   ],
+   "x": "## L’idée en une phrase\nUn arbre ne pousse pas l’eau vers le haut : il la tire par ses feuilles, et c’est le soleil, en évaporant cette eau, qui fournit toute l’énergie du voyage.\n\n## Comment ça marche\nLe problème se pose dès qu’on lève la tête. Une pompe qui aspire l’eau par le haut d’un tuyau ne peut pas la faire monter de plus d’une dizaine de mètres : c’est la pression de l’atmosphère qui pousse l’eau dans le tuyau, et elle ne soutient qu’une colonne de 10,4 mètres. Or un hêtre adulte dépasse trente mètres, et les plus grands séquoias de Californie cent dix. Il faut donc un autre mécanisme que l’aspiration ordinaire.\nLa tuyauterie d’abord. L’eau puisée par les racines, chargée d’un peu de sels minéraux (environ un gramme par litre), s’appelle la sève brute. Elle circule dans le xylème, c’est-à-dire dans le bois lui-même, fait de cellules mortes et vides alignées bout à bout. Chez les feuillus, ce sont des vaisseaux, de véritables tubes ; chez les résineux, des trachéides, des cellules plus courtes et plus fines qui communiquent par leurs parois. Seuls les cernes extérieurs du tronc conduisent encore l’eau.\nLe moteur ensuite, et il est tout en haut. Pour capter le gaz carbonique de l’air, la feuille ouvre des pores minuscules, les stomates. Par ces pores, l’eau qui imbibe l’intérieur de la feuille s’évapore : c’est la transpiration. Chaque molécule qui s’échappe est remplacée par sa voisine, qui tire à son tour sur la suivante. Car les molécules d’eau s’attirent fortement entre elles, c’est la cohésion, et s’accrochent aux parois des conduits. De la feuille jusqu’à la racine, l’eau forme ainsi un fil continu que l’évaporation hale par le sommet, comme on remonte une corde.\n[schéma 1]\nLa conséquence est contre-intuitive : dans le tronc, la sève n’est pas sous pression, elle est sous tension, étirée comme un câble. Les physiciens parlent de pression négative. Un liquide qui résiste à la traction, l’idée surprend, mais elle est observée en laboratoire depuis le XVIIe siècle. Cette explication, dite de la cohésion-tension, a été formulée en 1894 par les Irlandais Henry Dixon et John Joly, et presque en même temps par l’Allemand Eugen Askenasy. Elle a encore été contestée dans les années 1990 et 2000, et reste le cadre admis par la quasi-totalité des spécialistes.\nCe fil d’eau a un point faible : il est dans un état instable. Qu’une bulle d’air y pénètre et la colonne se rompt, comme un élastique trop tendu. Le conduit, rempli de gaz, ne transporte plus rien : c’est l’embolie.\n\n## Les repères à connaître\n- 10,4 mètres : la hauteur d’eau que soutient la pression atmosphérique, donc la limite de toute pompe aspirante.\n- 1 bar tous les 10 mètres : ce qu’il faut pour vaincre le seul poids de la colonne. À trente mètres, cela fait 3 bars, avant même de compter les frottements dans des conduits souvent plus fins qu’un cheveu.\n- De −0,5 à −2 mégapascals (soit −5 à −20 bars) : la tension mesurée dans les feuilles d’un chêne, du jour sans manque d’eau à la sécheresse sévère, selon le cours de François Lebourgeois sur le fonctionnement hydrique des arbres (2009). Vingt bars, c’est dix fois la pression d’un pneu de voiture, mais en traction.\n- Vitesse de la sève, même source : 5 à 50 mètres par heure chez le chêne, dont les vaisseaux mesurent 0,15 à 0,4 millimètre ; 1 à 5 mètres par heure chez le hêtre ou le charme ; 0,5 à 2 mètres par heure chez les pins et les sapins, aux conduits dix fois plus étroits.\n[schéma 2]\n- 10 à 100 litres par jour : ce que transpire un hêtre en été en forêt de Hesse, en Moselle, selon qu’il est serré parmi 4 000 tiges à l’hectare ou dégagé parmi 400. À l’échelle de la forêt, environ 4 millimètres d’eau par jour, soit 40 mètres cubes par hectare.\n- Environ 95 % : la part de l’eau absorbée qui repart dans l’air par transpiration, d’après Ressources naturelles Canada (2026). L’arbre ne garde presque rien de ce qu’il boit.\n- 122 à 130 mètres : la hauteur maximale qu’un séquoia pourrait atteindre selon l’équipe de George Koch (Nature, 2004), qui a mesuré le plus haut de l’époque à 112,7 mètres.\n\n## Sur le terrain\nEn été, la fraîcheur que l’on ressent en entrant sous les arbres ne vient pas seulement de l’ombre. Évaporer de l’eau consomme de la chaleur, et une forêt en évapore des dizaines de mètres cubes par hectare chaque jour : le sous-bois est une climatisation qui fonctionne à l’énergie solaire.\nEn hiver, c’est l’inverse. Un feuillu sans feuilles ne transpire presque plus : le moteur est à l’arrêt et la sève brute ne circule pratiquement pas. Le gel est d’ailleurs, avec la sécheresse, l’autre cause d’embolie, car la glace chasse les gaz dissous qui forment des bulles au dégel. C’est aussi la saison où l’arbre nu se laisse le mieux lire, par sa silhouette, son écorce et ses bourgeons : ce sera l’objet de la prochaine leçon.\nLors d’une sécheresse, le sol retient l’eau plus fort et la tension monte dans le bois. L’arbre se protège en fermant ses stomates, au prix d’un arrêt de sa croissance puisqu’il ne capte plus de carbone. Si cela ne suffit pas, des conduits se vident d’eau les uns après les autres. Les feuilles qui roussissent en plein mois d’août, les branches sèches en haut d’un houppier sont souvent la trace visible de ces ruptures. Même sans manque d’eau, 10 à 20 % des conduits d’un arbre sont déjà hors service. Et la marge est mince : une synthèse publiée dans Nature en 2012 par Brendan Choat et ses collègues, portant sur 226 espèces de 81 sites du monde, montre que 70 % d’entre elles vivent à moins d’un mégapascal du seuil dangereux, en forêt humide comme en région sèche.\n\n## L’idée reçue\n« Les racines pompent l’eau et la poussent jusqu’en haut. » Les racines exercent bien une légère poussée, qui explique par exemple qu’une vigne taillée « pleure » au printemps, mais elle est très loin de suffire pour un grand arbre en feuilles. L’autre explication courante, la capillarité, cette montée spontanée de l’eau dans un tube fin, ne suffit pas non plus : dans un conduit d’un centième de millimètre, elle ne ferait monter l’eau que de trois mètres environ. La preuve que l’arbre ne « pompe » pas est que ses conduits sont des cellules mortes : la sève continue de monter dans un tronc empoisonné tant que les feuilles transpirent. L’arbre ne dépense aucune énergie pour boire. Il ouvre ou ferme le robinet, et le soleil fait le reste.\n\n## À observer cette semaine\n- Chercher une souche fraîche ou un tas de bûches en lisière. Sur la tranche d’un chêne ou d’un châtaignier, repérer l’anneau clair juste sous l’écorce : c’est l’aubier, la seule partie qui conduit l’eau. Le cœur plus sombre ne sert plus que de charpente.\n- Approcher l’œil d’un cerne de chêne ou de frêne : au début de chaque année de croissance, une rangée de petits trous est visible à l’œil nu. Ce sont les gros vaisseaux du printemps. Sur une bûche de pin ou de hêtre, rien de tel : les conduits sont trop fins.\n- Reculer, estimer la hauteur d’un grand arbre en le comparant à une personne debout à son pied, puis compter un bar par dizaine de mètres : c’est la traction minimale que sa sève supporte en plein été.\n\n## À dessiner\nEn quinze minutes, la tranche d’une bûche de chêne vue de près. Tracer d’abord le contour et l’écorce, puis les cernes en lignes fines, sans les compter tous. Marquer d’un ton plus clair la couronne d’aubier et d’un ton plus soutenu le cœur. Piquer ensuite, au crayon bien taillé, les points des gros vaisseaux au début de chaque cerne, et tirer quelques rayons du centre vers l’écorce. Le dessin oblige à voir ce que l’œil survole : un tronc est un faisceau de tuyaux.\n\n## À raconter\nPour savoir jusqu’où un arbre peut grandir, des chercheurs américains sont montés au sommet des plus hauts séquoias de Californie, des arbres d’environ deux mille ans. Ils y ont trouvé des feuilles petites et rabougries, qui vivent dans une sécheresse permanente alors que le pied de l’arbre baigne dans un sol humide : à cette hauteur, l’eau arrive à peine. Leur conclusion tient en un chiffre : aucun arbre ne devrait dépasser 122 à 130 mètres, la hauteur d’un immeuble de trente-cinq étages."
+  },
+  {
+   "c": "zoom",
+   "w": "fond",
+   "g": "Zoom métier",
+   "h": "batiment",
+   "t": "Flexibilité électrique des bâtiments : effacement, pilotage et marchés",
+   "r": "Décaler de quelques heures l’eau chaude, le chauffage et la recharge vaut des gigawatts ; l’inertie le permet, mais le gain par site est faible et le soutien public contesté.",
+   "n": "5 GW à placer vers 14 h dès fin 2027 (RTE, 2026)",
+   "m": "Un bâtiment est une bouillotte : on la chauffe quand l’électricité abonde, elle rend sa chaleur quand le réseau est tendu.",
+   "p": "On mesure mal ce qu’une flexibilité apporte vraiment : l’effacement se prouve par rapport à une consommation qui n’a pas eu lieu, donc à une courbe reconstituée. Et sa valeur dépend d’un système en surcapacité pour plusieurs années : nul ne sait ce que vaudra un kilowatt déplacé en 2030.",
+   "q": "Pourquoi dit-on qu’une flexibilité déplace l’énergie plus qu’elle ne l’économise ?",
+   "a": "Parce qu’après une baisse, le bâtiment rattrape : c’est le rebond. L’étude ADEME-CSTB de 2012-2013 mesure 8 à 12 % d’économie de chauffage un jour d’effacement, et zéro sur l’eau chaude.",
+   "u": "https://assets.rte-france.com/prod/public/2026-04/2026-04-17-barometre-flexibilite-consommation-principaux-enseignements.pdf",
+   "s": "RTE, baromètre des flexibilités, avril 2026",
+   "l": [
+    [
+     "CRE : questions-réponses sur les heures creuses (2025)",
+     "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250206_FAQ_HP-HC.pdf"
+    ],
+    [
+     "Techniques de l’ingénieur : la Cour des comptes et l’effacement (2026)",
+     "https://www.techniques-ingenieur.fr/actualite/articles/la-cour-des-comptes-critique-le-soutien-public-a-leffacement-163329/"
+    ],
+    [
+     "A4MT, RTE, Enedis : résultats CUBE Flex (juil. 2026)",
+     "https://assets.rte-france.com/prod/public/2026-07/2026-07-10-cp-cube-flex.pdf"
+    ],
+    [
+     "ADEME : avis sur l’effacement diffus (2014)",
+     "https://www.connaissancedesenergies.org/sites/connaissancedesenergies.org/files/pdf-pt-vue/ademe_effacement_diffus.pdf"
+    ],
+    [
+     "Ifri : la flexibilité des systèmes électriques (2025)",
+     "https://www.ifri.org/sites/default/files/2025-05/ifri_lassus_philibert_flexibilite_electrique_europe_2025.pdf"
+    ],
+    [
+     "AIE, annexe 67 : bâtiments flexibles (2019)",
+     "https://www.annex67.org/media/1920/summary-report-annex-67.pdf"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "podcast",
+     "t": "Épisode 11 (partie 2) - Comment utiliser plus efficacement le réseau électrique grâce à la flexibilité ?",
+     "a": "Fernand Grifnée, podcast Électrons Libres",
+     "y": 2026,
+     "w": "Le même sujet vu de Wallonie : tarifs incitatifs, recharge des véhicules, batteries et compteurs communicants.",
+     "u": "https://podcast.ausha.co/electrons-libres/episode-11-2"
+    }
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Flexibilités des bâtiments : mesuré en 2025 et visé en 2030 (RTE)",
+    "unit": "GW",
+    "data": [
+     [
+      "Eau chaude, évitée à 19 h (2025)",
+      3.3
+     ],
+     [
+      "Eau chaude, placée à 14 h (2025)",
+      1.5
+     ],
+     [
+      "Eau chaude, placée à 14 h (cible 2030)",
+      5
+     ],
+     [
+      "Véhicules, évitée à 19 h (2025)",
+      2
+     ],
+     [
+      "Véhicules, évitée à 19 h (cible 2030)",
+      3.5
+     ],
+     [
+      "Tertiaire, décalée à 8 h (2025)",
+      0.16
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "vs",
+     "title": "Deux façons de faire bouger la consommation",
+     "a": {
+      "t": "Implicite : le tarif décide",
+      "l": [
+       "Heures creuses, Tempo, prix dynamiques",
+       "Le client ou son automate déplace ses usages",
+       "14,5 millions de contrats à heures creuses",
+       "Gain : une facture plus basse"
+      ]
+     },
+     "b": {
+      "t": "Explicite : un agrégateur pilote",
+      "l": [
+       "Effacement vendu sur les marchés (NEBCO)",
+       "Pilotage à distance de milliers de sites",
+       "708 000 sites inscrits fin 2025",
+       "Gain : une rémunération, à prouver par la mesure"
+      ]
+     }
+    },
+    {
+     "type": "steps",
+     "title": "Rendre un immeuble de bureaux flexible",
+     "data": [
+      "Lire la courbe de charge et repérer la pointe",
+      "Inventorier les usages déplaçables et le confort",
+      "Vérifier la gestion technique du bâtiment",
+      "Optimiser le tarif, puis tester l’anticipation",
+      "Automatiser, mesurer le rebond, contractualiser"
+     ]
+    }
+   ],
+   "x": "## L’essentiel\nUn réseau électrique doit équilibrer à chaque instant ce qui est produit et ce qui est consommé. Longtemps, la production a suivi la demande. Avec l’essor du solaire, l’électricité devient abondante et bon marché en milieu de journée, rare et chère en début de soirée. L’idée de la flexibilité est de faire une partie du chemin dans l’autre sens : déplacer la consommation vers les heures où l’électricité est disponible. Le gestionnaire du réseau de transport, RTE, la définit comme la capacité à moduler, à la hausse ou à la baisse, ce que l’on injecte ou ce que l’on soutire.\nLes bâtiments sont le premier gisement. Les logements ont consommé 139 térawattheures (TWh) d’électricité en 2024 et les bâtiments tertiaires (bureaux, commerces, écoles, hôpitaux) 121 TWh, soit à eux deux plus de la moitié des quelque 450 TWh consommés en France. Et une bonne part de ces usages peut attendre quelques heures sans que personne s’en aperçoive : un ballon d’eau chaude, un chauffage dans un bâtiment qui garde sa chaleur, une voiture branchée toute la nuit.\nRTE distingue trois familles. Les flexibilités régulières suivent une programmation fixe, comme les heures creuses. Les flexibilités dynamiques s’ajustent aux prix du lendemain ou des heures à venir. L’effacement, enfin, consiste à réduire fortement sa consommation certains jours de pointe, contre rémunération. L’édition 2026 du baromètre des flexibilités, publiée en avril par RTE avec Enedis et les fédérations professionnelles, donne la mesure de l’enjeu : en 2025, l’électricité a coûté en moyenne 111 % de plus entre 18 h et 21 h qu’entre 10 h et 18 h (77 % en 2024), les prix de gros ont été négatifs pendant 513 heures (352 en 2024), et environ 3 TWh de production renouvelable ont été écrêtés, c’est-à-dire volontairement non produits faute de débouché.\n\n## Le cadre réglementaire et institutionnel\nLe premier outil est tarifaire, et il est ancien. Environ 14,5 millions de clients, soit 40 % des particuliers et petits professionnels, ont un contrat à heures pleines et heures creuses. La Commission de régulation de l’énergie (CRE), le régulateur du secteur, a décidé en 2025 d’en déplacer les horaires : la réforme, engagée le 1er novembre 2025 et étalée jusqu’à la fin de 2027, concerne 11 millions de clients. La règle reste de huit heures creuses par jour, dont au moins cinq la nuit ; en été, du 1er avril au 31 octobre, les clients concernés en auront au moins deux l’après-midi, entre 11 h et 17 h. Plus aucune heure creuse ne peut tomber entre 7 h et 11 h ni entre 17 h et 23 h. S’y ajoute l’option Tempo, avec ses jours rouges annoncés la veille : 1,2 million de foyers y réduisent leur consommation de 30 à 40 % ces jours-là, soit environ 400 mégawatts.\nLe deuxième outil est un accès direct aux marchés. Depuis 2014, un opérateur d’effacement, souvent appelé agrégateur, peut vendre sur le marché de gros l’électricité que ses clients renoncent à consommer, indépendamment de leur fournisseur. Ce mécanisme, nommé NEBEF, a été remplacé le 1er septembre 2025 par NEBCO (notification d’échange de blocs de consommation), approuvé par la CRE en juillet 2025. La nouveauté est de valoriser aussi les hausses, c’est-à-dire les consommations anticipées ou reportées, et pas seulement les baisses. Fin 2025, quelque 708 000 sites y étaient inscrits, dont plus de 600 000 logements.\nLe troisième outil rémunère la disponibilité plutôt que l’énergie. Le mécanisme de capacité paie les moyens, centrales ou effacements, qui s’engagent à être présents lors des pointes d’hiver. Il a été refondu : depuis le 1er novembre 2026, RTE en est l’acheteur unique. La première enchère, tenue le 6 juillet 2026, a retenu environ 82,4 gigawatts (GW) à un prix d’équilibre proche de 28 200 euros par mégawatt pour l’hiver 2026-2027, pour un coût total d’environ 1,67 milliard d’euros financé principalement par une taxe sur les fournisseurs. L’État a en outre soutenu les effacements par des appels d’offres annuels de 2018 à 2026, et la programmation pluriannuelle de l’énergie publiée en février 2026 maintient un objectif de 6,5 GW d’effacements en 2030.\nLe quatrième outil est une obligation d’équipement. Le décret dit BACS (de l’anglais building automation and control systems), pris en 2020 et complété en 2023, impose aux bâtiments tertiaires un système d’automatisation et de contrôle, la gestion technique du bâtiment : depuis le 8 avril 2025 pour les bâtiments existants dont le chauffage ou la climatisation dépasse 290 kilowatts, et au 1er janvier 2030 au-delà de 70 kilowatts. Le système doit suivre les consommations heure par heure et zone par zone, détecter les dérives et pouvoir dialoguer avec les autres équipements. Le retard est net : 32 000 bâtiments équipés en 2025, soit 16 % des bâtiments concernés, pour une cible de 100 000 en 2030 qui, au rythme actuel de 6 000 par an, ne serait atteinte qu’en 2040.\n\n## Comment ça marche\nTout repose sur une propriété physique : l’inertie. Un bâtiment chauffé est une réserve de chaleur, stockée dans ses murs, ses planchers et son air. Si l’on coupe le chauffage, la température ne chute pas, elle glisse, d’autant plus lentement que le bâtiment est lourd et isolé. Le programme de recherche international « Energy Flexible Buildings » (annexe 67 de l’Agence internationale de l’énergie, seize pays, 2014-2019) situe les constantes de temps des bâtiments entre quelques heures et plusieurs jours. Un ballon d’eau chaude est le même objet en plus simple : une cuve que l’on peut chauffer à 14 h plutôt qu’à 23 h sans que la douche du soir en soit changée.\nCe programme propose une définition utile au modélisateur : la flexibilité d’un bâtiment est sa capacité à ajuster sa demande et sa production selon le climat local, les besoins des occupants et ceux du réseau. Elle se décrit par la réponse à un signal, prix ou contenu en carbone, au moyen de quelques grandeurs : le délai avant que la puissance bouge, l’ampleur maximale de la variation, sa durée, l’énergie déplacée, et le rebond, c’est-à-dire la surconsommation au retour à la normale. En simulation, on l’obtient en comparant deux régulations du même bâtiment, l’une qui voit le signal, l’autre non.\nCe rebond est le point à ne pas oublier : une flexibilité déplace l’énergie plus qu’elle ne l’économise. Un bâtiment dont on a abaissé le chauffage pendant deux heures doit ensuite remonter en température. Bien conduit, le déplacement est anticipé : on surchauffe légèrement avant la pointe, puis on laisse glisser.\nLes usages se classent par facilité. L’eau chaude sanitaire vient en tête : les ballons pilotés évitent déjà environ 3,3 GW de consommation à 19 h, et 1,5 GW sont placés vers 14 h. La recharge des véhicules électriques suit : 35 % des recharges à domicile étaient pilotées en 2025, ce qui évite 2 GW à 19 h. Le chauffage et la climatisation demandent plus de finesse, puisqu’ils touchent au confort : 16 % des ménages seulement pilotent leur chauffage avec plus de deux consignes par jour.\n[schéma 1]\nReste à savoir qui donne l’ordre. Dans la flexibilité dite implicite, c’est le tarif : le consommateur, ou son automate, déplace ses usages parce que certaines heures coûtent moins cher. Dans la flexibilité explicite, un agrégateur pilote à distance des milliers de sites et vend le résultat sur les marchés. Cette seconde voie bute sur une difficulté de mesure : il faut prouver une consommation qui n’a pas eu lieu. On la compare donc à une courbe de référence, reconstituée à partir de l’historique du site, d’une prévision ou, pour les logements équipés d’un compteur Linky, d’un panel témoin d’au moins 500 sites.\n\n## Déroulé d’un projet, étape par étape\nPrenons un immeuble de bureaux dont l’exploitant veut rendre la consommation flexible.\nPremière étape, lire la courbe de charge. Le compteur fournit la puissance appelée à pas fin. On y repère la pointe, son heure, et ce qui la compose. Un repère de comparaison : la puissance maximale moyenne relevée dans le concours CUBE Flex est de 40 watts par mètre carré pour des bureaux tout électriques, et de 25 pour les autres bâtiments.\nDeuxième étape, inventorier les usages déplaçables et leurs limites : chauffage et climatisation, eau chaude, bornes de recharge, froid, et ce à quoi il ne faut pas toucher. On fixe par écrit les bornes de confort acceptées.\nTroisième étape, vérifier l’outil de pilotage. Une gestion technique du bâtiment qui ne sait pas programmer des scénarios horaires ni recevoir un signal extérieur ne permettra rien d’automatique. C’est souvent là que le projet s’arrête ou change de budget.\nQuatrième étape, commencer par le tarif. Avant tout contrat d’effacement, on déplace les consommations récurrentes hors des pointes de 7 h à 10 h et de 17 h à 20 h, et l’on vérifie que les horaires et la puissance souscrite du contrat correspondent à l’usage réel. Le baromètre de RTE note que les équipes techniques du tertiaire connaissent souvent mal leur propre tarif.\nCinquième étape, tester. On anticipe le chauffage de deux à trois heures, puis on passe en mode réduit pendant la pointe, en mesurant la dérive de température, le rebond et les retours des occupants. Les jours d’essai servent à caler les réglages, et le modèle thermique s’il en existe un.\nSixième étape, automatiser et, si le volume le justifie, contractualiser avec un agrégateur. Des scénarios préprogrammés se déclenchent sur un signal de prix ou sur une alerte EcoWatt, le dispositif de RTE qui signale les jours de tension. Un suivi annuel vérifie que la flexibilité n’a pas dégradé la consommation totale.\n[schéma 2]\n\n## Étude de cas chiffrée\nLe retour d’expérience le plus documenté en France est le concours CUBE Flex, organisé par l’association A4MT avec RTE et Enedis. Les résultats de sa troisième saison ont été publiés le 10 juillet 2026. Soixante-six bâtiments, surtout des bureaux, ont été mesurés de mai 2025 à avril 2026, dont quinze jours de pointe. Les bâtiments les plus engagés ont réduit de 10 % leur consommation aux heures de pointe des jours ouvrés, toute l’année. Les jours de pointe d’hiver, la baisse moyenne atteint 15 %, et 30 % pour les meilleurs. Le premier prix de cette catégorie, un ensemble de bureaux nommé Palatin II et III, affiche 38,2 % ; un site de La Poste Immobilier à Bobigny, 31,4 % ; un bâtiment d’Enedis à Reims, 15,3 % dans la catégorie des bureaux tout électriques. Sur certains sites, les bornes de recharge représentaient jusqu’à 77 % de la puissance appelée aux heures de pointe : les décaler suffit presque. Les leviers employés sont sobres : anticipation du chauffage puis mode réduit, rafraîchissement anticipé en été, report des recharges la nuit ou à midi. Enfin, près de 60 % des participants pouvaient en retirer une baisse supplémentaire de 5 % de leur consommation annuelle.\nQue vaut cette flexibilité en euros ? Voici un exemple illustratif, construit pour fixer les ordres de grandeur et non tiré d’une opération réelle. Hypothèses : un immeuble de bureaux tout électrique de 5 000 mètres carrés, une pointe de 40 watts par mètre carré, une baisse de 15 % les jours de pointe, quinze jours par hiver et six heures par jour. La pointe vaut 200 kilowatts ; la baisse, 30 kilowatts ; l’énergie déplacée, 2 700 kilowattheures par hiver. Si ces 30 kilowatts étaient intégralement rémunérés au prix de la première enchère de capacité, ils rapporteraient environ 850 euros par an, avant la part de l’agrégateur. C’est un plafond, et il est modeste. Deux conclusions : un bâtiment seul pèse peu, d’où l’agrégation de milliers de sites et l’automatisation ; et l’essentiel du gain se trouve ailleurs, dans l’optimisation du tarif et dans les 5 % d’énergie économisés au passage.\nCôté logement, la référence reste l’étude menée par l’Agence de la transition écologique (ADEME) et le Centre scientifique et technique du bâtiment sur 2 800 foyers chauffés à l’électricité, dont 1 400 témoins, de janvier 2012 à avril 2013. Avec des coupures de trente minutes au plus, la température baissait d’environ 0,4 degré. L’économie de chauffage mesurée un jour d’effacement était de 12,1 %, avec une marge d’erreur de 6,8 points, et de 8 % selon le modèle thermique. Sur l’eau chaude, elle était nulle : la consommation était simplement déplacée.\n\n## Débats et tensions\nLe soutien public, d’abord. Dans un rapport rendu public le 27 août 2026, la Cour des comptes juge les effacements pertinents mais le soutien dont ils ont bénéficié inapproprié. Les appels d’offres ont coûté environ 430 millions d’euros à l’État de 2018 à 2025, et 745 millions sont encore engagés jusqu’en 2033. La Cour estime que les lauréats ont pu être rémunérés très au-dessus de leurs coûts, que les capacités soutenues, jusqu’à 3,1 GW par an, ont très peu participé aux marchés de l’énergie, et que l’objectif de 6,5 GW repose sur des études de 2017 jamais actualisées. Elle ne conteste pas le principe. L’argument inverse, celui qui a fondé ces appels d’offres, est qu’une filière ne se crée pas sans revenu prévisible et que l’effacement évite de construire des centrales qui ne tourneraient que quelques heures par an. Les sources consultées ne détaillent pas la réponse des opérateurs au rapport.\nÉconomie ou simple report, ensuite. Les agrégateurs présentent volontiers l’effacement diffus comme une source d’économies pour le foyer. L’ADEME a bien mesuré une baisse sur le chauffage, mais avec une incertitude large, des résultats valables pour les seuls scénarios testés, et un effet de report qui en annule une partie.\nLe prix ou le pilotage. Une étude de l’Institut français des relations internationales (Ifri), signée Arthur de Lassus et Cédric Philibert en mai 2025, rappelle la formule de l’économiste Marcel Boiteux, pour qui les prix doivent indiquer les coûts comme les horloges indiquent l’heure. Mais elle juge que personne n’acceptera de surveiller les prix en continu : il faut automatiser. Or, selon elle, près de trois ménages sur quatre ont un contrat à prix fixe, et en France plus de la moitié des contrats résidentiels, soit 17 millions de clients, sont encore au tarif de base, identique à toute heure.\nLa valeur en période d’abondance. Le Bilan prévisionnel 2025 de RTE constate que la France est entrée pour plusieurs années en surcapacité, ce qui réduit l’espace économique des flexibilités. Il maintient pourtant que celles de la demande, heures creuses et pilotage du tertiaire en tête, sont une option sans regret, alors que les batteries seules peinent à trouver leur rentabilité.\nLe consentement, enfin. L’ADEME insistait dès 2014 sur trois conditions : l’acceptabilité, la confidentialité des données de consommation, et la possibilité pour l’occupant de reprendre la main à tout moment.\n\nTrois signaux sont à suivre. L’effet de la réforme des heures creuses, d’abord : RTE en attend environ 5 GW de consommation placés vers 14 h à partir de la fin de 2027, ce qui devrait se lire sur la courbe nationale. La recharge des véhicules, ensuite : non pilotée, elle pourrait ajouter 5,5 GW à 19 h en 2030 selon l’Ifri, pilotée elle devient une ressource. Le bilan de NEBCO, enfin, que la CRE a demandé après un an de fonctionnement, notamment sur la fiabilité des méthodes de contrôle.\n\n## Conseils pratiques\n- Commencer par la mesure : sans courbe de charge par usage, on ne sait ni ce qui est déplaçable ni ce qui l’a été.\n- Traiter le tarif avant l’effacement : horaires, puissance souscrite, puis seulement les marchés.\n- Raisonner en puissance et en durée, pas seulement en énergie : un kilowatt effacé une heure à 19 h en janvier ne vaut pas un kilowatt à 14 h en mai.\n- Simuler le rebond : un modèle thermique dynamique sert ici à prévoir la dérive de température et la relance, pas le bilan annuel.\n- Écrire les bornes de confort et prévoir la dérogation manuelle, exigée d’ailleurs par le décret BACS.\n- Vérifier après coup que la consommation totale n’a pas augmenté : anticiper le chauffage coûte un peu d’énergie.\n\n## À raconter\nLa plus grosse flexibilité électrique de France a plusieurs décennies et personne n’y pense : ce sont les ballons d’eau chaude. Chaque soir, un simple signal envoyé au compteur les empêche de chauffer à 19 h, ce qui évite environ 3,3 GW de consommation, soit la puissance d’environ trois réacteurs nucléaires. La réforme en cours consiste à leur apprendre un nouveau tour : chauffer à 14 h, quand le soleil produit trop."
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "sciences",
+   "t": "Le vélociraptor cachait quatre espèces, dont trois nouvelles",
+   "r": "Les fossiles classés Velociraptor mongoliensis appartiennent à quatre espèces, distinguées par des caractères du crâne qui ne changent pas avec l’âge.",
+   "n": "4 espèces au lieu d’une (PNAS, 7 déc. 2026)",
+   "m": "Des jumeaux en apparence, que seul le câblage intérieur du crâne permet de départager.",
+   "p": "La méthode cale ses frontières d’espèces sur la variation d’animaux actuels : elle vaut ce que valent ces références, encore peu nombreuses. Reste à voir si d’autres équipes retrouvent le même découpage.",
+   "q": "Comment des chercheurs ont-ils séparé quatre espèces parmi les fossiles de vélociraptor ?",
+   "a": "Avec des caractères fixés dès l’embryon, comme le trajet des nerfs et des vaisseaux dans le crâne, et un algorithme calé sur la variation observée chez des animaux actuels.",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "s": "PNAS, 7 déc. 2026, via ScienceDaily",
+   "x": "## La découverte\nLe vélociraptor, rendu célèbre par le cinéma, n’était pas un animal mais plusieurs. Une étude publiée le 7 décembre 2026 dans la revue de l’Académie américaine des sciences (PNAS) montre que les fossiles rangés jusqu’ici sous le nom Velociraptor mongoliensis appartiennent en réalité à quatre espèces. Trois sont nouvelles : Velociraptor galtuul, Velociraptor djadokhtari et Pterolestes fenex, assez différent pour former un genre à part. Le spécimen de référence et le fossile célèbre dit des « dinosaures combattants » gardent leur nom d’origine. La plupart de ces os viennent du désert de Gobi, en Mongolie, et dormaient dans les collections depuis des expéditions menées entre 1991 et 1998.\n\n## Comment c’est possible\nDistinguer deux espèces à partir de squelettes est un casse-tête : un jeune ne ressemble pas à un adulte, et deux individus de la même espèce diffèrent toujours un peu. L’équipe de James Napoli, de l’université Stony Brook et du Muséum américain d’histoire naturelle, a donc écarté les caractères qui changent avec l’âge. Elle s’est appuyée sur ceux qui se mettent en place très tôt chez l’embryon et ne bougent plus ensuite : le trajet des nerfs et des vaisseaux sanguins dans le crâne, la manière dont les os du crâne s’emboîtent. Un algorithme statistique place ensuite les frontières entre espèces en se calant sur la variation observée chez des animaux actuels, où l’on sait qui appartient à quoi.\n\n## Ce que ça change\nOn appelle espèces cryptiques ces espèces que rien ne distingue au premier regard. Les biologistes en trouvent partout chez les vivants grâce à la génétique ; chez les fossiles, sans ADN, elles restaient presque indétectables. Si la méthode tient, la diversité des dinosaures a pu être nettement sous-estimée, et les chercheurs comptent réexaminer d’autres espèces. Deux réserves : le communiqué ne précise ni le nombre de fossiles étudiés ni le degré de confiance statistique, et les auteurs reconnaissent que l’outil s’améliorera avec davantage de données sur les animaux d’aujourd’hui."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "tomber en quenouille",
+   "r": "Aller à l’abandon, échouer ; au sens premier, vieilli, passer par héritage aux mains d’une femme.",
+   "x": "Tomber en quenouille se dit aujourd’hui d’une chose qui va à l’abandon, tombe dans l’oubli ou échoue. Le sens premier, que l’Académie française donne pour vieilli, visait un patrimoine ou un pouvoir passant par succession à une femme. L’expression, littéraire, garde la trace d’un préjugé.\nExemple : Faute de crédits et de volontaires, le projet de sentier botanique est tombé en quenouille.\nOrigine : la quenouille, du latin tardif conucula, est le bâton qui porte la laine à filer, travail alors dévolu aux femmes. L’expression a d’abord concerné les héritages, puis a glissé vers l’idée d’abandon.",
+   "q": "Que veut dire « tomber en quenouille » ?",
+   "a": "Aller à l’abandon, échouer. À l’origine : passer par succession aux mains d’une femme, la quenouille étant le bâton qui sert à filer.",
+   "u": "https://dictionnaire-academie.fr/article/A9Q0178"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "à brûle-pourpoint",
+   "r": "Brusquement, sans préambule ni ménagement.",
+   "x": "À brûle-pourpoint signifie brusquement, sans préparation ni ménagement. La locution s’emploie surtout pour des paroles : une question, une annonce. Elle ne veut dire ni « spontanément » ni « tout de suite », emploi que l’Office québécois de la langue française tient pour impropre.\nExemple : Au milieu du repas, elle lui a demandé à brûle-pourpoint s’il comptait vraiment vendre la maison.\nOrigine : au XVIIe siècle, tirer à brûle-pourpoint, c’était tirer à bout portant, d’assez près pour brûler le pourpoint, ancien vêtement masculin qui couvrait le buste.",
+   "q": "Que veut dire « à brûle-pourpoint » ?",
+   "a": "Brusquement, sans préambule. À l’origine, tirer à bout portant, de si près que le coup de feu brûlait le pourpoint de l’adversaire.",
+   "u": "https://dictionnaire-academie.fr/article/A9B2341"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "aubier",
+   "r": "Bois tendre et clair situé entre l’écorce et le cœur du tronc, le plus récent, où circule la sève brute.",
+   "x": "L’aubier est la couche de bois la plus récente d’un tronc, juste sous l’écorce, plus tendre et généralement plus claire que le cœur, appelé duramen. Il contient encore des cellules vivantes et des réserves. Le terme appartient au vocabulaire des forestiers et des menuisiers.\nExemple : Le charpentier a refusé la pièce : trop d’aubier pour en tirer une poutre durable.\nOrigine : le mot se rattache au latin albus, « blanc », par alburnum, qui nomme ce bois clair. En 1835, l’Académie française le définissait déjà comme la partie tendre et blanchâtre entre l’écorce et le corps de l’arbre.",
+   "q": "Que veut dire « aubier » ?",
+   "a": "La partie jeune, tendre et claire du bois, entre l’écorce et le cœur (duramen). Le mot vient du latin albus, blanc.",
+   "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/2090963/aubier"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Notion de la leçon",
+   "h": "nature",
+   "t": "La cohésion-tension",
+   "r": "Mécanisme par lequel la transpiration des feuilles tire vers le haut une colonne d’eau continue, tenue par la cohésion des molécules.",
+   "x": "La cohésion-tension est l’explication admise de la montée de la sève brute. L’eau qui s’évapore des feuilles crée une traction ; comme les molécules d’eau s’attirent entre elles et adhèrent aux parois du bois, cette traction se transmet jusqu’aux racines. La sève circule donc sous pression négative, sans dépense d’énergie de l’arbre.\nExemple : par une journée d’été, la tension dans les feuilles d’un chêne bien alimenté en eau avoisine −0,5 mégapascal, soit cinq bars en traction.\nÀ ne pas confondre : la poussée racinaire, pression positive et faible exercée par les racines, qui fait « pleurer » la vigne taillée au printemps mais ne suffit pas à alimenter un grand arbre.",
+   "q": "Qu’est-ce qui tient la colonne de sève d’un seul tenant quand la transpiration la tire ?",
+   "a": "La cohésion : les molécules d’eau s’attirent entre elles et adhèrent aux parois des conduits. La colonne supporte ainsi une tension de plusieurs bars sans se rompre.",
+   "u": "https://www.universalis.fr/encyclopedie/seves/1-la-seve-brute/"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Notion de la leçon",
+   "h": "nature",
+   "t": "L’embolie du xylème",
+   "r": "Rupture de la colonne de sève par une bulle de gaz, qui met un conduit du bois hors service.",
+   "x": "L’embolie est l’envahissement d’un conduit du xylème par du gaz. Quand la tension de la sève devient trop forte, de l’air est aspiré à travers la paroi, une bulle se forme (c’est la cavitation) et remplit le conduit, qui cesse de transporter l’eau. Deux causes : la sécheresse et le gel. Le seuil varie beaucoup d’une espèce à l’autre.\nExemple : sur 226 espèces forestières étudiées dans le monde, 70 % fonctionnent à moins d’un mégapascal de leur seuil critique (Choat et collègues, Nature, 2012).\nÀ ne pas confondre : le flétrissement, simple perte de fermeté des feuilles qui manquent d’eau et qui se rattrape à la première pluie, alors qu’un conduit embolisé semble le plus souvent perdu.",
+   "q": "Quelles sont les deux causes d’embolie dans le bois d’un arbre ?",
+   "a": "La sécheresse, qui accroît la tension de la sève jusqu’à aspirer de l’air dans les conduits, et le gel, qui libère des bulles de gaz au dégel. Le conduit touché ne conduit plus l’eau.",
+   "u": "https://www.nature.com/articles/nature11688"
+  }
+ ]
+}

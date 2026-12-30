@@ -21,6 +21,10 @@
   [
    "2026-12-28",
    "Consommation calculée, consommation mesurée : d’où vient l’écart, comment le réduire"
+  ],
+  [
+   "2026-12-30",
+   "Flexibilité électrique des bâtiments : effacement, pilotage et marchés"
   ]
  ],
  "waw": [
@@ -35,6 +39,10 @@
   [
    "2026-12-29",
    "L’enzyme qui fabrique le méthane de la planète enfin vue en état de marche"
+  ],
+  [
+   "2026-12-30",
+   "Le vélociraptor cachait quatre espèces, dont trois nouvelles"
   ]
  ],
  "expressions": [
@@ -46,7 +54,9 @@
   "battre sa coulpe",
   "à l’envi",
   "payer en monnaie de singe",
-  "tirer à hue et à dia"
+  "tirer à hue et à dia",
+  "tomber en quenouille",
+  "à brûle-pourpoint"
  ],
  "mots": [
   "étiage",
@@ -55,14 +65,24 @@
   "palimpseste",
   "atermoyer",
   "impéritie",
-  "concussion"
+  "concussion",
+  "aubier"
  ],
  "concepts": [
   "L’effet Matthieu",
   "Le voile d’ignorance",
   "La dépendance au sentier",
   "L’affordance",
-  "La fenêtre d’Overton"
+  "La fenêtre d’Overton",
+  "La cohésion-tension",
+  "L’embolie du xylème"
  ],
- "parcours": []
+ "parcours": [
+  [
+   "2026-12-30",
+   "arbres",
+   1,
+   "Comment un arbre fait monter l’eau à trente mètres sans pompe"
+  ]
+ ]
 }
