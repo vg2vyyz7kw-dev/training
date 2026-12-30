@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 85",
+   "k": [
+    33,
+    27,
+    13,
+    8,
+    4
+   ],
+   "t": "Scorp-io — Machine learning engineer, data scientist",
+   "n": "Paris 18e · CDI · télétravail 2 à 3 jours par semaine · salaire non précisé",
+   "x": "Construire des modèles prédictifs du comportement thermique des bâtiments (inertie, vitesses de chauffe et de refroidissement), prévoir températures, besoins et consommations à partir de séries temporelles, développer la relance optimale et l'optimisation des consignes, puis mettre les modèles en production. Outils : Python, NumPy, pandas, SciPy, scikit-learn, XGBoost ; Modelica, EnergyPlus et MPC appréciés.\nPoste qui associe physique du bâtiment et data science, avec plus de 3 ans d'expérience demandés. À vérifier : la page lue date de début novembre, l'offre peut être pourvue.",
+   "u": "https://www.welcometothejungle.com/fr/companies/scorp-io/jobs/machine-learning-engineer-data-scientist-f-h_paris",
+   "s": "Welcome to the Jungle · vers le 6 octobre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 69",
+   "k": [
+    20,
+    26,
+    13,
+    5,
+    5
+   ],
+   "t": "Ostrom — Analytics engineer, power trading",
+   "n": "Berlin · temps plein, type de contrat non précisé · télétravail possible",
+   "x": "Construire et maintenir les pipelines de données de compteurs communicants, de météo, de marchés de l'énergie, de pilotage énergétique du logement et de trading ; orchestration, contrôles de qualité, tableaux de bord en Python pour les algorithmes de trading et les modèles de ML. Outils : SQL, Python, Git, CI/CD, AWS, dbt ou équivalent ; Airflow et Terraform appréciés.\nPoste de data engineering appliqué à la flexibilité électrique résidentielle, 4 ans d'expérience demandés, anglais C1. À vérifier : contrat à durée indéterminée ou non, salaire, part réelle de télétravail hors d'Allemagne.",
+   "u": "https://www.arbeitnow.com/jobs/companies/ostrom/analytics-engineer-power-trading-berlin-243378",
+   "s": "Arbeitnow · publiée il y a environ un mois"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 66",
+   "k": [
+    33,
+    13,
+    8,
+    5,
+    7
+   ],
+   "t": "ENGIE Lab Crigen — Ingénieur de recherche en simulation thermique du bâtiment",
+   "n": "Saint-Denis · CDI · télétravail non précisé · salaire non précisé",
+   "x": "Modéliser et simuler des bâtiments et des systèmes énergétiques performants, en résidentiel ou tertiaire, neuf ou rénové : enveloppe, systèmes, régulation, composants intelligents, études prospectives et analyses technico-économiques. Outils : Dymola et Modelica, TRNSYS, Pleiades Comfie, Matlab, outils internes. Deux postes ouverts.\nCœur de métier en simulation thermique dynamique dans un centre de recherche. À vérifier : le niveau visé (une première expérience est demandée), la place du développement Python, le télétravail et la date de publication, la page indiquant une expiration prochaine.",
+   "u": "https://www.wizbii.com/company/crigen/job/ingnieur-de-recherche-en-simulation-thermique-du-btiment-h-f",
+   "s": "Wizbii · date non précisée"
+  }
+ ]
+}
