@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Techniques",
+   "h": "sciences",
+   "t": "Pourquoi un vélo tient debout : une physique moins simple qu’il n’y paraît",
+   "r": "Un vélo tient parce qu’il braque vers sa chute ; ni le gyroscope ni la chasse ne sont indispensables, plusieurs effets se combinent.",
+   "x": "## De quoi parle-t-on\nPosez un vélo à l’arrêt et lâchez-le : il tombe. Poussez-le sans personne dessus, assez vite, sur un terrain plat : il continue droit, encaisse une petite bourrade et se redresse tout seul avant de s’écrouler une fois ralenti. Cette faculté s’appelle l’autostabilité. Elle ne doit pas être confondue avec l’équilibre du cycliste, qui ajoute ses propres corrections, mais elle en est le socle mécanique.\n\nLa question paraît scolaire. On répond volontiers que les roues en rotation font gyroscope, comme une toupie, ou que la roue avant suit la direction comme une roulette de caddie. Les deux mécanismes existent. Aucun ne suffit à expliquer le phénomène, et aucun n’est indispensable : c’est ce qu’une équipe néerlandaise et américaine a montré en 2011 dans la revue Science, en construisant une machine dépourvue des deux.\n\n## Comment ça marche\nUn vélo qui roule est un pendule inversé : sa masse est placée haut, au-dessus d’une ligne très étroite qui relie les deux points de contact des pneus. Dès qu’il penche, la pesanteur accentue la chute. La parade est la même que pour un balai tenu en équilibre sur la main : on déplace l’appui sous la masse. Sur un vélo, il suffit de tourner le guidon du côté où l’on tombe. La trajectoire s’incurve, les roues viennent se replacer sous le centre de gravité et la machine se relève. Le physicien écossais Rankine décrivait déjà ce principe en 1869, et le baron von Drais avait montré vers 1818, avec sa draisienne, qu’on s’équilibre en braquant.\n\nLa vraie énigme est donc celle-ci : quand il n’y a personne, qu’est-ce qui fait tourner le guidon du bon côté ? Trois ingrédients peuvent y contribuer.\n\n- Le premier est la chasse. Prolongez par la pensée l’axe de la direction jusqu’au sol : sur un vélo ordinaire, le pneu avant touche la route un peu en arrière de ce point. Quand le cadre penche, les forces au sol poussent alors la roue à braquer vers l’intérieur de la chute.\n- Le deuxième est l’effet gyroscopique. Une roue en rotation que l’on incline tend à pivoter autour d’un autre axe : en penchant à droite, la roue avant est entraînée à tourner à droite.\n- Le troisième est la répartition des masses. La fourche, le guidon et ce qu’ils portent forment un ensemble articulé, dont le centre de gravité peut tomber plus ou moins vite que celui du cadre et, ce faisant, braquer de lui-même.\n\n[schéma 1]\n\nL’histoire de ces explications est longue. En 1897, le mathématicien français Emmanuel Carvallo, puis l’étudiant de Cambridge Francis Whipple, dont le travail paraît en 1899, mettent le vélo en équations et montrent que certaines bicyclettes peuvent tenir seules dans une plage de vitesse donnée. Carlo Bourlet étudie le même problème et reçoit pour ses travaux un prix de l’Académie des sciences. En 1910, Felix Klein et Arnold Sommerfeld, deux grands noms, concluent que le gyroscope est nécessaire. En 1970, le Britannique David Jones publie dans Physics Today le récit de sa quête d’un vélo impossible à conduire : il annule l’effet gyroscopique avec une seconde roue tournant à l’envers, et son engin reste utilisable, à peine, sans les mains. En plaçant au contraire le contact du pneu devant l’axe de direction, il obtient une machine impossible à mener mains lâchées. Il en déduit que la chasse est la clé. Cette conclusion a longtemps fait autorité.\n\nJim Papadopoulos, ingénieur passé par l’université Cornell, reprend ensuite les équations avec le mécanicien Andy Ruina, puis, à partir du début des années 2000, avec les Néerlandais Arend Schwab et Jaap Meijaard. En 2007, ils publient un jeu d’équations de référence, vérifié par plusieurs méthodes. Quatre ans plus tard, avec Jodi Kooijman, ils annoncent qu’ils peuvent obtenir l’autostabilité sans gyroscope et sans chasse. Leur prototype ressemble à une trottinette pliante : de très petites roues, chacune doublée d’un disque contrarotatif, et une chasse légèrement négative, d’environ 4 millimètres. Au-dessus de quelque 8 kilomètres par heure, frappé sur le côté, il revient à la verticale.\n\nSon secret tient à une petite masse placée à l’avant, en avant de l’axe de direction et plus bas que la masse arrière. Comme un crayon tombe plus vite qu’un manche à balai, l’avant bascule plus vite que l’arrière ; les deux étant articulés, cette différence braque la roue vers la chute. Les auteurs préviennent toutefois que ce raisonnement imagé n’est pas une règle générale : la stabilité résulte d’une interaction entre la chasse, la rotation des roues, les masses et la géométrie, qu’aucune formule simple ne résume.\n\n## Les chiffres\nLe modèle classique d’un vélo sans cycliste compte environ 25 paramètres : empattement, inclinaison de la direction, chasse, masses, positions des centres de gravité, inerties des roues. Pour le vélo de référence défini en 2007, l’autostabilité n’apparaît qu’entre 4,3 et 6,0 mètres par seconde, soit à peu près de 15 à 22 kilomètres par heure.\n\n[schéma 2]\n\nJuste en dessous, il oscille de gauche à droite avec une amplitude croissante. Au-dessus, il devient très légèrement instable sur un autre mode : il se couche lentement en spirale, si lentement qu’un cycliste corrige sans s’en apercevoir. Ces valeurs ne valent que pour ce vélo-là, avec ses dimensions, et pour un modèle qui néglige la souplesse du cadre, le jeu de la direction et le glissement des pneus.\n\nLe cycliste, lui, ne s’en remet pas à l’autostabilité. Les mesures de Jason Moore, menées à Delft sur un vélo instrumenté, montrent qu’on s’équilibre surtout avec le guidon, bien peu avec le buste. En ville, le braquage reste de l’ordre de 3 degrés, et peut atteindre 15 degrés à basse vitesse avant un virage. En passant de 20 à 5 kilomètres par heure, l’amplitude moyenne des coups de guidon est multipliée par plus de six, et les genoux se mettent à battre latéralement. L’auteur précise que son échantillon était minuscule, deux cyclistes sur tapis roulant.\n\n## Ce que ça change\nLa première conséquence est contre-intuitive : pour tourner à gauche, on braque d’abord brièvement à droite. Ce contre-braquage fait pencher le vélo à gauche, après quoi le guidon revient dans le sens du virage. La plupart des cyclistes le font sans le savoir. L’automaticien Karl Åström et ses collègues y voient une réponse « inversée », bien connue en théorie de la commande : le système part d’abord du mauvais côté. Il en découle un piège concret : on ne s’écarte pas d’une bordure toute proche en braquant directement à l’opposé, puisque la roue doit d’abord s’en rapprocher.\n\nLa deuxième touche à la sécurité, donc aux politiques de mobilité. En France métropolitaine, 235 cyclistes ont été tués en 2025 selon l’Observatoire national interministériel de la sécurité routière, soit 26 % de plus qu’en 2019, et environ 2 800 ont été gravement blessés. Parmi les tués, 41 % ont eu leur accident sans aucun tiers impliqué. La stabilité n’explique pas à elle seule ces chutes, dues aussi à des obstacles ou à des malaises, et ces nombres bruts ne disent rien du risque par kilomètre, puisque la pratique évolue. Ils montrent en revanche que perdre le contrôle de sa machine est un sujet en soi. L’âge compte beaucoup : en 2024, 71 % des cyclistes tués avaient 55 ans ou plus.\n\nLa troisième est industrielle. Si la stabilité ne tient pas à une recette unique, des géométries jamais essayées pourraient convenir : vélos cargos, vélos pliants à petites roues, engins pour personnes âgées. Les chercheurs de Cornell estimaient en 2011 que des formes meilleures que les actuelles restaient peut-être à découvrir. L’enjeu dépasse la mécanique, car le vélo est l’un des moyens de transport les plus sobres en énergie, et le risque de chute pèse particulièrement sur les plus âgés. Le marché, lui, ne suit pas une ligne droite : d’après l’Union sport et cycle, reprise par Cleanrider, 1,84 million de vélos neufs ont été vendus en France en 2025, dont 507 000 à assistance électrique, en baisse pour la quatrième année consécutive au total, tandis que l’occasion et la réparation progressaient.\n\n## Le débat\nSur la physique, la controverse sur la nécessité du gyroscope et de la chasse est tranchée : les équations et l’expérience concordent. Jones n’avait pas tort de souligner l’importance de la chasse, qui pèse lourd sur les vélos usuels ; il avait tort d’en faire la condition. Les auteurs de 2011 insistent sur ce point : « non nécessaire » ne veut pas dire « sans importance ». Presque tout vélo autostable peut être rendu instable en déréglant un seul de ces paramètres.\n\nCe qui reste ouvert est la relation entre stabilité et agrément de conduite. Un vélo très autostable est-il plus sûr, ou seulement plus paresseux à manœuvrer ? L’autostabilité se calcule, tandis que la « maniabilité » dépend d’un pilote qui apprend, anticipe et regarde la route. Les fabricants ont longtemps réglé leurs géométries par essais successifs, et Papadopoulos regrettait en 2016, dans la revue Nature, que les cadres aient si peu évolué.\n\nLe débat public porte ailleurs, sur les moyens de réduire les victimes. Le comité des experts du Conseil national de la sécurité routière, dans un rapport consacré au vélo, place parmi ses priorités le casque obligatoire, au nom de son efficacité établie en cas de choc à la tête. La Fédération française des usagers de la bicyclette s’y oppose pour les adultes : le casque protège après la chute mais ne l’évite pas, une obligation pourrait décourager les trajets courts et le vélo en libre-service, et la priorité doit aller aux aménagements et à la modération de la vitesse. Les partisans de l’obligation répondent qu’elle généraliserait vite une protection utile quelle que soit la cause du choc. Les deux positions ne s’excluent pas sur le fond, mais elles ne classent pas les urgences de la même façon.\n\n## Et demain ?\nÀ Delft, les chercheurs testent une direction assistée : des capteurs détectent l’inclinaison et un petit moteur, logé dans le guidon, donne de brèves impulsions de braquage. Le prototype présenté en 2019 avec le fabricant Gazelle visait les vitesses supérieures à 4 kilomètres par heure. Une étude publiée en 2026 dans IATSS Research l’a mis à l’épreuve avec 24 cyclistes dont on secouait le guidon. À 6 kilomètres par heure, l’assistance réduisait nettement la probabilité de chute, presque de moitié en termes de rapport des chances. À 10 kilomètres par heure, la baisse observée n’était pas assez nette pour être statistiquement établie.\n\nTrois signaux seront à suivre : des essais en situation réelle, sur de longues durées et avec des cyclistes âgés ; le prix et la fiabilité d’un tel moteur sur un vélo de série ; la question du comportement des usagers, qui pourraient rouler plus vite ou moins attentivement s’ils se croient retenus. L’autre voie, moins spectaculaire, reste l’infrastructure.\n\n## À raconter\nÀ la fin des années 1970, l’administration américaine finance une moto dirigée par la roue arrière, censée être plus sûre. Karl Åström et ses collègues rapportent le verdict : elle s’est révélée sûre d’une façon inattendue, puisque personne ne parvenait à la conduire. Sa chute était trop rapide pour les réflexes humains. L’ingénieur Richard Klein, à l’université de l’Illinois, a ensuite construit un vélo du même genre pour faire sentir ce problème.\n\n## En une phrase simple\nUn vélo qui avance tient debout parce que sa direction tourne du côté où il tombe et ramène les roues sous lui, comme la main qui court sous un balai en équilibre ; plusieurs effets mêlés, et non un seul, font tourner ce guidon.",
+   "n": "4,3 à 6 m/s : plage d’autostabilité du vélo de référence",
+   "m": "La main qui court sous un balai en équilibre : la roue court sous le cycliste qui tombe.",
+   "p": "On sait calculer si un vélo sans cycliste est stable. On sait beaucoup moins dire quelle géométrie rend un vélo sûr et agréable pour une personne donnée, qui apprend et corrige sans y penser.",
+   "q": "Que fait un vélo autostable quand il commence à pencher à droite ?",
+   "a": "Son guidon tourne à droite : les roues repassent sous le centre de gravité et le vélo se redresse. Gyroscope et chasse aident, sans être nécessaires.",
+   "u": "https://gwern.net/doc/technology/2011-koojiman.pdf",
+   "s": "Kooijman et al., Science, avril 2011",
+   "l": [
+    [
+     "Meijaard et al. : équations de référence du vélo (2007)",
+     "https://eklausmeier.lima-city.de/pdf/meijaard2007.pdf"
+    ],
+    [
+     "Université Cornell : pourquoi un vélo tient seul (2011)",
+     "https://news.cornell.edu/node/270218"
+    ],
+    [
+     "Nature (via Scientific American) : un siècle d’énigme (2016)",
+     "https://www.scientificamerican.com/article/the-bicycle-problem-that-nearly-broke-mathematics/."
+    ],
+    [
+     "J. Moore, TU Delft : comment le cycliste s’équilibre",
+     "https://moorepants.github.io/dissertation/delftbicycle.html"
+    ],
+    [
+     "ONISR : l’accidentalité routière en 2025",
+     "https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2026-06/Accidentalit%C3%A9_Routi%C3%A8re_2025_v7.pdf"
+    ],
+    [
+     "IATSS Research : essai d’une direction assistée (2026)",
+     "https://www.sciencedirect.com/science/article/pii/S0386111226000026"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "Bicycling Science, fourth edition",
+     "a": "David Gordon Wilson et Theodor Schmidt",
+     "y": 2020,
+     "w": "La référence sur la physique du vélo : puissance, freinage, direction et stabilité. En anglais.",
+     "u": "https://mitpressbookstore.mit.edu/book/9780262538404"
+    }
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Comment un vélo se rattrape",
+    "data": [
+     "Le vélo commence à pencher d’un côté",
+     "La direction tourne du même côté",
+     "Les roues repassent sous le centre de gravité",
+     "Le vélo se redresse et repart presque droit"
+    ]
+   },
+   "vv": [
+    {
+     "type": "time",
+     "title": "Un siècle pour comprendre",
+     "data": [
+      [
+       "1897-1899",
+       "Carvallo et Whipple mettent le vélo en équations"
+      ],
+      [
+       "1910",
+       "Klein et Sommerfeld jugent le gyroscope nécessaire"
+      ],
+      [
+       "1970",
+       "Jones met en avant la chasse"
+      ],
+      [
+       "2007",
+       "Équations de référence vérifiées"
+      ],
+      [
+       "2011",
+       "Autostabilité sans gyroscope ni chasse"
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Vitesses où l’autostabilité commence et s’arrête",
+     "unit": "m/s",
+     "data": [
+      [
+       "Prototype de 2011 : début",
+       2.3
+      ],
+      [
+       "Vélo de référence : début",
+       4.3
+      ],
+      [
+       "Vélo de référence : fin",
+       6.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "nature",
+   "t": "Des poissons nés au XIXe siècle nagent encore dans le Missouri",
+   "r": "Dans le haut Missouri, des meuniers bleus dépassent 130 ans ; la moitié des individus étudiés avait au moins 99 ans.",
+   "x": "## La découverte\nLe meunier bleu est un poisson de fond au long corps sombre, peu connu parce qu’il n’intéresse guère les pêcheurs. Une équipe réunissant des universitaires et l’agence des pêches du Montana, emmenée par Alec Lackmann, a examiné 42 individus capturés en 2023 et 2024 dans le haut Missouri. Leurs âges vont de 8 à 131 ans, et la moitié environ avait au moins 99 ans. Les résultats ont paru le 18 novembre 2026 dans la revue Communications Biology.\n\n## Comment c’est possible\nL’âge se lit dans les otolithes, de petites concrétions de l’oreille interne qui grandissent par couches, comme les cernes d’un arbre. Compter des cernes si fins expose à des erreurs. Les chercheurs les ont donc vérifiés grâce au carbone 14 libéré par les essais nucléaires : sa teneur dans les eaux a bondi à partir de la fin des années 1950, ce qui inscrit dans les couches formées alors un repère daté. Il concorde avec le comptage. Les poissons âgés conservaient en outre des organes reproducteurs capables de frayer.\n\n## Ce que ça change\nUne longévité pareille peut masquer un déclin. Une population de vieux adultes paraît bien portante alors que la relève manque. Les auteurs observent que la plupart des poissons étudiés sont nés avant les grands barrages du secteur et que les années de fortes crues de printemps sont associées à davantage de naissances réussies. Le lien reste une corrélation, tirée d’un petit échantillon, et le mécanisme n’est pas établi. Pour la gestion des rivières, l’enjeu est net : une espèce qui vit plus d’un siècle peut mettre des décennies à montrer qu’elle ne se renouvelle plus.",
+   "q": "Comment a-t-on vérifié l’âge de ces poissons centenaires ?",
+   "a": "En comptant les couches des otolithes, puis en les recalant sur le pic de carbone 14 laissé par les essais nucléaires.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781847",
+   "s": "Lackmann et al., Communications Biology, nov. 2026"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "faire des gorges chaudes",
+   "r": "Se moquer ouvertement et avec délectation de quelqu’un ou de quelque chose, souvent à plusieurs.",
+   "x": "Faire des gorges chaudes d’une mésaventure, c’est en rire bruyamment et la commenter avec un plaisir un peu cruel. Le tour est soutenu et s’emploie avec « de ».\n\nExemple : Ses collègues ont fait des gorges chaudes de la panne survenue en pleine démonstration.\n\nOrigine : la fauconnerie. La « gorge chaude » était la proie vivante, ou encore tiède, que l’on donnait à l’oiseau de chasse. L’Académie française explique que l’idée de dévorer a glissé vers la moquerie, sans doute sous l’influence de « rire à gorge déployée ».",
+   "q": "Que veut dire « faire des gorges chaudes » ?",
+   "a": "Se moquer ouvertement et avec délectation."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "aux calendes grecques",
+   "r": "À une date qui n’arrivera jamais : on renvoie aux calendes grecques ce qu’on ne compte pas faire.",
+   "x": "Renvoyer une décision aux calendes grecques, c’est la reporter indéfiniment, avec l’intention à peine voilée de ne jamais la prendre. Le registre est soutenu et volontiers ironique.\n\nExemple : Faute de budget, la rénovation du gymnase a été renvoyée aux calendes grecques.\n\nOrigine : les calendes désignaient le premier jour du mois dans le calendrier romain ; les Grecs n’en avaient pas. L’empereur Auguste aurait ainsi raillé les débiteurs qui ne paieraient jamais. Rabelais reprend le tour dans Gargantua pour moquer les lenteurs de la justice.",
+   "q": "Que veut dire « renvoyer aux calendes grecques » ?",
+   "a": "Reporter à une date qui n’arrivera jamais."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "palinodie",
+   "r": "Revirement par lequel on désavoue ce qu’on avait dit ou soutenu auparavant.",
+   "x": "La palinodie est une rétractation, et, par extension, un changement d’opinion un peu trop voyant. Le mot, littéraire, est souvent péjoratif et s’emploie volontiers au pluriel à propos de responsables publics.\n\nExemple : Après trois palinodies en un mois, plus personne ne savait ce que défendait la direction.\n\nOrigine : du grec « palin », en sens inverse, et d’une racine signifiant chanter. Selon Platon, le poète Stésichore, devenu aveugle pour avoir insulté Hélène, recouvra la vue après avoir composé un poème qui se dédisait.",
+   "q": "Que veut dire « palinodie » ?",
+   "a": "Une rétractation, un revirement par rapport à ce qu’on soutenait."
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Concept",
+   "h": "esprit",
+   "t": "L’effet nouveau départ",
+   "r": "Les dates qui ouvrent une nouvelle période, comme un lundi ou un 1er janvier, favorisent le lancement de bonnes résolutions.",
+   "x": "Décrit en 2014 par les chercheuses Hengchen Dai et Katherine Milkman avec Jason Riis, cet effet désigne le regain de motivation qui suit un repère du calendrier. Celui-ci ferait paraître les échecs passés plus lointains, comme s’ils appartenaient à un ancien soi ; l’explication reste une hypothèse.\n\nExemple : dans leurs données américaines, les recherches Google sur le mot « régime » montaient d’environ 82 % en début d’année, et la fréquentation d’une salle de sport universitaire d’environ 33 % en début de semaine.\n\nAujourd’hui : applications et employeurs calent leurs relances sur ces dates. Limite principale : il s’agit de corrélations observées, l’élan retombe, et commencer n’est pas tenir.",
+   "q": "Qu’appelle-t-on l’effet nouveau départ ?",
+   "a": "Le surcroît d’élan pour agir juste après un repère temporel : lundi, début de mois, nouvel an, anniversaire.",
+   "u": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
+  }
+ ]
+}
