@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "politique",
+   "t": "Budget 2027 : le Conseil constitutionnel valide l’essentiel et censure huit mesures",
+   "n": "8 dispositions censurées, le 30 décembre 2026",
+   "x": "Saisi contre la loi de finances 2027, le Conseil constitutionnel a rendu sa décision le 30 décembre. L’essentiel est validé, mais huit dispositions tombent, surtout pour vice de procédure : des « cavaliers », sans rapport avec un budget, ou des ajouts trop tardifs.\n\nLe gel 2027 des APL et de la prime d’activité est maintenu, mais pas la possibilité de le lever par décret. La fin anticipée des contrats photovoltaïques de 2006 et 2010 est validée.\n\nLa loi, adoptée le 18 décembre par 49.3, peut maintenant être promulguée.",
+   "r": "Le budget 2027 passe l’examen du Conseil constitutionnel : la loi peut être promulguée, amputée de huit dispositions.",
+   "m": "Un « cavalier budgétaire » est un passager clandestin : monté dans la loi de finances sans billet, il est débarqué, quelle que soit sa valeur.",
+   "p": "Le gouvernement vise 5 % de déficit en 2027 ; la Banque de France prévoit 5,4 %. L’exécutif juge le budget sérieux, la gauche le dit austère et injuste, le RN néfaste, sans avoir voté la censure.",
+   "q": "Qu’est-ce qu’un « cavalier budgétaire », et que risque-t-il ?",
+   "a": "Une mesure sans rapport avec l’objet d’une loi de finances ; le Conseil constitutionnel la censure pour ce seul motif.",
+   "u": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm",
+   "s": "Conseil constitutionnel, 30 décembre 2026",
+   "l": [
+    [
+     "LégiFiscal",
+     "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
+    ],
+    [
+     "Landot & associés",
+     "https://blog.landot-avocats.net/2026/12/30/loi-de-finances-pour-2027-ce-qui-change-pour-les-collectivites-apres-la-decision-du-conseil-constitutionnel-article-a-jour-au-30-decembre-2026-et-video-anterieure-a-la-decision/"
+    ],
+    [
+     "Ouest-France : les réactions",
+     "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Déficit public : la cible et la prévision",
+    "unit": "% du PIB",
+    "data": [
+     [
+      "2026 attendu",
+      5.4
+     ],
+     [
+      "2027, cible du gouvernement",
+      5.0
+     ],
+     [
+      "2027, Banque de France",
+      5.4
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "monde",
+   "t": "ONU : Guterres part ce soir, Catherine Pollard assure l’intérim dès le 1er janvier",
+   "n": "11 votes indicatifs sans accord depuis juillet 2026",
+   "x": "Le mandat d’António Guterres s’achève ce 31 décembre, sans successeur désigné. L’Assemblée générale a nommé la Guyanienne Catherine Pollard secrétaire générale par intérim, du 1er janvier au 28 février 2027. Première femme à diriger l’ONU, elle ne pourra pas briguer le poste.\n\nLe blocage vient du Conseil de sécurité, qui doit recommander un nom à l’Assemblée. Il faut neuf voix sur quinze et aucun veto des cinq membres permanents. Aucun candidat n’y est parvenu. Un tel intérim n’avait pas eu lieu depuis 1961.",
+   "r": "Faute d’accord entre les grandes puissances, l’ONU commence 2027 avec une cheffe par intérim pour deux mois.",
+   "m": "Une porte à cinq serrures : quinze membres votent, mais un seul des cinq permanents suffit à la garder fermée.",
+   "p": "Deux mois suffiront-ils ? Selon le Council on Foreign Relations, les favorites se heurtent à des oppositions non officielles de membres permanents. L’intérim brise un plafond de verre, mais signale aussi une institution paralysée.",
+   "q": "Pourquoi l’ONU n’a-t-elle pas de nouveau secrétaire général au 1er janvier 2027 ?",
+   "a": "Le Conseil de sécurité n’a pas trouvé de candidat réunissant neuf voix sans veto d’un membre permanent.",
+   "u": "https://news.un.org/en/story/2026/12/1169065",
+   "s": "ONU Info (en anglais), 23 décembre 2026",
+   "l": [
+    [
+     "Council on Foreign Relations",
+     "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+    ],
+    [
+     "World Today Journal",
+     "https://world-today-journal.com/general-assembly-confirms-catherine-pollard-interim-chief-january-1/"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Une succession bloquée",
+    "data": [
+     [
+      "Juil. 2026",
+      "Début des votes indicatifs"
+     ],
+     [
+      "16 déc.",
+      "Onzième vote, toujours sans accord"
+     ],
+     [
+      "23 déc.",
+      "Pollard nommée par intérim"
+     ],
+     [
+      "1er janv. 2027",
+      "Début de l’intérim"
+     ],
+     [
+      "28 févr. 2027",
+      "Fin prévue de l’intérim"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Tech",
+   "h": "data",
+   "t": "Google : un pirate a copié du code de deux modèles Gemini 4",
+   "n": "Intrusion les 24 et 25 décembre 2026",
+   "x": "Un attaquant a pénétré un environnement cloud de test de Google et copié du code de deux modèles d’IA, Gemini 4 Hydrogen et Gemini 4 Carbon. Il a exploité une faille liée à l’identifiant d’un employé. Google dit avoir coupé l’accès.\n\nSelon l’entreprise, aucune donnée de clients, d’utilisateurs ou d’entraînement n’a été atteinte, et rien n’indique que les modèles aient été altérés.\n\nSa maison mère Alphabet l’a déclaré au gendarme boursier américain, la SEC, comme incident « significatif ».",
+   "r": "Même chez Google, un identifiant d’employé et un environnement de test peuvent ouvrir la porte à un vol de code.",
+   "m": "L’atelier d’essai est aussi une porte de la maison : on y manipule les vrais objets de valeur, il lui faut une vraie serrure.",
+   "p": "Ces assurances viennent de Google et l’enquête débute. On ignore l’auteur, la faille exacte et le volume copié. La déclaration parle de « code » sans préciser si les paramètres appris du modèle sont concernés.",
+   "q": "Par quoi est passée l’attaque contre les modèles Gemini de Google ?",
+   "a": "Par un environnement cloud de test, grâce à une faille liée à l’identifiant d’un employé.",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "s": "Alphabet, déclaration à la SEC, 29 décembre 2026",
+   "l": [
+    [
+     "BleepingComputer",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "PBS NewsHour",
+     "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "L’attaque telle que Google la décrit",
+    "data": [
+     "Une faille liée à l’identifiant d’un employé",
+     "Entrée dans un environnement cloud de test",
+     "Copie de code de deux modèles Gemini 4",
+     "Accès bloqué et enquête avec la justice"
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Notion du jour",
+   "h": "sciences",
+   "t": "Années bissextiles : comment le calendrier court après le Soleil",
+   "n": "365,2422 jours : la durée de l’année des saisons",
+   "x": "La Terre ne boucle pas le cycle des saisons en un nombre entier de jours, mais en environ 365,2422. Le calendrier julien ajoutait un jour tous les quatre ans, soit 365,25 en moyenne. Ce petit excès avait avancé l’équinoxe de printemps vers le 10 mars au XVIe siècle.\n\nEn 1582, la réforme du pape Grégoire XIII saute dix jours : après le 4 octobre vient le 15. Puis elle affine la règle : une année divisible par 4 est bissextile, sauf les années en 00 non divisibles par 400. Ainsi 2000 l’était, 2100 ne le sera pas.",
+   "r": "Bissextile : divisible par 4, sauf les années séculaires, à moins qu’elles soient aussi divisibles par 400.",
+   "m": "Une montre qui avance d’un rien chaque jour : insignifiant sur une semaine, très visible après des siècles. On retire 3 jours tous les 400 ans.",
+   "p": "La règle grégorienne reste une approximation : avec 365,2425 jours en moyenne, elle dérive encore d’un jour en environ 3 000 ans. Tous les pays ne l’ont pas adoptée en même temps : la Russie en 1917, la Grèce en 1923.",
+   "q": "2100 sera-t-elle bissextile ? Pourquoi ?",
+   "a": "Non : elle est divisible par 100 mais pas par 400.",
+   "u": "https://robinfo.oma.be/fr/astro-info/calendrier/le-calendrier-gregorien/",
+   "s": "Observatoire royal de Belgique",
+   "l": [
+    [
+     "Encyclopædia Universalis",
+     "https://www.universalis.fr/encyclopedie/calendriers/3-la-reforme-gregorienne-de-1582/"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Une année est-elle bissextile ?",
+    "data": [
+     "Divisible par 4 ? Sinon, non",
+     "Divisible par 100 ? Sinon, oui",
+     "Divisible par 400 ? Alors oui",
+     "Sinon, non"
+    ]
+   }
+  },
+  {
+   "c": "culture",
+   "w": "actu",
+   "g": "Le saviez-vous",
+   "h": "histoire",
+   "t": "31 décembre 1600 : naît une compagnie marchande qui aura sa propre armée",
+   "n": "Plus de 230 000 soldats indiens à son service en 1857",
+   "x": "Le dernier jour de 1600, la reine Élisabeth Ire accorde une charte à des marchands londoniens : la Compagnie anglaise des Indes orientales reçoit le monopole du commerce à l’est du cap de Bonne-Espérance. Le but est de disputer aux Hollandais le marché des épices.\n\nL’entreprise devient une puissance politique : elle lève une armée, contrôle des territoires en Inde à partir de 1757 et perçoit l’impôt au Bengale. Après la grande révolte de 1857, l’État britannique reprend directement le pouvoir.",
+   "r": "Une société privée d’actionnaires a administré et taxé une grande partie de l’Inde avant que la Couronne ne la remplace.",
+   "m": "Imagine une entreprise cotée qui aurait ses régiments et son percepteur : un comptoir devenu un État.",
+   "p": "La comparer aux géants actuels est tentant mais limité : elle tenait son monopole et une partie de ses pouvoirs de la Couronne et du Parlement, qui ont fini par les lui retirer par étapes.",
+   "q": "Qu’est devenu le pouvoir de la Compagnie des Indes orientales après la révolte de 1857 ?",
+   "a": "L’État britannique a repris directement ses territoires en 1858 ; la Compagnie a ensuite été dissoute.",
+   "u": "https://www.worldhistory.org/East_India_Company/",
+   "s": "World History Encyclopedia (en anglais)",
+   "l": [
+    [
+     "HISTORY",
+     "https://history.com/this-day-in-history/December-31/charter-granted-to-the-east-india-company"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Du comptoir à l’empire",
+    "data": [
+     [
+      "1600",
+      "Charte royale et monopole"
+     ],
+     [
+      "1757",
+      "Contrôle de premiers territoires en Inde"
+     ],
+     [
+      "1813",
+      "Fin du monopole du commerce avec l’Inde"
+     ],
+     [
+      "1858",
+      "La Couronne reprend le pouvoir"
+     ],
+     [
+      "1874",
+      "Dissolution"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "esprit",
+   "w": "actu",
+   "g": "Esprit critique",
+   "h": "esprit",
+   "t": "La période de référence : « plus chaud » que quand ?",
+   "n": "2026 en France : 15,0 °C de moyenne (estimation)",
+   "x": "Selon Météo-France, 2026 est l’année la plus chaude mesurée en France depuis 1900. L’écart à la normale est de +2,0 °C. Il est aussi de +3,3 °C. Pas de contradiction : le premier compare à 1991-2020, le second à 1850-1900, avant l’essentiel du réchauffement.\n\nUne « normale » récente contient déjà une partie du réchauffement et fait paraître l’écart plus petit. Devant toute variation (températures, prix, consommation d’un bâtiment), demande d’abord : par rapport à quelle période ?",
+   "r": "Un écart n’a de sens qu’avec sa référence : changer la période de départ change le chiffre sans changer la réalité.",
+   "m": "Mesurer un enfant depuis sa naissance ou depuis l’an dernier : même taille, deux « croissances » très différentes.",
+   "p": "Des +3,3 °C (valeur provisoire), Météo-France attribue +1,9 °C au changement climatique (entre 1,7 et 2,2) ; le reste relève de la variabilité naturelle. Une année record n’est pas la nouvelle moyenne.",
+   "q": "Pourquoi 2026 est-elle à la fois à +2,0 °C et à +3,3 °C en France ?",
+   "a": "Les références diffèrent : la normale 1991-2020 pour +2,0 °C, la période préindustrielle 1850-1900 pour +3,3 °C.",
+   "u": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
+   "s": "Météo-France, mis à jour le 28 décembre 2026",
+   "l": [
+    [
+     "Vert",
+     "https://vert.eco/climat/elle-prefigure-lavenir-2026-sera-lannee-la-plus-chaude-jamais-mesuree-en-france/"
+    ],
+    [
+     "OMM : les périodes de référence",
+     "https://wmo.int/media/news/updated-30-year-reference-period-reflects-changing-climate"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "La même année 2026, deux références",
+    "unit": "°C",
+    "data": [
+     [
+      "Écart à 1991-2020",
+      2.0
+     ],
+     [
+      "Écart à 1850-1900",
+      3.3
+     ],
+     [
+      "Part attribuée au climat (depuis 1850-1900)",
+      1.9
+     ]
+    ]
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Horodatage : stocker en UTC, afficher en heure locale",
+   "n": "Europe/Paris : 23 h le 28 mars 2027, 25 h le 31 octobre",
+   "x": "Une heure locale ne désigne pas toujours un instant unique. À l’automne, 2 h 30 sonne deux fois ; au printemps, elle n’existe pas. Une courbe de charge au pas de 30 minutes compte alors 50 ou 46 points au lieu de 48.\n\nLa parade : stocker l’instant en UTC, qui ne change jamais d’heure, et convertir en Europe/Paris pour l’affichage et les totaux journaliers. En Python, zoneinfo gère les bascules ; dans pandas, tz_localize demande quoi faire des heures ambiguës ou inexistantes.",
+   "r": "Stocke les mesures en UTC et convertis en heure locale au dernier moment : les jours n’ont pas tous 24 heures.",
+   "m": "L’UTC est le compteur kilométrique, l’heure locale le panneau au bord de la route : le premier ne recule jamais.",
+   "p": "Vérifie d’abord ce que livre la source : heure locale, UTC ou décalage explicite, et si l’horodatage marque le début ou la fin du pas. Pour un profil d’occupation, c’est l’heure locale qui compte.",
+   "q": "Combien de points de 30 minutes compte le jour du passage à l’heure d’hiver ?",
+   "a": "50, car la journée dure 25 heures.",
+   "u": "https://pandas.pydata.org/docs/reference/api/pandas.Series.dt.tz_localize.html",
+   "s": "Documentation pandas, tz_localize",
+   "l": [
+    [
+     "Documentation Python, zoneinfo",
+     "https://docs.python.org/3.15/library/zoneinfo.html"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Points d’une courbe de charge (pas de 30 min)",
+    "unit": "points",
+    "data": [
+     [
+      "28 mars 2027",
+      46
+     ],
+     [
+      "Jour ordinaire",
+      48
+     ],
+     [
+      "31 octobre 2027",
+      50
+     ]
+    ]
+   }
+  }
+ ]
+}
