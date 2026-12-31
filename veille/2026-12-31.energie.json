@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Actualité",
+   "h": "batiment",
+   "t": "Réseaux de chaleur et de froid : 682 classés par le nouvel arrêté, à vérifier par adresse",
+   "n": "682 réseaux classés sur 1 088 recensés (JO, 30/12/2026)",
+   "x": "## Le fait\n\nUn arrêté daté du 17 décembre 2026, paru au Journal officiel le 30 et applicable ce 31 décembre, renouvelle la photographie des réseaux de chaleur et de froid. Sa première annexe donne les performances de 1 088 réseaux, dont 1 040 de chaleur et 48 de froid. La seconde en retient 682 pour le classement, 664 de chaleur et 18 de froid. Les données portent sur 2024, ou sur la moyenne 2022-2024 pour les réseaux qui n’atteignent le seuil qu’ainsi.\n\n## Ce que le classement déclenche\n\nLe classement est automatique pour un réseau de service public alimenté à plus de 50 % par des énergies renouvelables et de récupération (chaleur fatale d’usines ou d’incinération, par exemple), doté d’un comptage et financièrement équilibré, sauf opposition motivée de la collectivité. Il crée, dans un périmètre dit de développement prioritaire, une obligation de raccordement. Elle vise les bâtiments neufs, les extensions de plus de 150 m² ou de 30 % de la surface, et le remplacement d’une installation de chauffage ou de froid au-delà de 30 kW, seuil que la collectivité peut relever.\n\n[schéma 1]\n\nDes dérogations existent : besoin techniquement incompatible, raccordement impossible dans les délais, solution plus renouvelable que le réseau, ou coût manifestement disproportionné. Le non-respect est passible d’une amende pouvant atteindre 300 000 euros. Un réseau sorti de la liste ne perd pas pour autant son classement : sa caducité doit être constatée par une procédure distincte.\n\n## L’enjeu\n\nLa programmation pluriannuelle de l’énergie vise 52,7 térawattheures (TWh) livrés par les réseaux en 2030, à 75 % renouvelables ou récupérés, puis au moins 68 TWh en 2035. En 2025, l’enquête de la fédération professionnelle Fedene en comptait 29,4, à 66,6 %. Le classement est l’un des rares outils qui amènent d’office des clients au réseau.\n\n## Pour un bureau d’études\n\nAvant de comparer des systèmes, vérifiez trois choses : le réseau est-il classé, l’adresse est-elle dans le périmètre, la puissance dépasse-t-elle le seuil local ? La carte France Chaleur Urbaine donne un premier repérage, la délibération annexée au plan local d’urbanisme fait foi. La liste ne dit rien des tarifs.\n\n## Aussi cette semaine\n\nLe décret du 28 décembre réforme, au 1er janvier, la filière de responsabilité élargie du producteur pour les déchets du bâtiment : la reprise sur les gros chantiers de plus de 50 m³ disparaît, et les distributeurs du maillage reprennent sans seuil de surface.",
+   "r": "Dans le périmètre prioritaire d’un réseau classé, le raccordement devient la règle au-delà de 30 kW : à vérifier avant toute étude de système.",
+   "m": "Une adresse, trois verrous : réseau classé, dans le périmètre, au-dessus du seuil.",
+   "p": "Le nombre de réseaux classés ne dit rien des raccordements réels : périmètres, dérogations et contrôles varient selon les collectivités. Les données datent de 2024. Les 29,4 TWh de la Fedene, partie prenante, ne sont pas corrigés du climat (32,3 TWh une fois corrigés).",
+   "q": "Quelles trois conditions vérifier avant de conclure à une obligation de raccordement ?",
+   "a": "Réseau classé, bâtiment dans le périmètre de développement prioritaire, puissance au-dessus du seuil (30 kW par défaut).",
+   "u": "https://lenergeek.com/2026/12/30/reseaux-chaleur-froid-classement-liste-2026-2027/",
+   "s": "L’Énergeek, 30 décembre 2026 (arrêté du 17 déc.)",
+   "l": [
+    [
+     "Landot : sortie de liste",
+     "https://blog.landot-avocats.net/2026/12/30/reseaux-de-chaleur-et-de-froid-disparu-de-la-liste-toujours-classe/"
+    ],
+    [
+     "France Chaleur Urbaine : obligations",
+     "https://france-chaleur-urbaine.beta.gouv.fr/ressources/obligations-raccordement"
+    ],
+    [
+     "Cerema : classement automatique",
+     "https://reseaux-chaleur.cerema.fr/sites/reseaux-chaleur-v2/files/fichiers/2022/06/220621_fiche-classement-automatique.pdf"
+    ],
+    [
+     "Fedene : enquête 2026",
+     "https://fedene.fr/wp-content/uploads/2026/10/Synthese-Rapport-EARCF-2026-vf.pdf"
+    ],
+    [
+     "Gossement : déchets du bâtiment",
+     "https://www.gossement-avocats.com/blog/dechets-du-batiment-le-decret-n-2026-1308-du-28-decembre-2026-refond-la-filiere-rep-a-compter-du-1er-janvier-2027-voici-ce-quil-faut-en-retenir/"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Chaleur livrée par les réseaux : constat 2025 et objectifs",
+    "unit": "TWh",
+    "data": [
+     [
+      "2025 (réel)",
+      29.4
+     ],
+     [
+      "2030 (objectif)",
+      52.7
+     ],
+     [
+      "2035 (au moins)",
+      68
+     ]
+    ]
+   },
+   "vv": [
+    {
+     "type": "steps",
+     "title": "Du classement à l’obligation de raccordement",
+     "data": [
+      "Réseau classé, sans opposition de la collectivité",
+      "Bâtiment dans le périmètre prioritaire",
+      "Neuf, extension ou chauffage remplacé au-delà du seuil",
+      "Raccordement, sauf dérogation accordée"
+     ]
+    }
+   ]
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Débat",
+   "h": "batiment",
+   "t": "Rénover d’un coup ou par gestes ? La France tranche, le débat reste ouvert",
+   "n": "Budget MaPrimeRénov’ : 3,2 Md€ en 2026, 2,1 Md€ en 2027",
+   "x": "## Ce qui a changé\n\nDepuis l’annonce du ministre du Logement Vincent Jeanbrun, le 9 décembre, MaPrimeRénov’ ne finance plus de nouveaux travaux isolés : elle est réservée aux rénovations d’ampleur. Celles-ci supposent un logement classé E, F ou G, au moins deux postes d’isolation, un chauffage décarboné et un gain de deux classes au diagnostic de performance énergétique (DPE). Certains gestes seuls, comme la pompe à chaleur air-eau ou le raccordement à un réseau de chaleur, restent aidés par les certificats d’économies d’énergie (CEE), financés par les fournisseurs d’énergie. Le budget de l’aide passe de 3,2 à 2,1 milliards d’euros.\n\n## Les arguments pour le global\n\nL’étude de référence, menée pour l’ADEME par Dorémi et Enertech et publiée début 2021, porte sur les maisons d’avant 1982. Elle conclut qu’atteindre le niveau bâtiment basse consommation en quatre étapes ou plus est peu réaliste à coût acceptable. Selon ses calculs, des travaux successifs, même performants poste par poste, laissent une consommation environ 30 % plus élevée en trois ou quatre étapes, et jusqu’à 60 % en six. La raison tient aux interfaces (ponts thermiques, étanchéité à l’air) et aux interactions : une ventilation oubliée expose à l’humidité, un générateur dimensionné avant l’isolation reste trop gros.\n\nLes mesures vont dans le même sens pour le geste isolé. Le service statistique du ministère (SDES) et l’Insee ont suivi les compteurs de maisons isolées avec des aides, comparées à des maisons non isolées. Après révision, en septembre 2026, la baisse est de 5 % pour l’électricité et de 6,6 % pour le gaz, soit environ 42 % du gain conventionnel.\n\n[schéma 1]\n\n## Les arguments pour le parcours par étapes\n\nLa Capeb, qui représente les artisans, défend un parcours progressif et lisible : peu de ménages peuvent financer et supporter un chantier complet en une fois. La Fédération française du bâtiment dénonce des règles instables, et doute que les CEE, dont les textes d’application n’étaient pas tous publiés, compensent la perte. L’UFC-Que Choisir juge le recentrage bon sur le papier, mais le soupçonne de viser d’abord des économies budgétaires : l’accès au parcours global n’est pas assoupli et son enveloppe recule d’environ 30 %. L’étude ADEME elle-même n’exclut pas deux ou trois étapes, à condition de grouper quatre ou cinq postes dans la première et de planifier l’ensemble dès le départ.\n\n[schéma 2]\n\n## Ce qui reste indécidable\n\nLa mesure du SDES ne porte que sur l’isolation de maisons occupées par leurs propriétaires, sans changement de chauffage, et ses effectifs sont trop faibles pour juger les bouquets de travaux. Elle ne prouve donc pas que le global tient mieux ses promesses : elle montre que le gain calculé d’un geste est très surestimé. Reste aussi une question de politique publique, que la physique ne règle pas : vaut-il mieux des rénovations complètes et peu nombreuses, ou beaucoup de gestes modestes ?\n\n## Pour un bureau d’études\n\nMême quand l’aide impose le global, le chantier peut être phasé. Il est utile de simuler l’état final d’abord, puis chaque étape intermédiaire, avec ses risques (condensation, surdimensionnement, surchauffe), et de présenter les gains avec des scénarios d’usage calés sur les factures plutôt que sur le seul calcul conventionnel.",
+   "r": "Le global évite les interfaces ratées ; l’étape par étape colle aux budgets. Les mesures disponibles ne départagent pas encore les deux.",
+   "m": "Un bâtiment se rénove comme on habille quelqu’un en hiver : un bonnet seul aide, mais la tenue se pense en entier.",
+   "p": "L’étude ADEME repose en partie sur des calculs et associe Dorémi, promoteur de la rénovation complète. La Capeb et la FFB défendent aussi l’activité de leurs adhérents. Et le gain conventionnel pris pour référence est lui-même contesté.",
+   "q": "Après isolation aidée, quelle part du gain conventionnel les compteurs retrouvent-ils (SDES, révision 2026) ?",
+   "a": "Environ 42 % : baisse mesurée de 5 % en électricité et 6,6 % en gaz.",
+   "u": "https://www.statistiques.developpement-durable.gouv.fr/effets-de-lisolation-thermique-des-logements-sur-la-consommation-reelle-denergie-residentielle",
+   "s": "SDES, 2025, révisé en septembre 2026",
+   "l": [
+    [
+     "Selectra : détail de la révision",
+     "https://selectra.info/energie/actualites/marche/isolation-maison-baisse-facture-5-pct-sdes-revise"
+    ],
+    [
+     "ADEME : rénovation par étapes",
+     "https://www.batiactu.com/etudes/20210125-155703-rapport-renovations-performantes-par-etapes-2021.pdf"
+    ],
+    [
+     "Que Choisir : fin du monogeste",
+     "https://www.quechoisir.org/actualite-renovation-energetique-le-parcours-monogeste-est-supprime-de-maprimerenov-n180100/"
+    ],
+    [
+     "TPE Actu : FFB et Capeb",
+     "https://tpeactu.fr/2026/12/10/maprimerenov-2027-artisans-batiment-fin-aides-par-geste/"
+    ],
+    [
+     "Hello Watt : réactions de juillet",
+     "https://www.hellowatt.fr/blog/experts-suppression-maprimerenov-geste/"
+    ]
+   ],
+   "vv": [
+    {
+     "type": "bar",
+     "title": "Gain annuel après isolation : calculé et mesuré, par logement",
+     "unit": "kWh/an",
+     "data": [
+      [
+       "Gaz calculé",
+       1900
+      ],
+      [
+       "Gaz mesuré",
+       800
+      ],
+      [
+       "Élec. calculé",
+       1200
+      ],
+      [
+       "Élec. mesuré",
+       500
+      ]
+     ]
+    },
+    {
+     "type": "vs",
+     "title": "Deux stratégies de rénovation",
+     "a": {
+      "t": "En une fois",
+      "l": [
+       "Interfaces traitées ensemble",
+       "Chauffage dimensionné sur l’état final",
+       "Coût et chantier concentrés",
+       "Moins de ménages en capacité de le faire"
+      ]
+     },
+     "b": {
+      "t": "Par étapes",
+      "l": [
+       "Dépense étalée dans le temps",
+       "Accessible aux artisans et aux ménages",
+       "Risque d’humidité et de surdimensionnement",
+       "Suite des travaux jamais garantie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Jargon",
+   "h": "batiment",
+   "t": "Effet prebound : on consomme moins que prévu avant même de rénover",
+   "n": "30 % sous le calcul en moyenne (3 400 logements allemands)",
+   "x": "## La définition\n\nL’effet « prebound », nommé en 2012 par Minna Sunikka-Blank et Ray Galvin, désigne l’écart entre la consommation de chauffage calculée par un certificat de performance et la consommation réelle, plus basse, d’un logement avant travaux. Les occupants des logements mal isolés ne chauffent pas tout, ni tout le temps : ils ferment des pièces, baissent la consigne, acceptent un confort moindre.\n\n## Les ordres de grandeur\n\nSur environ 3 400 logements allemands, les deux chercheurs trouvent une consommation inférieure de 30 % en moyenne au calcul, avec un écart qui grandit à mesure que la note calculée se dégrade. En France, le Conseil d’analyse économique a comparé en 2024 des données bancaires et des diagnostics. De la classe A-B à la classe G, la consommation théorique passe de 83 à 548 kWh par m² et par an, soit 560 % de plus. La consommation réelle n’augmente que de 86 %. Les auteurs attribuent environ deux tiers de l’écart aux comportements et un tiers aux erreurs de modélisation.\n\n## La confusion à éviter\n\nCe n’est pas l’effet rebond. Le rebond survient après les travaux, quand une partie du gain est reprise en confort, par exemple avec une consigne plus haute. Le prebound existe avant : la facture de départ étant déjà basse, on ne peut pas économiser une énergie qui n’était pas consommée. Les deux peuvent s’additionner et réduire le gain observé.\n\n## En pratique\n\nSur un audit, calez l’état initial sur les factures corrigées de la météo et sur les températures réellement tenues. Sinon, le temps de retour annoncé sera trop optimiste.",
+   "r": "Plus un logement est mal noté, plus sa consommation réelle tend à être inférieure au calcul : les gains promis s’en trouvent surestimés.",
+   "m": "On ne peut pas économiser le chauffage d’une chambre qu’on ne chauffait pas.",
+   "p": "Les chiffres français viennent de clients d’une seule banque et de diagnostics antérieurs à plusieurs réformes du DPE. La part entre comportement et erreur de calcul dépend des hypothèses des auteurs.",
+   "q": "Quelle différence entre effet prebound et effet rebond ?",
+   "a": "Le prebound : on consomme moins que le calcul avant travaux. Le rebond : on reprend une partie du gain en confort après travaux.",
+   "u": "https://www.researchgate.net/publication/239789807_Introducing_the_prebound_effect_The_gap_between_performance_and_actual_energy_consumption",
+   "s": "Sunikka-Blank et Galvin, Building Research & Inf., 2012",
+   "l": [
+    [
+     "CAE : Focus DPE",
+     "https://www.actual-immo.fr/wp-content/uploads/2024/02/rapport-dpe-janvier-2024-conseil-analyse-economique.pdf"
+    ],
+    [
+     "RAPPEL : données bancaires",
+     "https://www.precarite-energie.org/performance-energetique-du-logement-et-consommation-denergie-les-enseignements-des-donnees-bancaires/"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Hausse de consommation de la classe A-B à la classe G",
+    "unit": "%",
+    "data": [
+     [
+      "Calcul du DPE",
+      560
+     ],
+     [
+      "Calcul avec comportement",
+      400
+     ],
+     [
+      "Consommation mesurée",
+      86
+     ]
+    ]
+   }
+  }
+ ]
+}
