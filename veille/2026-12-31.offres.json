@@ -4,6 +4,23 @@
   {
    "c": "offres",
    "w": "offres",
+   "g": "Offre · 77",
+   "k": [
+    20,
+    28,
+    14,
+    5,
+    10
+   ],
+   "t": "Enedis — Data engineer confirmé, données spatiales du réseau",
+   "n": "Lyon · CDI · jusqu'à 10 jours de télétravail par mois · 50 000 à 72 000 €",
+   "x": "Bâtir de grands pipelines de données, surtout spatiales, pour fiabiliser plus de 25 millions d'adresses reliées aux points de livraison. Production, migration vers Databricks, mentorat. Python, PySpark, SQL, Kafka, GitLab CI.\n\nData engineering géospatial au cœur du réseau électrique, au niveau d'au moins cinq ans d'expérience. À vérifier : le poste est à Lyon avec un télétravail partiel, et le lien avec la thermique du bâtiment reste indirect.",
+   "u": "https://freehire.me/jobs/data-engineer-f-h-groupe-edf-grhbidk6",
+   "s": "freehire (Groupe EDF), 8 déc. 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
    "g": "Offre · 72",
    "k": [
     22,
