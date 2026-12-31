@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 72",
+   "k": [
+    22,
+    23,
+    12,
+    8,
+    7
+   ],
+   "t": "Artelys — Expert optimisation numérique",
+   "n": "Paris · CDI · jusqu'à 2 jours de télétravail par semaine",
+   "x": "Au sein de la R&D, concevoir et développer des solveurs d'optimisation robustes et performants (Knitro, Kalis, Crystal pour les systèmes énergétiques, PowSyBl). C/C++ ou Python, algorithmique HPC.\n\nAssocie calcul scientifique, développement logiciel et énergie ; accessible avec un doctorat ou cinq ans d'expérience. À vérifier : le niveau attendu en optimisation mathématique et la date de publication, non précisée.",
+   "u": "https://taleez.com/apply/expert-optimisation-numerique-f-h-paris-artelys-cdi",
+   "s": "Taleez (Artelys), date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 65",
+   "k": [
+    18,
+    23,
+    8,
+    7,
+    9
+   ],
+   "t": "Saint-Gobain — Ingénieur de recherche en IA et data science",
+   "n": "Aubervilliers · CDI · télétravail possible · 48 500 à 55 000 €",
+   "x": "Mener des projets de recherche appliquée : agents IA pour la R&D, machine learning, modèles probabilistes, optimisation et séries temporelles sur des données scientifiques et industrielles. Python, Azure apprécié.\n\nData et calcul scientifique dans un groupe de matériaux de construction. À vérifier : un doctorat est attendu, même si une solide expérience en recherche appliquée est étudiée, et le lien avec l'énergie du bâtiment n'est pas explicite.",
+   "u": "https://joinus.saint-gobain.com/fr/fra/red/p/65511/327972/ingenieure-de-recherche-en-ia-et-data-science-pour-la-rd-et-lindustrie-fh",
+   "s": "Site carrières Saint-Gobain, 21 oct. 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "À vérifier · 60",
+   "k": [
+    30,
+    15,
+    7,
+    3,
+    5
+   ],
+   "t": "GELSENWASSER — Data & Software Engineer, données énergie et bâtiment",
+   "n": "Gelsenkirchen (Allemagne) · contrat et télétravail non précisés",
+   "x": "Poste d'ingénieur data et logiciel consacré aux données d'énergie et de bâtiment chez un fournisseur régional d'énergie et d'eau. Le détail de la mission et des outils n'a pas pu être lu.\n\nL'intitulé croise directement bâtiment, énergie et data. À vérifier : la mission, le contrat, l'exigence d'allemand et la possibilité de travailler à distance.",
+   "u": "https://www.linkedin.com/jobs/view/4505834678",
+   "s": "Site carrières Gelsenwasser, 29 déc. 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 58",
+   "k": [
+    24,
+    18,
+    5,
+    4,
+    7
+   ],
+   "t": "Framatome — Ingénieur en mathématiques appliquées et modélisation multiphysique",
+   "n": "Lyon · CDI · télétravail non précisé · 42 500 à 46 000 €",
+   "x": "Construire des modèles multiéchelles et multiphysiques des transitoires de réacteurs nucléaires et développer un solveur couplé. Analyse numérique, éléments finis (FreeFEM, FEniCS), Python ou C++, métamodèles par IA.\n\nDu calcul scientifique exigeant appliqué à l'énergie. À vérifier : un doctorat en mathématiques est demandé, le poste est ouvert aux débutants et la thermique du bâtiment n'est pas concernée.",
+   "u": "https://freehire.me/jobs/ingenieur-e-en-mathematiques-appliquees-et-modelisation-pour-des-problemes-multiphysiques-f-h-framatome-p5smnrko",
+   "s": "freehire, 30 nov. 2026"
+  }
+ ]
+}
