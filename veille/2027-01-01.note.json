@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "L'essentiel",
+   "x": "- F-gas : depuis ce 1er janvier, une pompe à chaleur monobloc de 12 kW ou moins chargée d'un fluide de PRG 150 ou plus ne peut plus être mise sur le marché européen (sauf exigence de sécurité). Le R32, PRG 675, est concerné.\n- Photovoltaïque : le Conseil constitutionnel a validé le 30 décembre la résiliation des contrats d'achat de 2006-2010, échelonnée du 1er février au 1er novembre 2027, soit environ 222 000 contrats.\n- Pays-Bas : la compensation annuelle entre injection et soutirage a pris fin. Jusqu'en 2030, le surplus doit être payé au moins 50 % du prix de fourniture hors taxes.\n- Terrain : à Parly 2, une géothermie profonde de 35 M€ doit couvrir environ 75 % de la chaleur d'environ 9 000 équivalents-logements ; les économies annoncées restent à mesurer.",
+   "r": "Au 1er janvier 2027, le fluide frigorigène devient un critère d'éligibilité des PAC neuves, et deux modèles économiques du solaire sont remis en cause.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R0573",
+   "s": "Règlement (UE) 2024/573, EUR-Lex",
+   "l": [
+    [
+     "Gossement : loi de finances 2027",
+     "https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-conseil-constitutionnel-valide-leur-resiliation-et-la-loi-de-finances-pour-2027-est-publiee-que/"
+    ],
+    [
+     "Rijksoverheid (en néerlandais)",
+     "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling"
+    ],
+    [
+     "Ville du Chesnay : Géomy3",
+     "https://www.lechesnay-rocquencourt.fr/13-812/actualites/fiche/geomy3-le-chesnay-rocquencourt-passe-a-la-geothermie.htm"
+    ]
+   ]
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "1. F-gas : au 1er janvier, le R32 sort des petites PAC monobloc neuves",
+   "x": "## Le fait\nLe règlement (UE) 2024/573 du 7 février 2024 sur les gaz fluorés franchit ce 1er janvier 2027 sa marche la plus large pour le bâtiment. Son annexe IV interdit la mise sur le marché de plusieurs familles d'équipements selon le PRG (pouvoir de réchauffement global) de leur fluide. Le texte est directement applicable en France, sans transposition.\n\n## Ce qui tombe au 1er janvier 2027\n- Monobloc et autres systèmes autonomes de climatisation et PAC (hors refroidisseurs) jusqu'à 12 kW : PRG 150 ou plus interdit.\n- Les mêmes de plus de 12 kW à 50 kW : PRG 150 ou plus interdit.\n- Bi-blocs air-eau jusqu'à 12 kW : PRG 150 ou plus interdit.\n- Refroidisseurs jusqu'à 12 kW : PRG 150 ou plus interdit ; au-delà de 12 kW : 750 ou plus.\n\n## La suite du calendrier\n- 2029 : bi-blocs air-air jusqu'à 12 kW (seuil 150) et bi-blocs de plus de 12 kW (seuil 750).\n- 2030 : les autres systèmes autonomes (seuil 150).\n- 2032 : plus aucun gaz fluoré dans les monoblocs et refroidisseurs jusqu'à 12 kW, hors exigence de sécurité.\n- 2033 : bi-blocs de plus de 12 kW, seuil 150.\n- 2035 : plus aucun gaz fluoré dans les bi-blocs jusqu'à 12 kW.\n\n## Les limites de l'interdiction\nElle vise la première mise à disposition, pas l'usage : les machines en service restent réparables. Un appareil mis sur le marché légalement avant la date peut encore être vendu ; un an après l'échéance, le vendeur doit pouvoir le prouver. Une dérogation existe quand les règles de sécurité du site l'imposent : pour les monoblocs, le seuil remonte alors à 750. Un R32 à 675 passe donc dans ce seul cas, qui doit reposer sur une norme ou une règle, pas sur une préférence.\n\nLe propane (R290) est la principale réponse dans le résidentiel. Il est inflammable : la notice fixe des distances aux ouvertures et aux points bas, ce qui pèse sur l'implantation en cour, en balcon ou en toiture. D'après le bilan 2025 d'Uniclima rapporté par la presse, beaucoup de monoblocs de moins de 12 kW avaient déjà basculé.\n\n## Ce que ça change pour un bureau d'études\n- CCTP et DPGF : écrire le fluide et vérifier que la référence prescrite reste disponible. Un modèle R32 chiffré en 2026 peut n'exister que sur stock.\n- Simulation : reprendre les matrices de performance (puissance et COP selon les températures) de la machine réellement disponible, au lieu de garder celles du modèle R32.\n- ACV RE2020 : vérifier que la fiche environnementale utilisée correspond au fluide et à la charge de la nouvelle gamme.\n- Faisabilité : traiter tôt l'implantation, la sécurité et l'acoustique.\n\nReste à vérifier au cas par cas : le classement d'une machine réversible (PAC ou refroidisseur), qui change la ligne de l'annexe applicable.",
+   "r": "Depuis 2027, PAC monobloc jusqu'à 50 kW et bi-blocs air-eau jusqu'à 12 kW : le PRG doit être inférieur à 150, sauf exigence de sécurité.",
+   "p": "L'interdiction porte sur la mise sur le marché : le parc au R32 ou au R410A vivra encore des années, avec ses contrôles d'étanchéité et son approvisionnement en fluide.",
+   "q": "Quel seuil de PRG s'applique en 2027 à une PAC monobloc de 12 kW, et quelle dérogation existe ?",
+   "a": "PRG inférieur à 150 ; seuil porté à 750 seulement si les exigences de sécurité du site l'imposent.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R0573",
+   "s": "Règlement (UE) 2024/573, annexe IV",
+   "l": [
+    [
+     "Synthèse des échéances (en anglais, commercial)",
+     "https://egolog.ro/en/guides/heat-pumps-split-air-conditioning-f-gas-bans/"
+    ],
+    [
+     "JeChange : monoblocs (site comparateur)",
+     "https://www.jechange.fr/energie/electricite/news/pompe-a-chaleur-monobloc-2027-propane-modeles-en-rayon-changent"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Interdictions F-gas : les grandes marches",
+    "data": [
+     [
+      "1/1/2027",
+      "Monobloc ≤ 50 kW et air-eau bi-bloc ≤ 12 kW"
+     ],
+     [
+      "1/1/2029",
+      "Air-air bi-bloc ≤ 12 kW, bi-bloc > 12 kW"
+     ],
+     [
+      "1/1/2032",
+      "Monobloc ≤ 12 kW sans gaz fluoré"
+     ],
+     [
+      "1/1/2035",
+      "Bi-bloc ≤ 12 kW sans gaz fluoré"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "2. Contrats solaires 2006-2010 : la résiliation validée et publiée",
+   "x": "## Le fait\nPar sa décision n° 2026-919 DC du 30 décembre 2026, le Conseil constitutionnel a validé l'article 165 de la loi de finances pour 2027 (loi n° 2026-1330, publiée au Journal officiel du 31 décembre). Il met fin de plein droit aux contrats d'achat photovoltaïques dits S06 et S10, issus des arrêtés tarifaires de 2006 et 2010, en métropole continentale.\n\nLe motif retenu : ce tarif contenait une aide d'État jamais notifiée à la Commission européenne, ce que le Conseil d'État avait relevé en janvier 2023. Les contrats ne sont donc pas regardés comme légalement conclus, même si le producteur était de bonne foi.\n\n## Le calendrier\n- Au plus tard le 1er février 2027 : installations de 500 kWc et plus.\n- Au plus tard le 1er juillet 2027 : de 100 à moins de 500 kWc.\n- Au plus tard le 1er novembre 2027 : moins de 100 kWc.\n\n## Les chiffres\nSelon les données gouvernementales et sénatoriales reprises par la presse spécialisée en décembre : un peu plus de 222 000 contrats, dont 217 000 sous 100 kWc, environ 3,5 GWc, et 1,8 milliard d'euros de soutien en 2025. Le soutien moyen est d'environ 480 €/MWh, quand le solaire se vendait en moyenne autour de 30 €/MWh sur le marché en 2025.\n\n## Ce qui est proposé à la place\nSous 100 kWc, un nouveau contrat plafonné à 100 €/MWh jusqu'au terme initial. Avec un lien agricole attesté par le préfet, le dispositif va jusqu'à moins de 250 kWc. Les arrêtés fixant ces conditions n'étaient pas parus au 31 décembre. Au-delà, il faut trouver un acheteur ou autoconsommer. Pour les 500 kWc et plus, l'administration demande d'avoir contacté un acheteur avant le 22 janvier, faute de quoi l'injection devra cesser après le 31 janvier.\n\n## La suite\nLe Conseil n'exclut pas une action en responsabilité contre l'État, sans reconnaître de droit à indemnité. Chaque producteur doit agir individuellement : demande préalable, puis tribunal administratif. La filière annonce des recours.\n\nLe même article permet aussi de réduire, de 10 % au plus, les compensations versées à des producteurs soutenus lors des heures à prix négatifs, sous réserve de leur garantir une rémunération raisonnable du capital.\n\n## Ce que ça change pour un bureau d'études\n- Repérer les toitures S06 ou S10 dans les patrimoines étudiés : bailleurs, collectivités, exploitations agricoles.\n- Refaire le plan d'affaires avec 100 €/MWh au plus, ou un scénario d'autoconsommation fondé sur la courbe de charge mesurée.\n- Relire bail de toiture, prêt, maintenance et assurance, souvent adossés à l'ancien revenu.\n- Avant de rebrancher un onduleur ancien en autoconsommation, vérifier son état et le schéma électrique.",
+   "r": "Les contrats S06 et S10 s'arrêtent entre février et novembre 2027 ; sous 100 kWc, un contrat de remplacement plafonné à 100 €/MWh est prévu.",
+   "p": "Gain pour les finances publiques d'un côté, signal sur la stabilité des contrats de soutien de l'autre : le coût du capital des futurs projets dépend aussi de cette confiance.",
+   "q": "À quelle date s'arrête au plus tard un contrat S06 d'une installation de 36 kWc, et à quel prix maximal peut-il être remplacé ?",
+   "a": "Le 1er novembre 2027 (moins de 100 kWc) ; nouveau contrat plafonné à 100 €/MWh jusqu'au terme initial.",
+   "u": "https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-conseil-constitutionnel-valide-leur-resiliation-et-la-loi-de-finances-pour-2027-est-publiee-que/",
+   "s": "Cabinet Gossement, 31 décembre 2026",
+   "l": [
+    [
+     "Actu-Environnement : la décision",
+     "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4"
+    ],
+    [
+     "L'Echo du Solaire : les chiffres",
+     "https://www.lechodusolaire.fr/le-gouvernement-depose-un-amendement-pour-arreter-en-2027-les-222-000-contrats-solaires-de-2006-a-2010/"
+    ],
+    [
+     "Tecsol : les recours",
+     "https://tecsol-quotidien.fr/contrats-s06-et-s10-le-conseil-constitutionnel-valide-leur-resiliation-mais-ouvre-la-voie-a-des-recours-contre-letat/"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Soutien moyen des anciens contrats, nouveau plafond et marché",
+    "unit": "€/MWh",
+    "data": [
+     [
+      "Contrats 2006-2010",
+      480
+     ],
+     [
+      "Plafond du nouveau contrat",
+      100
+     ],
+     [
+      "Marché solaire 2025",
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "3. Ce 1er janvier : gaz, DPE, neuf, travaux aidés, régulation",
+   "x": "## Le fait\nPlusieurs règles changent en même temps ce 1er janvier 2027. Les principales pour un dossier en cours, d'après le ministère de l'Économie et les textes déjà présentés ici.\n\n## Prix et aides aux ménages\n- Gaz : le prix repère publié par la CRE passe de 206,26 à 214,37 €/MWh TTC, soit +3,9 %, environ 12 € sur la facture de janvier des offres indexées.\n- Chèque énergie : envoi à partir du 14 janvier, au lieu du 1er avril en 2026.\n- Éco-prêt à taux zéro : prolongé jusqu'à fin 2030 et élargi au confort d'été, avec les brasseurs d'air de plafond et les protections solaires mobiles.\n- Factures de gaz et d'électricité : prix du kWh et de l'abonnement affichés TTC.\n\n## Bâtiment neuf et existant\n- DPE : coefficient de conversion de l'électricité ramené de 1,9 à 1,7 (voir la veille du 26/12).\n- Logements neufs : plus d'équipement au gaz, même en appoint, pour les permis déposés à partir de ce jour (voir la veille du 29/12).\n- Régulation : exigée dans les logements neufs pour les permis et déclarations déposés à partir de ce jour. Dans l'existant, l'obligation de thermostat programmable est reportée au 1er janvier 2030.\n- Travaux aidés sous-traités : l'entreprise qui facture doit avoir son propre signe de qualité (voir la veille du 28/12).\n- MaPrimeRénov' : plus de nouveau dépôt pour un geste isolé (voir la veille du 26/12).\n\n## Solaire\n- Autoconsommation collective : la suppression de l'exonération d'accise figure bien dans la loi publiée le 31 décembre (voir la veille du 26/12). Un cabinet de conseil estime qu'elle s'applique dès ce 1er janvier, mais la loi n'écrit pas de date : à confirmer auprès du fournisseur. L'accise des ménages est de 30,62 €/MWh hors taxes depuis août 2026.\n- TVA à 5,5 % jusqu'à 9 kWc : depuis le 1er décembre 2026 (arrêté du 10 novembre), il faut en plus une tenue à la grêle (grêlons de 5 cm), un installateur qualifié et un système de gestion d'énergie pilotant au moins un appareil, sans quoi le taux réduit ne s'applique pas.\n\n## Ce que ça change pour un bureau d'études\n- Rapports d'audit : dater les hypothèses de prix et de coefficient, et ne pas comparer une étiquette de 2026 et une de 2027 sans le dire.\n- Coût global : tester le gaz avec le nouveau prix repère, en sensibilité et non comme prix de long terme.\n- Chiffrage photovoltaïque : ajouter le système de gestion d'énergie et vérifier le certificat des modules, valable 12 mois au plus.",
+   "r": "1er janvier 2027 : gaz repère à 214,37 €/MWh TTC, DPE électricité à 1,7, plus de gaz dans les logements neufs dont le permis est déposé.",
+   "p": "Un DPE qui s'améliore par le seul coefficient ne baisse aucune facture : dans un suivi de parc, isoler cet effet évite de compter comme rénovation ce qui n'est qu'une convention.",
+   "q": "Quelles trois conditions nouvelles la TVA à 5,5 % du photovoltaïque a-t-elle reçues au 1er décembre 2026 ?",
+   "a": "Résistance des modules à la grêle, installateur qualifié et système de gestion d'énergie pilotant au moins un appareil.",
+   "u": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027",
+   "s": "Ministère de l'Économie, fin 2026",
+   "l": [
+    [
+     "Énergie-info : factures et gaz",
+     "https://www.energie-info.fr/energie-ce-qui-change-au-1er-janvier-2027-sur-vos-factures/"
+    ],
+    [
+     "Que Choisir : thermostat",
+     "https://www.quechoisir.org/actualite-thermostat-programmable-l-obligation-d-equipement-bel-et-bien-reportee-a-2030-n173570/"
+    ],
+    [
+     "Qualit'EnR : TVA solaire",
+     "https://www.qualit-enr.org/tva-55-photovoltaique-ce-que-change-larrete-du-10-novembre-2026/"
+    ],
+    [
+     "EnerLexia : accise (cabinet)",
+     "https://enerlexia.fr/fin-exoneration-accise-acc-contrats-s06-s10.html"
+    ]
+   ]
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "4. Pays-Bas : la compensation annuelle du solaire prend fin",
+   "x": "## Le fait\nDepuis ce 1er janvier, les ménages néerlandais équipés de panneaux ne peuvent plus déduire les kWh injectés des kWh soutirés sur l'année (la « salderingsregeling »). La loi de suppression a été adoptée par le Sénat le 17 décembre 2024. Désormais, chaque kWh soutiré est payé au prix plein, taxes comprises, et chaque kWh injecté est rémunéré à part.\n\n## Les règles à partir de 2027\n- Jusqu'au 1er janvier 2030, la rémunération du surplus vaut au moins 50 % du prix de fourniture hors taxes.\n- Les fournisseurs peuvent facturer des frais d'injection, limités à leurs coûts réels et surveillés par l'autorité de la concurrence et de la consommation (ACM).\n- L'électricité consommée directement ne supporte ni fourniture, ni TVA, ni taxe énergie.\n\n## Un exemple chiffré\nCalcul d'un comparateur néerlandais, sur des prix supposés (0,22 €/kWh soutiré, 0,05 €/kWh injecté) : un foyer consomme 3 500 kWh, produit 3 000 kWh et en utilise 1 000 sur place. Avec compensation, il payait 110 € par an. Sans elle, 450 €, avant frais d'injection.\n\n## Pourquoi, et ce qui se passe\nLes raisons avancées par le gouvernement : un manque à gagner fiscal de quelques centaines de millions d'euros par an, un report de coûts sur les ménages sans panneaux, et la volonté d'encourager la consommation sur place pour soulager le réseau. Les foyers consomment aujourd'hui directement de l'ordre de 30 % de leur production (27 % selon le bureau d'analyse économique CPB, cité par la presse spécialisée). Les ventes de batteries domestiques ont plus que doublé en neuf mois selon l'institut Sunergy Research, cité début novembre. La rentabilité reste discutée : l'organisme public d'information Milieu Centraal juge qu'aux prix actuels une batterie ne se rembourse souvent pas.\n\n## Le parallèle français\nLa France n'a pas pratiqué cette compensation annuelle : le surplus y est vendu à un tarif distinct du prix d'achat, ce qui fait déjà de l'autoconsommation la variable qui compte. L'autoconsommation collective compense au pas de temps court, et sa fiscalité vient de se durcir.\n\n## Ce que ça change pour un bureau d'études\n- Ne jamais évaluer un projet avec un bilan annuel production moins consommation : il faut des profils horaires ou plus fins.\n- Tester la rentabilité sans batterie d'abord : déplacement de l'eau chaude, recharge, programmation, puis stockage.\n- Pour un outil appliqué à plusieurs pays, faire du mode de comptage un paramètre explicite.",
+   "r": "Sans compensation annuelle, la valeur d'un panneau dépend de ce qui est consommé au même moment : aux Pays-Bas, environ 30 % de la production seulement.",
+   "p": "La suppression protège les ménages sans panneaux d'un transfert de coûts, mais dégrade le retour de ceux qui ont investi sous l'ancienne règle. Les deux lectures sont défendables.",
+   "q": "Quel plancher de rémunération du surplus s'applique aux Pays-Bas après la fin de la compensation, et jusqu'à quand ?",
+   "a": "Au moins 50 % du prix de fourniture hors taxes, jusqu'au 1er janvier 2030.",
+   "u": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling",
+   "s": "Rijksoverheid (en néerlandais)",
+   "l": [
+    [
+     "Energievergelijker : exemple (en néerlandais, commercial)",
+     "https://www.energievergelijker.nl/zonnepanelen/salderingsregeling"
+    ],
+    [
+     "now.solar / Montel (en anglais)",
+     "https://now.solar/2026/12/17/dutch-solar-households-face-a-push-to-use-more-of-their-own-power-montelnews/"
+    ],
+    [
+     "ESS News : batteries (en anglais)",
+     "https://www.ess-news.com/2026/11/09/dutch-residential-battery-market-surges-ahead-of-net-metering-phaseout/"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Facture annuelle du foyer type (prix supposés, hors frais d'injection)",
+    "unit": "€/an",
+    "data": [
+     [
+      "Avec compensation",
+      110
+     ],
+     [
+      "Sans compensation",
+      450
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "Retour terrain : Parly 2, la géothermie profonde d'une copropriété géante",
+   "x": "## L'opération\nParly 2, au Chesnay-Rocquencourt (Yvelines), est une copropriété de la fin des années 1960 : 278 bâtiments et environ 7 500 logements, desservis par un réseau privé de chaleur de 20 km. La centrale Géomy3, inaugurée le 20 octobre 2026, puise dans l'aquifère du Dogger une eau à environ 62 °C, relevée par des pompes à chaleur, puis réinjectée.\n\n## Les chiffres\n- Vote : octobre 2022, à 57,6 % des tantièmes ; contrat de 28 ans.\n- Centrale, puits et raccordement : environ 35 M€, portés par la société Géomy3 (Engie Solutions 75 %, Département 14 %, Ville 6 %, Parly 2 5 %).\n- Aide du Fonds chaleur de l'ADEME : 8,9 M€ (8,5 à 9 M€ selon les sources), soit environ 25 %.\n- Modernisation de trois chaudières et 29 sous-stations : près de 12 M€, payés par la copropriété sur 12 ans via les charges.\n- Chaleur renouvelable annoncée : 71 GWh par an, pour environ 9 000 équivalents-logements.\n- Performance : avant, une chaufferie au gaz ; après, environ 75 % de géothermie, le reste en gaz et électricité.\n- Émissions évitées annoncées : 18 500 t de CO2 par an.\n- Économie attendue sur les charges de chauffage : 10 à 20 % selon les sources, à partir de 2027.\n\n## Les ratios (calculés ici)\n- Investissement de la centrale : environ 3 900 € par équivalent-logement, dont environ 1 000 € d'aide.\n- Travaux côté copropriété : environ 1 600 € par logement.\n- Par MWh renouvelable annuel : environ 500 € d'investissement.\n\n## Lecture critique\nLes sources sont les porteurs du projet, la commune et le Département actionnaire, relayés par la presse : tous ont intérêt à la réussite. Rien n'est encore mesuré sur une année : la production d'eau chaude a démarré en juin 2026, le chauffage à l'automne.\n\nLe ratio d'émissions mérite un calcul : 18 500 t pour 71 GWh font 260 g de CO2 par kWh de chaleur. C'est à peu près le facteur du gaz (227 g par kWh consommé) divisé par un rendement de chaudière de 0,85 à 0,9. Le chiffre ressemble donc à une substitution brute du gaz, sans que l'on sache si l'électricité des pompes à chaleur et de forage est déduite. La méthode n'est pas publiée dans les sources consultées.\n\nLes chiffres divergent aussi : profondeur de 1 500 ou 1 700 m, part renouvelable présentée tantôt sur l'eau chaude, tantôt sur l'ensemble des besoins.\n\nLe gain vient du changement d'énergie, pas d'une baisse des besoins. Si l'enveloppe est rénovée ensuite, les volumes vendus baisseront alors que l'investissement reste à amortir sur 28 ans : c'est le point à surveiller dans la structure du prix de la chaleur (part fixe et part variable). Le gaz d'appoint, environ un quart, reste exposé aux prix et à l'ETS2.\n\n## Ce qu'un bureau d'études en retient\n- Vérifier le rapport entre chaleur livrée et longueur de réseau (voir la densité thermique, veille du 30/12) : environ 95 GWh au total (71 divisés par 0,75) sur 20 km donneraient près de 5 MWh par mètre, si ces 20 km sont bien des mètres de tranchée.\n- Dimensionner la géothermie en base et chiffrer séparément l'appoint.\n- Prévoir dès le contrat une trajectoire de rénovation et des températures de réseau plus basses.",
+   "r": "Géothermie profonde à Parly 2 : environ 35 M€, 71 GWh renouvelables par an et 10 à 20 % d'économie annoncée, encore à mesurer.",
+   "p": "Un grand réseau privé permet ce que 7 500 logements isolés ne pourraient pas financer. En contrepartie, la copropriété s'engage sur 28 ans, au-delà de l'horizon de beaucoup de copropriétaires.",
+   "q": "Pourquoi 260 gCO2 évités par kWh de géothermie suggèrent-ils une substitution brute du gaz ?",
+   "a": "227 g par kWh de gaz divisés par un rendement de 0,85 à 0,9 donnent environ 250 à 270 g par kWh de chaleur, sans déduction visible de l'électricité consommée.",
+   "u": "https://www.lechesnay-rocquencourt.fr/13-812/actualites/fiche/geomy3-le-chesnay-rocquencourt-passe-a-la-geothermie.htm",
+   "s": "Ville du Chesnay-Rocquencourt, 21 octobre 2026",
+   "l": [
+    [
+     "Département des Yvelines",
+     "https://www.yvelines.fr/actualites/mon-departement/le-departement-mise-sur-la-geothermie-pour-accelerer-la-transition-energetique-de-son-territoire/"
+    ],
+    [
+     "Temps Réel 78",
+     "https://tr78.fr/2026/10/21/au-chesnay-rocquencourt-la-geothermie-allege-la-facture-des-habitants-de-la-copropriete-de-parly-2/"
+    ],
+    [
+     "La Clé publique",
+     "https://laclepublique.fr/yvelines/articles/2026/2026-10-26-geothermie-parly-deux/"
+    ],
+    [
+     "Batiweb",
+     "https://www.batiweb.com/actualites/renovation-energetique/parly2-geothermie-copropriete-yvelines-48887"
+    ]
+   ],
+   "v": {
+    "type": "part",
+    "title": "Part de géothermie annoncée dans la chaleur du réseau",
+    "value": 75,
+    "total": 100,
+    "label": "géothermie ; le reste en gaz et électricité"
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "Recherche : les batteries créent-elles vraiment de nouvelles pointes ?",
+   "x": "## La référence\nLion Hirth (Hertie School et Neon, Berlin), « The overlooked price feedback: Why simulations overstate distribution grid peaks from home batteries under real-time pricing », prépublication arXiv 2609.35111, version du 23 novembre 2026. Un seul auteur, pas de revue indiquée.\n\n## La question\nQuand beaucoup de batteries domestiques suivent le même prix horaire, elles chargent ensemble et peuvent créer une pointe sur le réseau local. Beaucoup de simulations le montrent. Mais elles prennent le prix de gros comme une donnée, alors qu'une charge massive le fait monter et réduit l'intérêt de charger à ce moment.\n\n## La méthode\nRevue de 19 études (18 simulations, une expérimentation), dont aucune ne rend le prix dépendant des batteries. Puis simulation de 100 maisons allemandes, au pas horaire sur 2025, avec les variantes suivantes :\n- la moitié avec 8 kWc de photovoltaïque ;\n- batteries de 8 kWh et 4 kW, rendement aller-retour de 90 %, pilotage à prévision parfaite ;\n- taux d'équipement de 0 à 50 % ;\n- prix exogène, ou prix de gros fonction de la demande nette, calée sur le marché allemand ;\n- sensibilités : taille des batteries, concentration locale, courbe de prix, profils mesurés, véhicules électriques.\n\n## Les résultats\n- Pointe de soutirage avec la moitié des foyers équipés : +83 % à prix fixe, −6 % quand le prix réagit.\n- Les nouvelles pointes apparaissent à prix fixe dès 15 à 20 % d'équipement.\n- Les heures de synchronisation totale passent de 169 à 7.\n- Véhicules électriques à 50 % : +324 % à prix fixe, +24 % avec rétroaction.\n\n## La contrepartie\nLa rétroaction n'est pas une garantie. Avec des batteries doublées (16 kWh, 8 kW), la pointe monte de 12 % même quand le prix réagit. Quand les batteries se concentrent dans certains quartiers, elle peut atteindre +24 %, car le prix national ne voit pas la congestion locale. Avec des profils mesurés au lieu de profils synthétiques, un jeu de données donne +23 %. Les limites : prévision parfaite, prix en forme réduite, un seul pays et une seule année.\n\n## La conclusion de l'auteur\nLes études à prix fixe surestiment les pointes locales et pourraient conduire à surdimensionner les réseaux. La tarification dynamique réduit le besoin d'instruments dédiés, sans le supprimer là où les équipements se regroupent.\n\n## Pour un modélisateur\n1. Dès qu'un modèle simule des flexibilités nombreuses, préciser si le prix est exogène. Pour un petit quartier, l'hypothèse tient à l'échelle du marché, mais seulement si le reste du pays ne fait pas la même chose.\n2. Tester la concentration : une moyenne nationale ne dit rien du transformateur où un lotissement s'équipe d'un coup.\n3. Comparer profils synthétiques et profils mesurés : le signe du résultat peut changer.",
+   "r": "Faire réagir le prix au pilotage des batteries change la pointe simulée de +83 % à −6 % ; la concentration locale reste le point faible.",
+   "p": "Résultat d'un auteur seul, non encore évalué par des pairs : une hypothèse solide à tester, pas une règle de dimensionnement.",
+   "q": "Pourquoi une simulation à prix exogène exagère-t-elle la pointe créée par les batteries ?",
+   "a": "Toutes chargent sur les mêmes heures bon marché, alors qu'en réalité leur charge ferait monter le prix et les disperserait.",
+   "u": "https://arxiv.org/pdf/2609.35111",
+   "s": "Hirth, arXiv 2609.35111, 23 novembre 2026",
+   "l": [
+    [
+     "Résumé arXiv (en anglais, traduit)",
+     "https://arxiv.org/abs/2609.35111"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "Pointe de soutirage, moitié des foyers avec batterie",
+    "a": {
+     "t": "Prix fixé d'avance",
+     "l": [
+      "+83 % sur la pointe",
+      "169 heures de synchronisation totale"
+     ]
+    },
+    "b": {
+     "t": "Prix qui réagit",
+     "l": [
+      "−6 % sur la pointe",
+      "7 heures de synchronisation totale"
+     ]
+    }
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "Jargon : PRG et tonne équivalent CO2 d'un fluide frigorigène",
+   "x": "## La définition\nLe PRG, pouvoir de réchauffement global (GWP en anglais), compare le réchauffement causé par 1 kg d'un gaz à celui de 1 kg de CO2, sur 100 ans sauf mention contraire. La tonne équivalent CO2 d'une charge est sa masse en tonnes multipliée par son PRG. Pour un mélange, le règlement F-gas prend la moyenne des PRG pondérée par les masses.\n\n## Les ordres de grandeur\n- R410A (moitié R32, moitié R125) : environ 2 090.\n- R32 : 675 sur 100 ans, 2 690 sur 20 ans.\n- R290, propane : 0,02 dans le règlement de 2024.\n- R600a, isobutane : compté pour 0.\n\n## Ce qui en découle\nLa charge en équivalent CO2 fixe le contrôle d'étanchéité des équipements à gaz fluorés (article 5), hors exemptions des systèmes hermétiques :\n- à partir de 5 t éq. CO2 : tous les 12 mois ;\n- à partir de 50 t : tous les 6 mois ;\n- à partir de 500 t : tous les 3 mois.\n\nCes fréquences sont divisées par deux avec un système de détection des fuites. Exemples : 3 kg de R32 pèsent 2,0 t, sous le seuil ; 8 kg pèsent 5,4 t, donc un contrôle annuel ; 3 kg de R410A pèsent déjà 6,3 t.\n\n## Le lien avec le calcul\nDans l'analyse de cycle de vie de la RE2020, le fluide compte dans l'indicateur carbone de la construction, par les fiches environnementales des équipements : charge initiale, fuites au fil des ans et fin de vie. Il ne compte pas dans l'Ic énergie (voir la veille du 29/12), qui suit les kWh consommés. Le DPE ne le regarde pas.\n\n## Le piège à connaître\nUn PRG n'est pas une performance. Un fluide à faible PRG ne donne pas forcément un meilleur SCOP, et le bilan complet additionne les fuites et les émissions de l'électricité consommée sur la durée de vie. Autre piège : comparer des valeurs de sources différentes. Le propane est souvent cité à 3, d'après d'anciens rapports du GIEC, contre 0,02 dans le règlement ; et l'horizon de 20 ans multiplie par quatre le PRG du R32. Dans un tableau, écrire toujours la source et l'horizon.",
+   "r": "Tonne équivalent CO2 = masse de fluide en tonnes × PRG ; à partir de 5 t éq. CO2 de gaz fluoré, le contrôle d'étanchéité devient obligatoire.",
+   "p": "Le seuil réglementaire de 150 porte sur le PRG à 100 ans : un choix de convention qui atténue le poids des gaz à courte durée de vie.",
+   "q": "Combien de tonnes équivalent CO2 pèsent 8 kg de R32, et quelle conséquence ?",
+   "a": "8 kg × 675 = 5,4 t éq. CO2 : contrôle d'étanchéité tous les 12 mois (24 avec détection), sauf exemption.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R0573",
+   "s": "Règlement (UE) 2024/573, art. 3 et 5",
+   "l": [
+    [
+     "JeChange : valeurs usuelles (comparateur)",
+     "https://www.jechange.fr/energie/electricite/news/pompe-a-chaleur-monobloc-2027-propane-modeles-en-rayon-changent"
+    ]
+   ]
+  }
+ ]
+}
