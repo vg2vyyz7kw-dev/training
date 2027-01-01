@@ -1,0 +1,107 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 86",
+   "k": [
+    31,
+    27,
+    12,
+    9,
+    7
+   ],
+   "t": "CSTB — Data scientist et analyste confirmé",
+   "n": "Champs-sur-Marne · CDI · jusqu'à 3 jours de télétravail",
+   "x": "Analyse de grands jeux de données, indicateurs et modèles de prédiction des caractéristiques du parc bâti, contribution à la base de données nationale des bâtiments (BDNB). Python, SQL, scikit-learn, PyTorch ; dbt, Dagster et PostGIS appréciés.\nIntéressant : données du bâtiment, géospatial et mise en production réunis, dès 3 ans d'expérience. À vérifier : la date de publication, absente de la page.",
+   "u": "https://www.glassdoor.fr/job-listing/data-scientist-et-analyst-confirm%C3%A9-centre-scientifique-et-technique-du-b%C3%A2timent-JV_IC2957097_KO0,34_KE35,79.htm?jl=1010257522266",
+   "s": "Glassdoor · date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 83",
+   "k": [
+    31,
+    28,
+    13,
+    6,
+    5
+   ],
+   "t": "Currentt — AI / ML Engineer, Smart Energy Systems",
+   "n": "Amsterdam · temps plein · hybride",
+   "x": "Développement de bout en bout du moteur de prévision et d'optimisation : production solaire, consommation, recharge, pompes à chaleur, batteries et stockage thermique. Python, TypeScript, PostgreSQL, Google Cloud ; MILP ou MPC.\nIntéressant : modélisation énergétique et mise en production dans un même poste. Anglais exigé, néerlandais apprécié. À vérifier : la nature exacte du contrat et le salaire, non chiffré.",
+   "u": "https://freehire.me/jobs/ai-ml-engineer-smart-energy-systems-currentt-s4z6pwgm",
+   "s": "freehire (relais LinkedIn) · vers le 30/12/2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 83",
+   "k": [
+    31,
+    28,
+    13,
+    5,
+    6
+   ],
+   "t": "GELSENWASSER — Data & Software Engineer, données énergie et bâtiment",
+   "n": "Gelsenkirchen (Allemagne) · lieu de travail flexible",
+   "x": "Solutions d'analyse et de prévision sur séries temporelles pour communes, régies et exploitants de bâtiments : anomalies, courbes de charge, maintenance prédictive, interfaces. Python, SQL, Git, API REST, MQTT ; Azure et BACnet appréciés.\nIntéressant : données d'énergie et de bâtiments avec un vrai contenu logiciel. À vérifier : le type de contrat, le niveau d'allemand attendu et la part de télétravail possible depuis la France.",
+   "u": "https://www.gelsenwasser.de/unternehmen/arbeiten-bei-gelsenwasser/stellenangebote",
+   "s": "Site carrières Gelsenwasser · mis à jour 29/12/2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 76",
+   "k": [
+    27,
+    21,
+    14,
+    6,
+    8
+   ],
+   "t": "ENGIE Laborelec — Solar Performance & Modelling Engineer",
+   "n": "Linkebeek (Belgique) · CDI · jusqu'à 2 jours de télétravail",
+   "x": "Analyse de performance de parcs photovoltaïques, modélisation du productible, projets de R&D et opérationnels, outils en Python à partir des données d'exploitation. PVsyst est un atout ; un à deux voyages d'une semaine par an.\nIntéressant : modélisation physique et analyse de données en énergie, pour 3 à 5 ans d'expérience. À vérifier : le salaire, non affiché, et l'installation en Belgique.",
+   "u": "https://jobs.engie.com/job/Solar-Performance-&-Modelling-Engineer/69192-en_US/",
+   "s": "Site carrières ENGIE · 26/11/2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 74",
+   "k": [
+    22,
+    23,
+    14,
+    8,
+    7
+   ],
+   "t": "Artelys — Consultant sénior en recherche opérationnelle",
+   "n": "Paris · CDI · jusqu'à 2 jours de télétravail",
+   "x": "Formulation et résolution de problèmes d'optimisation, intégration des algorithmes dans des logiciels, industrialisation et maintenance d'outils d'aide à la décision. Python, Java ou C++, solveurs d'optimisation.\nIntéressant : calcul scientifique appliqué, la connaissance des systèmes électriques étant valorisée ; 3 ans d'expérience demandés. À vérifier : la part réelle des projets énergie et la date de publication.",
+   "u": "https://taleez.com/apply/consultant-senior-en-recherche-operationnelle-f-h-paris-artelys-cdi",
+   "s": "Taleez (Artelys) · date non précisée"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 60",
+   "k": [
+    8,
+    24,
+    14,
+    7,
+    7
+   ],
+   "t": "Air Liquide — AI & Data Engineer (Machine Learning)",
+   "n": "Paris · contrat et télétravail non précisés",
+   "x": "Chaînes MLOps de bout en bout : environnements pour les équipes de data science, déploiement, suivi et réentraînement des modèles, formation d'autres ingénieurs. Python, AWS, GCP, MLflow, Airflow, SageMaker, Docker, CI/CD.\nIntéressant : fort contenu de mise en production, à partir de 5 ans d'expérience, sans lien direct avec le bâtiment. À vérifier : le contrat, le télétravail et que l'offre est toujours ouverte.",
+   "u": "https://freehire.me/jobs/ai-data-engineer-machine-learning-h-f-airliquidehr-wkk6gcih",
+   "s": "freehire · 01/10/2026"
+  }
+ ]
+}
