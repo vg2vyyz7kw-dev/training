@@ -1,0 +1,182 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "politique",
+   "t": "Derniers vœux de Macron : un bilan défendu et un appel à voter en 2027",
+   "n": "Présidentielle les 11 et 25 avril 2027",
+   "x": "Le 31 décembre, Emmanuel Macron a prononcé ses dixièmes et derniers vœux de président, une allocution d’environ onze minutes. Il a défendu son bilan, tout en reconnaissant : « Nous n’avons pas tout réussi. J’en prends ma part. » Il a formulé trois souhaits : l’unité, la paix, avec le maintien du soutien à l’Ukraine, et la capacité de préparer l’avenir face au climat et à l’intelligence artificielle.\n\nIl ne peut pas se représenter après deux mandats d’affilée. Il appelle les Français à choisir son successeur « en conscience », voit dans ce vote un « acte de résistance » et promet de protéger le scrutin contre les ingérences et les manipulations. Son mandat s’achève le 13 mai.\n\nCe discours ouvre de fait l’année électorale : le premier tour est dans un peu plus de trois mois.",
+   "r": "Macron quitte l’Élysée en mai 2027 : ses derniers vœux défendent son bilan et lancent l’année présidentielle.",
+   "m": "Un capitaine qui rend compte de la traversée avant de passer la barre : il ne sera plus candidat, mais le bilan reste en débat.",
+   "p": "Les lectures divergent. Le Premier ministre Lecornu avertit qu’on sait ce qu’on perd, pas ce qu’on gagne. Jean-Luc Mélenchon appelle à « tout changer » et Fabien Roussel (PCF) juge le président « trop vu, trop entendu ».",
+   "q": "Quand auront lieu les deux tours de la présidentielle de 2027, et quand s’achève le mandat actuel ?",
+   "a": "Les 11 et 25 avril 2027 ; le mandat d’Emmanuel Macron s’achève le 13 mai.",
+   "u": "https://imazpress.com/france-monde/voeux-d-emmanuel-macron",
+   "s": "Imaz Press avec AFP, 1er janvier 2027",
+   "l": [
+    [
+     "L’Express via Orange",
+     "https://actu.orange.fr/politique/v-ux-presidentiels-emmanuel-macron-evoque-la-presidentielle-et-declare-que-le-vote-est-un-acte-de-resistance-l-express-via-6medias-CNT000002uk2IC.html"
+    ],
+    [
+     "Reuters via SCMP (en anglais)",
+     "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Les échéances de la fin de mandat",
+    "data": [
+     [
+      "31 déc. 2026",
+      "Derniers vœux"
+     ],
+     [
+      "11 avr. 2027",
+      "Premier tour"
+     ],
+     [
+      "25 avr. 2027",
+      "Second tour"
+     ],
+     [
+      "13 mai 2027",
+      "Fin du mandat"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "monde",
+   "t": "Iran : Trump dit qu’aucune frappe n’est imminente, Téhéran se dit prêt à la guerre",
+   "n": "Pétrole Brent : environ +6 % le 31 décembre 2026",
+   "x": "Des médias américains ont rapporté que Washington envisageait de reprendre des frappes massives contre l’Iran. Donald Trump a répondu que rien n’était « imminent », tout en jugeant que Téhéran « se conduit mal » et sans écarter l’option militaire. Le ministre iranien des Affaires étrangères, Abbas Araghtchi, affirme que son pays est prêt à la guerre et qu’une attaque menacerait toute la région.\n\nDans la nuit du 31, des explosions ont été signalées près de Bandar Abbas et sur l’île de Qeshm. Les États-Unis démentent avoir frappé et la cause restait inconnue.\n\nLa guerre, déclenchée fin février par des frappes américaines et israéliennes, est enlisée : ports iraniens sous blocus, pétroliers visés dans le détroit d’Ormuz. Un cessez-le-feu conclu en juin s’est effondré en quelques semaines. Le Qatar et Oman tentent une médiation.",
+   "r": "Dix mois après son début, la guerre avec l’Iran reste enlisée, et la seule rumeur de nouvelles frappes fait bondir le pétrole.",
+   "m": "Ormuz est le robinet du Golfe : quand on s’y menace, le prix du baril réagit avant même qu’un tir soit parti.",
+   "p": "L’information est très mouvante et les récits de guerre difficiles à vérifier : Reuters n’a pas pu confirmer que neuf pétroliers aient pris feu sur des mines, comme l’affirme l’Iran. « Rien d’imminent » ne vaut pas renoncement.",
+   "q": "Quels deux pays du Golfe tentent une médiation entre les États-Unis et l’Iran ?",
+   "a": "Le Qatar et Oman.",
+   "u": "https://www.investing.com/news/world-news/iran-says-new-us-attack-would-threaten-the-whole-region-5108530",
+   "s": "Reuters via Investing.com, 31 décembre 2026",
+   "l": [
+    [
+     "Iran International (en anglais)",
+     "https://www.iranintl.com/en/liveblog/202612267802"
+    ],
+    [
+     "Horseed Media : les explosions",
+     "https://horseedmedia.net/en/us-iran-deny-strikes-bandar-abbas/429900/"
+    ],
+    [
+     "Business Recorder : le pétrole",
+     "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+    ]
+   ],
+   "v": {
+    "type": "time",
+    "title": "Dix mois de guerre",
+    "data": [
+     [
+      "Fin févr. 2026",
+      "Frappes américaines et israéliennes"
+     ],
+     [
+      "Juin 2026",
+      "Cessez-le-feu, vite rompu"
+     ],
+     [
+      "31 déc.",
+      "Nouvelles frappes envisagées, Brent en hausse"
+     ],
+     [
+      "1er janv. 2027",
+      "Trump : rien d’imminent"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Économie",
+   "h": "politique",
+   "t": "Bourse de Paris : le CAC 40 finit 2026 en petite hausse, loin derrière l’Europe",
+   "n": "+2,80 % en 2026 pour le CAC 40, à 8 377,92 points",
+   "x": "Le CAC 40 a clos 2026 en hausse de 2,80 %, après 10,42 % en 2025. En Europe, l’indice large Stoxx 600 gagne environ 12 % et le FTSE 100 de Londres plus de 10 %.\n\nDerrière la moyenne, de grands écarts. Le luxe, poids lourd de la cote, s’effondre : LVMH perd environ 43 %, Hermès 44 %, Kering la moitié, sur fond de demande chinoise faible. Stellantis chute de près de 70 %. À l’inverse, STMicroelectronics gagne 86 %, porté par les investissements dans l’IA, et TotalEnergies 45 %, grâce au pétrole cher.\n\nDes analystes ajoutent une prime de risque française : doutes sur les finances publiques et incertitude politique avant la présidentielle.",
+   "r": "En 2026, Paris a décroché de l’Europe, plombé par le luxe, l’automobile et les doutes sur les finances françaises.",
+   "m": "Une moyenne de classe cache les notes : ici +86 % d’un côté, −70 % de l’autre, pour un petit +2,80 % au bulletin.",
+   "p": "Avec les dividendes réinvestis, le CAC 40 gagne 6,15 %. L’indice allemand DAX, lui, les inclut d’office : comparer les chiffres affichés sans vérifier la base fausse le match. Et une année ne dit rien de la suivante.",
+   "q": "Pourquoi ne peut-on pas comparer directement les chiffres affichés du CAC 40 et du DAX ?",
+   "a": "Le CAC 40 affiché exclut les dividendes, alors que le DAX les réinvestit.",
+   "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-l-annee-2026-en-modeste-hausse-et-a-la-traine-a-l-echelle-mondiale-afp-2bf28bf663db16f5ebb3457815e003c2399270af",
+   "s": "AFP via Bourse Direct, 31 décembre 2026",
+   "l": [
+    [
+     "FranceTransactions",
+     "https://www.francetransactions.com/actus/news-bourse/marches/bilan-bourse-2026.html"
+    ],
+    [
+     "France Épargne",
+     "https://www.france-epargne.fr/news/cac-40-paris-gagne-moins-de-3-en-2026-contre-pres-de-12-pour-les-actions-europeennes"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Variation des indices en 2026, hors dividendes",
+    "unit": "%",
+    "data": [
+     [
+      "CAC 40 (Paris)",
+      2.8
+     ],
+     [
+      "FTSE 100 (Londres)",
+      10.3
+     ],
+     [
+      "Stoxx Europe 600",
+      11.9
+     ]
+    ]
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Validation de données avec pandera : un contrat avant de calculer",
+   "x": "Une simulation qui reçoit une puissance négative ou un texte dans une colonne de nombres peut planter, ou pire, donner un résultat faux sans rien dire. La validation de données consiste à écrire ce qu’on attend d’un tableau, puis à le vérifier à l’entrée du traitement.\n\nEn Python, la bibliothèque pandera décrit ce contrat sous forme de schéma : les colonnes, leur type et des règles. Pour une courbe de charge, on écrit par exemple : schema = pa.DataFrameSchema({\"puissance_kw\": pa.Column(float, pa.Check.ge(0))}), puis schema.validate(df). ge(0) signifie « supérieur ou égal à 0 ».\n\nPar défaut, la validation s’arrête à la première erreur. Avec lazy=True, pandera contrôle tout puis renvoie la liste des échecs : colonne, règle, valeur fautive et ligne. Idéal pour dire d’un coup à un fournisseur de données ce qui cloche.",
+   "r": "Écris le contrat de tes données et vérifie-le à l’entrée : mieux vaut une erreur claire qu’un résultat faux et silencieux.",
+   "m": "Le contrôle à réception sur un chantier : on vérifie l’isolant sur le quai, pas après avoir fermé la cloison.",
+   "p": "Un schéma ne détecte que ce qu’on a pensé à écrire : une valeur plausible mais fausse passe. Et « puissance positive » serait faux pour un site qui injecte du photovoltaïque, si l’injection est comptée en négatif.",
+   "q": "Avec pandera, qu’apporte l’option lazy=True ?",
+   "a": "Toutes les règles sont vérifiées avant de lever l’erreur, qui liste tous les échecs au lieu du premier seulement.",
+   "u": "https://pandera.readthedocs.io/en/latest/",
+   "s": "Documentation pandera",
+   "l": [
+    [
+     "pandera : validation « lazy »",
+     "https://pandera.readthedocs.io/en/latest/lazy_validation.html"
+    ]
+   ],
+   "v": {
+    "type": "steps",
+    "title": "Valider avant de calculer",
+    "data": [
+     "Décrire colonnes, types et règles dans un schéma",
+     "Charger la courbe de charge",
+     "Valider avec lazy=True",
+     "Corriger ou écarter les lignes fautives",
+     "Lancer le calcul"
+    ]
+   }
+  }
+ ]
+}
