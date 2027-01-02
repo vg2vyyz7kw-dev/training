@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 67",
+   "k": [
+    27,
+    20,
+    7,
+    8,
+    5
+   ],
+   "t": "GazelEnergie — Energy data analyst",
+   "n": "Courbevoie · CDI · télétravail 1 à 2 jours par semaine",
+   "x": "Collecte, stockage et qualité de données internes et d'API, suivi de la production thermique, éolienne et solaire et des consommations, tableaux de bord pour les métiers. Python ou R, SQL, Power BI, Microsoft Fabric.\nDonnées énergie au cœur du poste, avec une part d'ingénierie de données. À vérifier : niveau demandé dès 1 an d'expérience, prise de poste annoncée au 3 janvier 2027, offre donc peut-être déjà pourvue.",
+   "u": "https://www.welcometothejungle.com/fr/companies/gazelenergie/jobs/energy-data-analyst-h-f_courbevoie_GAZEL_awYA0D7",
+   "s": "Welcome to the Jungle, vers mi-octobre 2026"
+  },
+  {
+   "c": "offres",
+   "w": "offres",
+   "g": "Offre · 56",
+   "k": [
+    8,
+    25,
+    11,
+    5,
+    7
+   ],
+   "t": "Theodo Data & AI — AI engineer",
+   "n": "Paris 17e · CDI · télétravail occasionnel",
+   "x": "Conception, mise en production et supervision de solutions d'IA classique et générative (prévision, vision, RAG, agents), avec parfois du data engineering. Expérience attendue sur un cloud AWS, GCP ou Azure.\nVrai contenu de mise en production, mais missions annoncées en santé, fintech, distribution et secteur public, sans lien affiché avec l'énergie. À vérifier : salaire, niveau attendu et rythme de télétravail.",
+   "u": "https://www.welcometothejungle.com/fr/companies/theododataia/jobs/ai-engineer-cdi-paris-theodo-data-ai_paris",
+   "s": "Welcome to the Jungle, date non précisée"
+  }
+ ]
+}
