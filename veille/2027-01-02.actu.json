@@ -1,0 +1,166 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "France",
+   "h": "batiment",
+   "t": "Tempête Éric : 550 000 foyers privés de courant vendredi soir",
+   "n": "550 000 foyers coupés le 1er janvier 2027 à 19 h 33",
+   "x": "La tempête Éric a traversé la France le 1er janvier, de la Bretagne le matin vers l’est dans la soirée. Les rafales ont atteint environ 177 km/h au Markstein, dans les Vosges, et 142 km/h au sommet de la tour Eiffel.\n\nÀ 19 h 33, Enedis comptait 550 000 foyers sans électricité, surtout dans la moitié nord et l’ouest, avec plus de 1 500 techniciens mobilisés. Au moins cinq personnes ont été blessées, dont deux grièvement. Le rail a aussi souffert : 500 à 700 arbres tombés sur les voies et des câbles d’alimentation des trains endommagés.\n\nLe vent n’était pas le seul risque : la Gironde et les Landes ont été placées en vigilance rouge pluie-inondation. Cet épisode rappelle qu’un réseau aérien est vulnérable aux chutes d’arbres et que la remise en service attend que les équipes puissent intervenir sans danger.",
+   "r": "Le 1er janvier, la tempête Éric a coupé le courant à 550 000 foyers et bloqué une partie du réseau ferroviaire.",
+   "m": "Un réseau aérien est comme une corde à linge tendue sous les arbres : il suffit d’une branche pour que tout un tronçon tombe.",
+   "p": "Ce bilan est provisoire : il date de vendredi soir, alors que la tempête n’était pas terminée. Un foyer coupé ne dit pas combien de temps dure la coupure, qui compte souvent plus que le pic.",
+   "q": "Combien de foyers étaient privés d’électricité vendredi soir à cause de la tempête Éric ?",
+   "a": "Environ 550 000 foyers, selon Enedis à 19 h 33 le 1er janvier 2027.",
+   "u": "https://www.meteoconsult.fr/actualites-meteo/2027-01-01/95667-suivi-tempete-eric-550-000-foyers-prives-d-electricite-rafales-tempetueuses-dans-l-est-avec-105-km-h-a-strasbourg",
+   "s": "Météo Consult, 1er janvier 2027",
+   "l": [
+    [
+     "CNEWS via Head Topics",
+     "https://fr.headtopics.com/news/temp-te-eric-cinq-blesses-dont-deux-grievement-et-550-000-91189080"
+    ],
+    [
+     "Euronews",
+     "https://fr.euronews.com/2027/01/01/tempete-eric-400-000-foyers-prives-delectricite-les-intemperies-se-poursuivent-en-france"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "Foyers sans électricité le 1er janvier",
+    "unit": "foyers",
+    "data": [
+     [
+      "Le matin",
+      52000
+     ],
+     [
+      "15 h",
+      400000
+     ],
+     [
+      "19 h 33",
+      550000
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Monde",
+   "h": "energie",
+   "t": "L’Union européenne ferme la porte au gaz naturel liquéfié russe",
+   "n": "17 Gm³ de GNL russe importés de janvier à novembre 2026",
+   "x": "Depuis le 1er janvier, l’Union européenne interdit le GNL russe, ce gaz refroidi jusqu’à devenir liquide et transporté par navire. Les contrats courts étaient déjà bannis depuis avril 2026 ; les contrats à long terme tombent à leur tour. Le gaz russe par gazoduc sous contrat ancien reste autorisé jusqu’au 30 septembre 2027.\n\nLe changement est important : de janvier à novembre 2026, la Russie était encore le deuxième fournisseur de GNL de l’Union, avec 15 % des importations, loin derrière les États-Unis (63 %). La France était la première destination des cargaisons de Yamal, le grand site arctique russe, reçues notamment à Dunkerque et à Montoir-de-Bretagne.\n\nLe calendrier est délicat. Les réserves de gaz européennes étaient à un niveau très bas pour la saison, un peu plus de la moitié fin décembre. Il faudra acheter davantage ailleurs, surtout sur le marché atlantique.",
+   "r": "Au 1er janvier 2027, l’Europe se prive du GNL russe, en plein hiver et avec des réserves basses ; le gazoduc suit à l’automne.",
+   "m": "On ferme un des robinets de la maison en janvier, quand le ballon de réserve n’est qu’à moitié plein.",
+   "p": "La Commission ne voit pas de risque immédiat pour l’approvisionnement ; un dirigeant d’Engie juge février et mars les plus exposés. Les partisans y voient moins d’argent pour la guerre russe, les inquiets un gaz plus cher et une dépendance accrue envers les États-Unis.",
+   "q": "Quel gaz russe reste autorisé dans l’Union après le 1er janvier 2027, et jusqu’à quand ?",
+   "a": "Le gaz par gazoduc sous contrat conclu avant le 17 juin 2025, jusqu’au 30 septembre 2027 (report possible au 1er novembre).",
+   "u": "https://theeuropeanpost.eu/european-affairs/russian-lng-ban-slams-the-long-contract-door-shut-at-new-year/",
+   "s": "The European Post, 28 décembre 2026",
+   "l": [
+    [
+     "LB.ua avec DW (en anglais)",
+     "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
+    ],
+    [
+     "France Épargne",
+     "https://www.france-epargne.fr/news/gnl-russe-interdit-au-1er-janvier-la-france-en-etait-la-premiere-destination-en-europe"
+    ]
+   ],
+   "v": {
+    "type": "bar",
+    "title": "GNL de Yamal reçu dans l’UE, janvier à novembre 2026",
+    "unit": "Mt",
+    "data": [
+     [
+      "France",
+      6.1
+     ],
+     [
+      "Belgique",
+      3.27
+     ],
+     [
+      "Espagne",
+      3.19
+     ],
+     [
+      "Pays-Bas",
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "c": "actu",
+   "w": "actu",
+   "g": "Science",
+   "h": "sciences",
+   "t": "Matière noire : un signal unique relance l’idée d’une cinquième force",
+   "n": "1 événement, 2,6 sigma (il en faut 5 pour une découverte)",
+   "x": "La matière noire ne brille pas et reste inconnue : on la devine par sa gravité. Pour la détecter, l’expérience LZ observe 10 tonnes de xénon liquide à environ 1,5 km sous terre, aux États-Unis, en guettant le choc d’une particule contre un noyau.\n\nEn septembre 2026, l’équipe a annoncé un choc inhabituellement énergique, que les bruits de fond connus expliquent mal. Le 14 décembre, le physicien italien Mattia Di Mauro a proposé dans Physical Review D une explication : la matière noire existerait en deux états de masses voisines, et une particule rapide pourrait passer à l’état le plus lourd en heurtant un noyau, grâce à une nouvelle force portée par une particule inconnue.\n\nCe serait une cinquième force, en plus de la gravité, de l’électromagnétisme et des deux forces nucléaires. Pour l’instant, c’est une hypothèse à tester, avec d’autres données de LZ, d’autres détecteurs et l’accélérateur du CERN.",
+   "r": "Un seul choc inexpliqué dans un détecteur de matière noire inspire des théories, mais ne prouve encore ni particule ni force.",
+   "m": "Une seule empreinte étrange dans la neige : de quoi chercher l’animal, pas de quoi annoncer une nouvelle espèce.",
+   "p": "L’équipe de LZ dit elle-même ne pas revendiquer la découverte de matière noire. Le signal peut venir d’un bruit de fond rare ou du hasard, et une théorie bâtie après coup sur un seul point doit encore faire des prédictions vérifiées.",
+   "q": "Pourquoi le signal observé par LZ ne compte-t-il pas comme une découverte ?",
+   "a": "C’est un seul événement, à 2,6 sigma, sous le seuil de 5 sigma exigé en physique.",
+   "u": "https://www.yahoo.com/news/science/articles/could-fifth-force-nature-research-174619954.html",
+   "s": "Yahoo News (en anglais), 1er janvier 2027",
+   "l": [
+    [
+     "Université Brown (en anglais)",
+     "https://www.brown.edu/news/2026-09-01/lz-dark-matter-results"
+    ]
+   ],
+   "v": {
+    "type": "vs",
+    "title": "Ce que l’on a, ce qui manque",
+    "a": {
+     "t": "Ce que l’on a",
+     "l": [
+      "Un choc très énergique sur un noyau",
+      "Des bruits de fond qui l’expliquent mal",
+      "Une théorie qui pourrait en rendre compte"
+     ]
+    },
+    "b": {
+     "t": "Ce qui manque",
+     "l": [
+      "D’autres événements du même type",
+      "Le seuil de 5 sigma",
+      "La particule portant la force supposée"
+     ]
+    }
+   }
+  },
+  {
+   "c": "travail",
+   "w": "actu",
+   "g": "Notion data",
+   "h": "data",
+   "t": "Orchestration : enchaîner les traitements dans le bon ordre, sans les surveiller",
+   "x": "Chaque nuit, il faut récupérer les courbes de charge, les contrôler, les croiser avec la météo puis calculer les indicateurs. Lancer ces scripts à la main, ou à heures fixes en espérant que le précédent a fini, casse vite.\n\nUn orchestrateur, comme Apache Airflow, décrit tout cela dans un DAG : un graphe de tâches avec un sens et sans boucle. On y déclare quand lancer l’ensemble et qui dépend de qui. En Python, importer >> controler >> calculer signifie que chaque tâche passe après la précédente. schedule=\"@daily\" demande une exécution par jour.\n\nOn peut aussi demander de réessayer une tâche qui échoue, par exemple avec retries à 2 si l’API du fournisseur ne répond pas. L’outil garde la trace de chaque exécution, ce qui montre où la chaîne s’est arrêtée. Une relance doit rester sans danger : c’est là que l’idempotence sert.",
+   "r": "Un orchestrateur lance les tâches dans l’ordre des dépendances, réessaie les échecs et montre où la chaîne a cassé.",
+   "m": "Le planning de chantier : on ne pose pas les cloisons avant l’isolant, et un retard se voit à l’étape précise.",
+   "p": "Pour un script unique et quotidien, un simple cron suffit souvent : un orchestrateur est un service de plus à installer et maintenir. Et une tâche « réussie » peut avoir produit des données fausses si personne ne les contrôle.",
+   "q": "Dans Airflow, que signifie a >> b entre deux tâches ?",
+   "a": "La tâche b dépend de a : elle s’exécute après elle.",
+   "u": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+   "s": "Documentation Apache Airflow",
+   "v": {
+    "type": "steps",
+    "title": "Un DAG de nuit pour des courbes de charge",
+    "data": [
+     "Importer les mesures de la veille",
+     "Contrôler le format et les valeurs",
+     "Joindre les données météo",
+     "Calculer consommations et alertes"
+    ]
+   }
+  }
+ ]
+}
