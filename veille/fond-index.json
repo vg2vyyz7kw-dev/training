@@ -59,6 +59,10 @@
   [
    "2027-01-01",
    "Homo erectus a vécu en forêt tropicale, bien plus tard qu’on ne le croyait"
+  ],
+  [
+   "2027-01-02",
+   "Un ver qui jette 61 % de son ADN en grandissant"
   ]
  ],
  "expressions": [
@@ -76,7 +80,9 @@
   "faire des gorges chaudes",
   "aux calendes grecques",
   "faire long feu",
-  "passer sous les fourches Caudines"
+  "passer sous les fourches Caudines",
+  "marcher sur les brisées de quelqu’un",
+  "rompre en visière"
  ],
  "mots": [
   "étiage",
@@ -88,7 +94,8 @@
   "concussion",
   "aubier",
   "palinodie",
-  "antienne"
+  "antienne",
+  "viatique"
  ],
  "concepts": [
   "L’effet Matthieu",
@@ -98,7 +105,9 @@
   "La fenêtre d’Overton",
   "La cohésion-tension",
   "L’embolie du xylème",
-  "L’effet nouveau départ"
+  "L’effet nouveau départ",
+  "Le volume d’éjection systolique",
+  "La biogenèse mitochondriale"
  ],
  "parcours": [
   [
@@ -106,6 +115,12 @@
    "arbres",
    1,
    "Comment un arbre fait monter l’eau à trente mètres sans pompe"
+  ],
+  [
+   "2027-01-02",
+   "effort",
+   1,
+   "Ce que l’endurance change dans le corps : cœur, vaisseaux, mitochondries"
   ]
  ]
 }

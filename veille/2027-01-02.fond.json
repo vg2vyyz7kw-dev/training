@@ -1,0 +1,218 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "c": "fond",
+   "w": "fond",
+   "g": "Parcours · Le corps à l’effort · 1/8",
+   "h": "corps",
+   "pc": "effort",
+   "pn": 1,
+   "pt": 8,
+   "t": "Ce que l’endurance change dans le corps : cœur, vaisseaux, mitochondries",
+   "r": "L’entraînement d’endurance agrandit toute la chaîne de l’oxygène : plus de sang, un cœur qui éjecte davantage, plus de capillaires et plus de mitochondries.",
+   "n": "Mitochondries : +23 % en moyenne (synthèse, 2024)",
+   "m": "Une ville qui s’agrandit : une pompe plus généreuse, des rues plus nombreuses jusqu’à chaque maison, et davantage de chaudières dans les maisons.",
+   "p": "Les moyennes cachent de grands écarts : après 20 semaines du même programme (étude HERITAGE), certains n’ont rien gagné quand d’autres ont gagné plus d’un litre d’oxygène par minute. L’hérédité y pèse, sans qu’on sache prédire la réponse d’une personne.",
+   "q": "Pourquoi le pouls au repos baisse-t-il avec l’entraînement d’endurance ?",
+   "a": "Le cœur éjecte plus de sang à chaque battement, il lui en faut donc moins pour le même débit. La part du nerf vague et celle du remodelage du nœud sinusal restent discutées.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11787188/",
+   "s": "Mølmen et al., Sports Medicine, 2024",
+   "l": [
+    [
+     "Arbab-Zadeh et al. : un an d’endurance et le cœur",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698012"
+    ],
+    [
+     "Joyner et Dominelli : ce qui limite la VO2max",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744147"
+    ],
+    [
+     "American College of Cardiology : le pouls lent (2021)",
+     "https://www.acc.org/latest-in-cardiology/articles/2021/02/18/13/20/mechanisms-underlying-sinoatrial-node-remodeling-in-response-to-endurance-training"
+    ],
+    [
+     "Étude de Dallas : suivi sur 40 ans",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814251/"
+    ],
+    [
+     "Endurance et fibrillation auriculaire : une revue",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11677941/"
+    ],
+    [
+     "L’arrêt de l’entraînement (Frontiers, 2020)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7593778"
+    ]
+   ],
+   "rf": [
+    {
+     "k": "livre",
+     "t": "Sport, 50 clés pour repenser votre endurance",
+     "a": "Stéphane Cascua",
+     "y": 2020,
+     "w": "Un livre grand public sur l’endurance, signé d’un docteur, chez Amphora.",
+     "u": "https://catalogue.bnf.fr/ark:/12148/cb466868041"
+    },
+    {
+     "k": "livre",
+     "t": "Pourquoi est-on penché dans les virages ? Le sport expliqué par les sciences en 40 questions",
+     "a": "Amandine Aftalion",
+     "y": 2023,
+     "w": "Quarante questions courtes pour voir ce que les sciences disent du sport (CNRS Éditions).",
+     "u": "https://www.bnf.fr/sites/default/files/2024-05/Bibliographie%20Sant%C3%A9%20et%20activit%C3%A9%20physique.pdf"
+    },
+    {
+     "k": "livre",
+     "t": "Physiologie du sport et de l’exercice",
+     "a": "Kenney, Wilmore et Costill",
+     "y": 2021,
+     "w": "Un manuel universitaire pour creuser chaque mécanisme (De Boeck).",
+     "u": "https://www.bnf.fr/sites/default/files/2024-05/Bibliographie%20Sant%C3%A9%20et%20activit%C3%A9%20physique.pdf"
+    }
+   ],
+   "v": {
+    "type": "steps",
+    "title": "La chaîne de l’oxygène que l’entraînement élargit",
+    "data": [
+     "Le sang se charge d’oxygène dans les poumons",
+     "Le cœur en éjecte davantage à chaque battement",
+     "Les capillaires le livrent au plus près des fibres",
+     "Les mitochondries l’utilisent pour produire l’ATP",
+     "L’ATP alimente la contraction du muscle"
+    ]
+   },
+   "vv": [
+    {
+     "type": "line",
+     "title": "Sang éjecté par battement pendant un an d’entraînement (12 sédentaires)",
+     "unit": "mL",
+     "data": [
+      [
+       "Départ",
+       79
+      ],
+      [
+       "3 mois",
+       85
+      ],
+      [
+       "6 mois",
+       89
+      ],
+      [
+       "9 mois",
+       97
+      ],
+      [
+       "12 mois",
+       98
+      ]
+     ]
+    },
+    {
+     "type": "bar",
+     "title": "Gains moyens avec l’endurance continue (Mølmen et al., 2024)",
+     "unit": "%",
+     "data": [
+      [
+       "Contenu mitochondrial",
+       22.7
+      ],
+      [
+       "Capillaires par fibre",
+       15
+      ],
+      [
+       "VO2max",
+       12.5
+      ]
+     ]
+    }
+   ],
+   "x": "## L’idée en une phrase\nS’entraîner en endurance, c’est agrandir toute la chaîne qui transporte l’oxygène de l’air jusqu’au muscle, puis multiplier au bout de cette chaîne les petites centrales qui le consomment.\n\n## Comment ça marche\nLe point de départ se sent dès la première côte : le cœur s’emballe, le souffle manque, les jambes brûlent. Un muscle qui travaille longtemps fabrique son énergie surtout avec de l’oxygène, et celui-ci doit être livré en continu. Il passe des poumons au sang, le cœur pousse ce sang, les artères le conduisent, de minuscules vaisseaux, les capillaires, le distribuent fibre par fibre, et à l’intérieur de chaque fibre les mitochondries s’en servent pour produire l’ATP (adénosine triphosphate), la molécule qui alimente directement la contraction. L’entraînement modifie presque chaque maillon.\nLe sang d’abord. Les premiers changements viennent du plasma, la partie liquide, dont le volume augmente vite, parfois dès une séance ; les globules rouges suivent beaucoup plus lentement, sur des mois. Avec plus de liquide à pomper, le cœur se remplit mieux entre deux battements.\nLe cœur ensuite. Sa pompe principale, le ventricule gauche, reçoit plus de sang, s’élargit, s’épaissit un peu et en éjecte davantage à chaque contraction. C’est le volume d’éjection. Le débit du cœur étant le produit de ce volume par la fréquence des battements, un même débit au repos s’obtient avec moins de coups : le pouls ralentit. À l’effort maximal, la fréquence ne monte pas plus haut qu’avant, et tout le gain de débit vient du volume éjecté.\n[schéma 1]\nLes vaisseaux. Dans le muscle entraîné, le réseau de capillaires se densifie. Le sang y circule au plus près des fibres, sur une plus grande surface d’échange. Le signal est en partie mécanique : le frottement répété d’un débit élevé sur la paroi interne des vaisseaux pousse celle-ci à se dilater et à se remodeler.\nLes mitochondries enfin. Chaque séance dérange l’équilibre de la fibre musculaire : réserves entamées, calcium libéré, rapport énergétique bousculé. Ces signaux activent des gènes, dont ceux que coordonne une protéine souvent présentée comme le chef d’orchestre, PGC-1α. La cellule fabrique alors davantage de mitochondries et d’enzymes. Elle brûle mieux les graisses, économise son sucre et accumule moins vite de lactate à une allure donnée.\n\n## Les repères à connaître\n- Au repos, le cœur d’un adulte fait circuler environ 4 à 5 litres de sang par minute. À l’effort maximal, des rameurs de haut niveau, de grand gabarit, dépassent 40 litres (Joyner et Dominelli, 2020).\n- VO2max, la consommation maximale d’oxygène, en millilitres par kilo et par minute : environ 35 à 50 chez un homme jeune normalement actif, à peu près 10 % de moins chez une femme, 70 à 85 chez l’élite masculine (même source). La troisième leçon y reviendra.\n- Une vaste synthèse de Mølmen et ses collègues (Sports Medicine, 2024 ; plus de 350 études) trouve en moyenne, avec un entraînement d’endurance continu : environ 23 % de contenu mitochondrial en plus, 15 % de capillaires en plus par fibre, 12 % de VO2max en plus.\n- Le délai est court : environ 13 % de mitochondries en plus après deux semaines, et l’essentiel des capillaires gagnés dans les quatre premières, selon la même synthèse. Ni l’âge ni le sexe n’y changent la réponse mitochondriale.\n[schéma 2]\n- Le cœur est plus lent à se transformer. Chez douze sédentaires de 29 ans en moyenne, suivis un an par une équipe de Dallas, la masse du ventricule gauche est passée de 168 à 203 grammes et le volume éjecté de 79 à 98 millilitres. La VO2max, elle, avait cessé de monter après six mois.\n\n## Sur le terrain\nEn course, à vélo ou en montagne, ces changements expliquent une sensation familière : après quelques semaines de sorties régulières, la même montée à la même allure se fait avec un cœur moins rapide et un souffle plus calme. Le moteur n’a pas seulement grossi, il tire mieux parti de chaque litre de sang.\nLe chemin inverse est rapide. Le volume de plasma peut commencer à baisser après deux jours sans activité. Après douze jours d’arrêt, le volume éjecté à l’effort recule d’environ 10 %. Les protéines des mitochondries se renouvellent avec une demi-vie d’à peu près une semaine, et une baisse des capillaires a été observée après quatre à huit semaines.\nLe grimpeur de bloc sollicite surtout des efforts brefs et intenses : les adaptations décrites ici concernent d’abord les muscles qui travaillent longtemps, et le cœur qui les alimente.\n\n## L’idée reçue\n« Les poumons se musclent et grandissent avec l’entraînement. » L’essoufflement donne cette impression, mais chez la plupart des gens ce qui fixe le plafond est ailleurs : le débit du cœur et la masse de globules rouges, donc la quantité d’oxygène livrée, comptent davantage. Les muscles de la respiration s’entraînent, la taille des poumons change peu. Autre raccourci : croire que les mitochondries font tout. Elles peuvent à peu près doubler avec un entraînement intense, pourtant des athlètes aux muscles comparables diffèrent nettement en VO2max.\nCe qui reste discuté : pourquoi le pouls des sportifs est si lent. L’explication classique invoque le nerf vague, le frein du système nerveux sur le cœur. Des travaux plus récents, chez l’animal et l’humain, montrent que le stimulateur naturel du cœur, le nœud sinusal, se modifie lui aussi. Les deux mécanismes pourraient se combiner. Autre débat : les années d’endurance intense s’accompagnent de davantage de fibrillation auriculaire, un trouble du rythme, surtout chez les hommes, sans que le seuil soit établi. Toute gêne ou palpitation relève d’un médecin.\n\n## À observer cette semaine\n- Au réveil, avant de se lever, trouver le pouls au poignet et compter les battements pendant une minute, trois matins de suite.\n- Monter ensuite un escalier d’un pas régulier, puis compter sur trente secondes et doubler.\n- S’arrêter, recompter une minute plus tard et noter la chute : un cœur entraîné revient en général plus vite au calme. Seule la comparaison avec soi-même a un sens, car le pouls varie aussi avec le sommeil, la chaleur, le stress ou une infection.\n\n## À dessiner\nEn quinze minutes, une fibre musculaire vue en coupe, comme un disque. Autour, quelques petits cercles pour les capillaires ; à l’intérieur, des haricots striés pour les mitochondries. Refaire à côté la même fibre « entraînée » : plus de cercles, plus de haricots. Deux flèches suivent le trajet de l’oxygène.\n\n## À raconter\nEn 1966, à Dallas, cinq hommes de 20 ans ont passé trois semaines au lit pour une expérience : leur VO2max a chuté de 27 %. Les chercheurs les ont revus trente puis quarante ans plus tard. Quarante ans après, leur capacité était tombée à peu près au niveau mesuré à la sortie de ces trois semaines de lit."
+  },
+  {
+   "c": "waw",
+   "w": "fond",
+   "g": "Effet waw",
+   "h": "sciences",
+   "t": "Un ver qui jette 61 % de son ADN en grandissant",
+   "r": "Chez le ver Auanema rhodense, les cellules du corps éliminent près des deux tiers du génome ; seules les futures cellules reproductrices gardent tout.",
+   "q": "Quelles cellules du ver Auanema rhodense conservent l’intégralité de son ADN ?",
+   "a": "Celles de la lignée reproductrice, qui donneront ovules et spermatozoïdes. Les cellules du corps éliminent environ 61 % du génome au début du développement.",
+   "u": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a",
+   "s": "Université de Warwick, PNAS, déc. 2026",
+   "l": [
+    [
+     "ScienceDaily : le ver qui efface son ADN",
+     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+    ],
+    [
+     "Nautilus : un petit ver encore plus étrange",
+     "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/"
+    ]
+   ],
+   "x": "## La découverte\nOn enseigne volontiers que toutes les cellules d’un même organisme portent le même ADN. Un ver presque invisible, Auanema rhodense, qui ne dépasse guère le millimètre, s’en affranchit de façon spectaculaire. Pendant son développement, il jette environ 61 % de son génome. Les cellules de son corps n’en gardent qu’environ 60 millions de lettres sur 180 millions. Seule la lignée qui donnera les ovules et les spermatozoïdes conserve tout. L’étude a paru en décembre 2026 dans les Proceedings of the National Academy of Sciences (PNAS), signée par des équipes de l’université de Warwick, de l’institut Wellcome Sanger et de Stanford.\n\n## Comment c’est possible\nLe tri commence quand l’embryon compte 12 cellules. Dans celles qui formeront le corps, les chromosomes sont coupés en 28 endroits précis : les extrémités tombent, ainsi qu’un grand segment au milieu, et les 7 chromosomes de départ en deviennent 14. Les morceaux écartés sont emballés dans de petits sacs hors du noyau. Vers 30 cellules, l’essentiel est fait. Ce qui part est surtout fait de longues séquences répétées ; on n’y trouve qu’environ 3 % des gènes du ver, pour la plupart des restes de « gènes sauteurs », ces séquences capables de se recopier ailleurs dans le génome, ici peu actives.\nL’affaire avait d’abord échappé aux chercheurs. Au premier séquençage, en 2019, la technique lisait mal les répétitions et le génome paraissait étrangement petit. Une relecture par longs fragments a fait réapparaître la partie manquante.\n\n## Ce que ça change\nD’autres vers éliminent un peu d’ADN, mais dans des proportions bien moindres : 0,6 à 2,3 % chez les espèces proches citées par l’équipe. Pourquoi celui-ci va-t-il si loin ? On l’ignore. Les auteurs avancent que le mécanisme de coupe serait apparu d’abord, et que les répétitions se seraient ensuite accumulées dans des zones vouées à la poubelle. Comprendre ces ciseaux pourrait un jour inspirer des outils pour retirer de grands pans d’un génome ; ce n’est pour l’instant qu’une piste."
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "marcher sur les brisées de quelqu’un",
+   "r": "Entrer en concurrence avec quelqu’un sur son propre terrain, ou empiéter sur un projet qu’il s’était réservé.",
+   "x": "Se mêler d’une affaire qu’un autre avait entreprise le premier, lui faire concurrence sur son domaine ; au sens ancien, aussi, suivre son exemple. Registre soutenu. On dit également « aller sur les brisées de ».\nExemple : « En proposant la même formation à la même clientèle, le nouveau cabinet marche sur les brisées de son ancien partenaire. »\nOrigine : un terme de chasse. Les brisées étaient de petites branches cassées que le veneur laissait au sol ou aux arbres pour marquer la voie d’un animal. S’y engager, c’était suivre la piste qu’un autre avait repérée.",
+   "q": "Que veut dire « marcher sur les brisées de quelqu’un » ?",
+   "a": "Lui faire concurrence sur un terrain qu’il avait occupé ou repéré le premier.",
+   "u": "https://dictionnaire-academie.fr/article/DNP1484"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Expression",
+   "h": "langue",
+   "t": "rompre en visière",
+   "r": "Contredire quelqu’un brusquement et en face, ou lui dire sans détour une chose désagréable.",
+   "x": "Attaquer ouvertement une personne ou une opinion, sans ménagement. L’Académie française signale l’expression comme figurée et vieillie : elle appartient à la langue littéraire.\nExemple : « Au milieu du dîner, elle rompit en visière à son oncle et déclara qu’elle ne croyait pas un mot de son récit. »\nOrigine : l’image vient des joutes médiévales : le chevalier brisait sa lance contre la visière, la partie du casque qui protégeait le visage de son adversaire. Le coup était porté de face, à la tête.",
+   "q": "Que veut dire « rompre en visière » à quelqu’un ?",
+   "a": "Le contredire ouvertement, ou lui dire en face et brusquement une chose désagréable.",
+   "u": "https://dictionnaire-academie.fr/article/A9R2887"
+  },
+  {
+   "c": "langue",
+   "w": "fond",
+   "g": "Mot",
+   "h": "langue",
+   "t": "viatique",
+   "r": "Ce qu’on emporte pour la route ; au figuré, ce qui aide à affronter une épreuve ou une nouvelle étape.",
+   "x": "Argent ou provisions remis à quelqu’un qui part en voyage ; au figuré, un soutien, un atout pour la suite. Dans le rite catholique, la communion portée à un mourant. Registre soutenu.\nExemple : « Il n’avait pour tout viatique qu’un carnet d’adresses et deux conseils de son ancien patron. »\nOrigine : du latin viaticum, « provisions de route », tiré de via, « le chemin ». Le même mot latin, pris plus tard au sens de « trajet », a donné l’italien viaggio et l’espagnol viaje.",
+   "q": "Que veut dire « viatique » ?",
+   "a": "Ce qu’on emporte pour un voyage ; au figuré, un soutien pour affronter la suite.",
+   "u": "https://www.lalanguefrancaise.com/dictionnaire/definition/viatique"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Notion de la leçon",
+   "h": "corps",
+   "t": "Le volume d’éjection systolique",
+   "r": "Quantité de sang que le ventricule gauche chasse dans l’aorte à chaque battement.",
+   "x": "C’est la différence entre le sang contenu dans le ventricule gauche quand il est rempli et ce qui y reste après la contraction. Multiplié par la fréquence cardiaque, il donne le débit du cœur.\nExemple : en un an d’entraînement, des sédentaires sont passés en moyenne de 79 à 98 millilitres par battement.\nÀ ne pas confondre : le débit cardiaque, qui se compte en litres par minute et additionne tous les battements.",
+   "q": "Comment calcule-t-on le débit du cœur à partir du volume d’éjection ?",
+   "a": "On multiplie le volume éjecté à chaque battement par le nombre de battements par minute.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698012"
+  },
+  {
+   "c": "idees",
+   "w": "fond",
+   "g": "Notion de la leçon",
+   "h": "corps",
+   "t": "La biogenèse mitochondriale",
+   "r": "Fabrication par la cellule de nouveau matériel mitochondrial, en réponse notamment à l’effort répété.",
+   "x": "La cellule augmente son contenu en mitochondries et en enzymes capables de produire de l’énergie avec de l’oxygène. Chaque séance envoie un signal ; c’est leur répétition qui construit le résultat.\nExemple : en 1967, le chercheur John Holloszy a fait courir des rongeurs pendant douze semaines : la capacité de leurs muscles à consommer de l’oxygène a à peu près doublé.\nÀ ne pas confondre : l’hypertrophie, le grossissement des fibres par ajout de protéines contractiles, qui accroît surtout la force.",
+   "q": "Qu’appelle-t-on la biogenèse mitochondriale ?",
+   "a": "La fabrication de nouveau matériel mitochondrial par la cellule, qui augmente sa capacité à produire de l’énergie avec de l’oxygène.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732442"
+  }
+ ]
+}
