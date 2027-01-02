@@ -1,0 +1,249 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "L'essentiel",
+   "x": "- Location : l'Assemblée a maintenu le calendrier G-F-E des passoires, mais avec six dérogations, dont un contrat de travaux signé avant 2030. Le Sénat réexamine le texte les 13 et 14 janvier : rien n'est encore en vigueur.\n- CEE : à partir du 1er février, associer une pompe à chaleur individuelle à un autre chauffage fait échouer le contrôle, sauf pour trois appareils d'appoint.\n- Allemagne : depuis le 1er janvier, le non résidentiel est classé de A à G sur un besoin calculé, et devra sortir de la classe G en 2030.\n- Terrain : à Rezé, 12 logements passés en chauffage hybride affichent 72 % de chaleur fournie par les PAC, un COP d'environ 3 et 37 % de consommation en moins sur l'année 2024.",
+   "r": "Le début 2027 remet la question de l'appoint au centre : ce qui accompagne une PAC décide à la fois de l'aide, de la performance et du gaz restant.",
+   "u": "https://www.portail-dpe.fr/loi-logement-adoptee-nouvelle-lecture-16-decembre-article-6-passoires-thermiques",
+   "s": "Synthèse, 2 janvier 2027",
+   "l": []
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "1. Passoires : le calendrier reste, six portes de sortie arrivent au Sénat",
+   "x": "## Le fait\nLe 16 décembre 2026, en nouvelle lecture du projet de loi « relance et décentralisation du logement », l'Assemblée nationale a adopté l'article 6 par 127 voix contre 99, puis l'ensemble du texte par 239 voix contre 54. La commission mixte paritaire avait échoué le 2 décembre. Ce n'est pas encore une loi : tant qu'elle n'est pas promulguée, le droit actuel s'applique sans dérogation nouvelle.\n\n## Ce que contient le texte de l'Assemblée\nLe calendrier de décence ne bouge pas : G depuis 2025, F au 1er janvier 2028, E en 2034. Un logement serait toutefois réputé décent malgré sa classe dans six cas :\n- contrat de travaux signé avant 2030 par un propriétaire seul : jusqu'à 3 ans, une fois les travaux commencés ou un acompte de 30 % justifié ;\n- contrat signé avant 2030 par le syndicat de copropriété : jusqu'à 5 ans ;\n- travaux impossibles (contraintes techniques, architecturales, patrimoniales ou refus administratif) ;\n- coût supérieur à 50 % de la valeur du bien, aides déduites, les travaux possibles sous ce seuil étant faits ;\n- refus de l'assemblée générale : 18 mois au plus ;\n- DPE collectif de l'immeuble atteignant la classe requise.\n\nPour les baux déjà en cours, un amendement fixe des échéances distinctes : G en 2028, F en 2031, E en 2037.\n\n## Les chiffres\n- 3,1 millions de résidences principales classées F ou G au 1er janvier 2026 selon l'Observatoire national de la rénovation énergétique, dont 841 000 dans le parc locatif privé.\n- Le passage du coefficient de l'électricité à 1,7 ce 1er janvier (voir la veille du 26/12) doit en sortir environ 294 000 de plus, sans travaux.\n- Le gouvernement estime que 650 000 à 700 000 logements seraient maintenus ou remis en location d'ici 2028.\n\n## La suite\nD'après la presse spécialisée : amendements en commission jusqu'au 4 janvier, examen en commission le 6, séance publique les 13 et 14 janvier. Le Sénat avait voté en juillet une version différente. En cas de désaccord persistant, le gouvernement peut donner le dernier mot à l'Assemblée, avant la suspension des travaux attendue fin février.\n\n## Ce que ça change pour un bureau d'études\n- Audit et DPE collectif prendraient un poids juridique direct : en copropriété, la classe de l'immeuble pourrait suffire à rendre un lot louable.\n- La dérogation pour coût suppose un chiffrage par scénario, avec un gain de classe à chaque palier : documenter les variantes écartées.\n- En outil de quartier ou de parc, ne plus traduire « F ou G » par « retiré de la location » : prévoir un scénario avec et sans dérogations.\n- Confort d'été : le Sénat l'avait ajouté à la définition de la rénovation performante ; à vérifier dans le texte final.",
+   "r": "Passoires : le calendrier G 2025, F 2028, E 2034 reste, mais un contrat de travaux signé avant 2030 suspendrait l'interdiction. Pas encore voté définitivement.",
+   "u": "https://www.portail-dpe.fr/loi-logement-adoptee-nouvelle-lecture-16-decembre-article-6-passoires-thermiques",
+   "s": "Portail DPE, décembre 2026",
+   "l": [
+    [
+     "Échec de la commission mixte (presse spécialisée)",
+     "https://immover.fr/journal/actualites/loi-relance-logement-echec-cmp-passoires-thermiques/"
+    ],
+    [
+     "Estimation du gouvernement, 1re lecture",
+     "https://www.portail-dpe.fr/loi-logement-adoptee-assemblee-passoires-thermiques-cmp"
+    ],
+    [
+     "Chiffres ONRE (AFP)",
+     "https://www.connaissancedesenergies.org/afp/les-reformes-du-dpe-auront-permis-de-supprimer-115-million-de-passoires-thermiques-dici-2027-261212"
+    ],
+    [
+     "Dossier du Sénat, 1re lecture",
+     "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement.html"
+    ]
+   ],
+   "p": "La baisse du nombre de passoires depuis 2024 vient surtout des changements de calcul. Le stock réglementaire et le stock thermique s'éloignent : un modèle territorial doit suivre les deux.",
+   "q": "Quelle échéance un contrat de travaux doit-il respecter pour ouvrir la dérogation votée par l'Assemblée ?",
+   "a": "Être signé avant 2030 : jusqu'à 3 ans de délai pour un propriétaire seul, 5 ans en copropriété. Texte non définitif.",
+   "v": {
+    "type": "time",
+    "title": "Parcours du texte",
+    "data": [
+     [
+      "2 déc.",
+      "Échec de la commission mixte"
+     ],
+     [
+      "16 déc.",
+      "Nouvelle lecture à l'Assemblée"
+     ],
+     [
+      "6 janv.",
+      "Commission au Sénat"
+     ],
+     [
+      "13-14 janv.",
+      "Séance au Sénat"
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "2. CEE : une PAC avec un autre chauffage ne passe plus le contrôle",
+   "x": "## Le fait\nUn arrêté du 28 décembre 2026, publié au Journal officiel du 31, remplace cinq fiches d'opérations standardisées des certificats d'économies d'énergie (CEE) et leurs règles de contrôle. Le texte officiel n'a pas pu être ouvert pour cette note : le détail ci-dessous repose sur un seul article de presse et reste à vérifier au Journal officiel. Un agenda d'avocats confirme seulement la révision de fiches au 1er février.\n\n## Les fiches concernées\n- BAR-TH-171 : pompe à chaleur air-eau ;\n- BAR-TH-172 : pompe à chaleur eau-eau ;\n- BAR-TH-113 : chaudière biomasse individuelle ;\n- BAR-TH-137 : raccordement d'un bâtiment résidentiel à un réseau de chaleur ;\n- BAR-TH-143 : système solaire combiné en métropole.\n\n## La règle nouvelle\nAssocier la pompe à chaleur à un autre système de chauffage devient un motif de contrôle non satisfaisant. Trois exceptions, à condition que l'appoint ne soit pas sur le même circuit hydraulique que la PAC :\n- un appareil indépendant à biomasse solide (un poêle, par exemple) ;\n- un sèche-serviettes électrique ;\n- une PAC air-air monosplit fixe.\n\nLa même règle vaut pour la chaudière biomasse. Pour le système solaire combiné, l'appoint raccordé au système n'est pas visé.\n\n## Le calendrier\n- Novembre 2026 : suppression de la fiche des PAC hybrides, que cet arrêté ne rétablit pas.\n- 1er février 2027 : les nouvelles règles s'appliquent aux opérations engagées à partir de cette date, et pas seulement aux équipements posés ensuite.\n\n## Ce qui n'est pas visé\nLa fiche des PAC collectives (BAR-TH-166) ne figure pas parmi les cinq. Il ne faut donc pas étendre la règle à un immeuble collectif sans lire sa propre fiche. La presse ne donne aucun montant de prime nouveau.\n\n## Ce que ça change pour un bureau d'études\n- Maison individuelle : une « relève de chaudière » conservée sur le circuit de chauffage compromet la prime, alors qu'elle permettait de limiter la puissance de la PAC.\n- Dimensionnement : la PAC doit être vérifiée seule à la température extérieure de base, avec son éventuel appoint intégré à traiter explicitement. Sa recevabilité est à confirmer dans la fiche.\n- Devis et dates : noter la date d'engagement des dossiers en cours, avant ou après le 1er février.\n- Études de variantes : afficher le reste à charge avec et sans CEE pour toute solution bivalente.\n\nLe lien avec la suite de la note : le retour terrain et le jargon du jour portent justement sur une installation bivalente, en collectif.",
+   "r": "À partir du 1er février 2027, une PAC individuelle couplée à un autre chauffage sur son circuit fait échouer le contrôle CEE, hors trois appoints listés.",
+   "u": "https://lenergeek.com/2026/12/31/pompe-chaleur-cee-chauffage-appoint-fevrier-2027/",
+   "s": "L'Énergeek, 31 décembre 2026",
+   "l": [
+    [
+     "Agenda 2027, date du 1er février (Gossement)",
+     "https://www.gossement-avocats.com/blog/environnement-energie-urbanisme-notre-agenda-des-dates-a-retenir-pour-2027/"
+    ]
+   ],
+   "p": "La règle simplifie le contrôle, mais elle pousse à dimensionner la PAC pour tout le besoin : plus de puissance appelée les jours froids, donc un effet à regarder à l'échelle du réseau électrique.",
+   "q": "Citez les trois appoints compatibles avec la prime CEE d'une PAC individuelle à partir du 1er février 2027.",
+   "a": "Appareil indépendant à biomasse, sèche-serviettes électrique, PAC air-air monosplit fixe, hors du circuit hydraulique de la PAC."
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "3. Allemagne : le non résidentiel classé de A à G, minimum en 2030",
+   "x": "## Le fait\nDepuis le 1er janvier 2027, une nouvelle étape de la loi allemande de modernisation des bâtiments (GModG, promulguée le 28 juillet 2026) s'applique au non résidentiel. Elle réunit trois changements : un nouveau certificat énergétique, une exigence minimale de performance dans l'existant et une obligation solaire dans le neuf.\n\n## Le certificat\nLes bâtiments non résidentiels reçoivent une échelle de A à G. La classe ne se lit pas en kWh : c'est le rapport entre le besoin annuel d'énergie primaire calculé du bâtiment et celui d'un bâtiment de référence de même géométrie et de même usage.\n- A : 1,00 au plus, réservé aux bâtiments à émissions nulles ;\n- B : 1,48 au plus ;\n- C : 1,97 au plus ;\n- D : 2,46 au plus ;\n- E : 2,95 au plus ;\n- F : 3,50 au plus ;\n- G : au-delà de 3,50.\n\nCes seuils viennent d'une source secondaire qui renvoie au journal officiel allemand : à vérifier avant tout usage. Le certificat fondé sur les consommations relevées est désormais réservé aux immeubles purement résidentiels. Les anciens certificats restent valables jusqu'à leur échéance.\n\n## Les obligations\n- Au 1er janvier 2030, un bâtiment non résidentiel existant ne doit pas dépasser 3,5 fois la référence, soit sortir de la classe G.\n- Un second palier est prévu pour 2033, son seuil n'est pas donné par les sources consultées.\n- Des exemptions existent : certains bâtiments postérieurs à 1996 ou rénovés au niveau de 1995 et chauffés par PAC, biomasse ou réseau, monuments protégés, démolitions prévues, cas non rentables ou infaisables.\n- Neuf de plus de 250 m² utiles : installation solaire si elle est techniquement et économiquement faisable (voir la veille du 25/12 sur la directive européenne).\n\n## Le parallèle avec la France\nLe décret tertiaire vise des baisses de consommation réelle (−40 % en 2030), suivies sur des relevés. L'Allemagne choisit un seuil calculé, rapporté à un bâtiment de référence. La première approche récompense aussi l'usage et l'exploitation, la seconde isole la qualité du bâti et des systèmes.\n\n## Ce que ça change pour un bureau d'études\n- Comparaisons internationales : ne pas rapprocher une lettre allemande d'une lettre française, les indicateurs sont différents.\n- Analyse de parc : classer un patrimoine tertiaire allemand demande un modèle du bâtiment réel et de sa référence, les factures ne suffisent plus.\n- Développement d'outils : le ratio à une référence se généralise bien, à condition de versionner les hypothèses de la référence.",
+   "r": "En Allemagne, le tertiaire est classé A-G par rapport à un bâtiment de référence calculé ; au 1er janvier 2030, il devra sortir de la classe G.",
+   "u": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/gebaeudemodernisierungsgesetz-sanierungspflichten-energieausweise-und-solarpflichten-fuer-nichtwohngebaeude--194594",
+   "s": "DIHK (chambres de commerce allemandes), 2026",
+   "l": [
+    [
+     "Version anglaise DIHK (traduite)",
+     "https://www.dihk.de/en/service-portal/for-business-owners-and-entrepreneurs/building-modernisation-act-renovation-obligations-energy-performance-certificates-and-solar-panel-mandates-for-non-residential-buildings-194934"
+    ],
+    [
+     "Calendrier du certificat (en anglais)",
+     "https://www.energyausweis.de/blog/gmodg-verkuendet-der-neue-energieausweis-kommt-am-1-januar-2027/en"
+    ],
+    [
+     "Seuils des classes (en allemand, secondaire)",
+     "https://nexvyra.de/fakten/gmodg-anlage-10a-energieeffizienzklassen-nichtwohngebaeude.html"
+    ]
+   ],
+   "p": "Un minimum exprimé en ratio évite de fixer un seuil en kWh par usage, mais déplace le débat sur la définition du bâtiment de référence.",
+   "q": "Comment se calcule la classe d'un bâtiment non résidentiel allemand depuis 2027 ?",
+   "a": "Besoin d'énergie primaire calculé divisé par celui d'un bâtiment de référence de même géométrie et usage.",
+   "v": {
+    "type": "bar",
+    "title": "Seuil haut de chaque classe (non résidentiel allemand)",
+    "unit": "× référence",
+    "data": [
+     [
+      "B",
+      1.48
+     ],
+     [
+      "C",
+      1.97
+     ],
+     [
+      "D",
+      2.46
+     ],
+     [
+      "E",
+      2.95
+     ],
+     [
+      "F",
+      3.5
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "4. Déchets du bâtiment : la filière REP refondue au 1er janvier",
+   "x": "## Le fait\nLe décret n° 2026-1308 du 28 décembre 2026, publié au Journal officiel du 30, réorganise la filière de responsabilité élargie du producteur (REP) des produits et matériaux de construction. Il s'applique depuis le 1er janvier 2027. La filière, créée par la loi du 10 février 2020, fait payer aux fabricants et importateurs une partie de la gestion des déchets. Le secteur en produit environ 42 millions de tonnes par an.\n\n## Les principaux changements\nD'après l'analyse du cabinet Gossement :\n- la reprise par les distributeurs vise ceux inclus dans le maillage territorial, quelle que soit la taille du magasin, et non plus les seules surfaces de plus de 4 000 m² ;\n- la reprise directement sur les chantiers produisant plus de 50 m³ de déchets disparaît : il faut les apporter à une installation ;\n- les distances moyennes de 10 et 20 km sont supprimées, le cahier des charges devant fixer une distance ou un temps de trajet maximal ;\n- les points destinés aux professionnels acceptent des apports jusqu'à 1,5 t ou 3 m³, et la moitié au moins doit accepter les déchets dangereux ;\n- les producteurs doivent financer au moins 80 % des coûts à l'échelle de la filière ;\n- les produits réservés au génie civil et aux travaux publics sortent du périmètre.\n\n## La suite\nL'arrêté modifiant le cahier des charges n'était pas paru, à la connaissance du cabinet, le 30 décembre. Les quatre éco-organismes (Valobat, Ecominero, Éco-mobilier, Valdelia) et l'organisme coordonnateur sont agréés jusqu'au 31 décembre 2027 : le dispositif reste donc en transition. Un chiffre d'environ 600 millions d'euros d'enveloppe en 2028 a été donné en réponse à une question parlementaire, contre environ 325 millions dans le projet initial.\n\n## Ce que ça change pour un bureau d'études\n- Rénovation lourde et démolition : revoir le poste évacuation des chantiers de plus de 50 m³, qui ne peut plus compter sur une collecte sur place au titre de ce décret.\n- Pièces écrites : mettre à jour le plan de gestion des déchets et désigner qui transporte, vers quelle installation.\n- Planification locale : les plans régionaux doivent estimer les gisements et repérer les zones où il manque des installations, un travail proche d'une étude territoriale de flux.",
+   "r": "Depuis le 1er janvier 2027, la collecte sur place disparaît pour les chantiers de plus de 50 m³ : le transport des déchets est à chiffrer.",
+   "u": "https://www.gossement-avocats.com/blog/dechets-du-batiment-le-decret-n-2026-1308-du-28-decembre-2026-refond-la-filiere-rep-a-compter-du-1er-janvier-2027-voici-ce-quil-faut-en-retenir/",
+   "s": "Cabinet Gossement, 30 décembre 2026",
+   "l": [],
+   "p": "La REP agit sur le coût de fin de chantier, pas sur le carbone calculé par la RE2020. Réduire les déchets à la source reste un choix de conception.",
+   "q": "Au-delà de quel volume un chantier ne bénéficie-t-il plus de la reprise sur place ?",
+   "a": "Au-delà de 50 m³ de déchets : ils doivent être apportés à une installation."
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "batiment",
+   "t": "Retour terrain : à Rezé, 12 logements en PAC et gaz, mesurés un an",
+   "x": "## L'opération\nLes Alcéas, à Rezé (Loire-Atlantique) : une résidence sociale d'Atlantique Habitations construite en 2012, 12 logements sur quatre niveaux, 762 m². Avant travaux, une chaudière murale gaz de 45 kW chauffait l'immeuble et quatre chauffe-eau thermodynamiques installés dans les combles produisaient l'eau chaude. L'un d'eux est tombé en panne au bout de 10 ans au lieu des 17 attendus.\n\n## Les travaux et les chiffres\n- Été 2023, environ un mois, chauffage coupé pendant le chantier.\n- Deux PAC air-eau de 13 kW ajoutées, chaudière conservée, les quatre chauffe-eau thermodynamiques remplacés.\n- Les PAC sont prioritaires toute l'année : chauffage de base et préchauffage de l'eau chaude à 50 °C. La chaudière complète pour atteindre au moins 60 °C (risque légionelle).\n- Coût total : 70 000 €, soit environ 5 800 € par logement et 92 €/m² (ratios calculés ici). Aides non indiquées.\n- Année 2024 : PAC à environ 72 % des besoins (78 % en décembre), COP moyen d'environ 3.\n- Consommation totale : −37 %. Gaz divisé par environ 2,5, électricité +60 %.\n- Émissions de CO2 : divisées par 2.\n\n## Lecture critique\nLa source est Cegibat, le service de GRDF aux bureaux d'études, qui a intérêt à montrer qu'une solution conservant le gaz fonctionne. Les témoignages viennent du bailleur et du bureau d'études Erese. En revanche, il s'agit d'une année mesurée, panne comprise : une PAC est restée arrêtée plusieurs semaines en janvier 2024 (carte électronique), ce qui a dégradé le bilan.\n\nLa page ne dit ni si les 37 % sont en énergie finale ou primaire, ni s'ils sont corrigés du climat (voir les DJU, veille du 28/12). Si l'on suppose de l'énergie finale, les trois chiffres impliquent qu'avant travaux l'électricité valait environ un quart du gaz (calcul fait ici). En énergie primaire avec un coefficient de 1,7, le gain tomberait alors à environ 26 %.\n\nLe COP d'environ 3 est cohérent avec la moyenne de 2,9 mesurée par l'ADEME sur des PAC air-eau en maison (voir la veille du 25/12). Le gain vient du remplacement d'une grande part de la chaleur au gaz par une chaleur produite avec trois fois moins d'énergie finale, pas d'une baisse des besoins. Aucune économie en euros n'est publiée : elle dépend du rapport des prix électricité sur gaz et des abonnements, qui subsistent tous les deux.\n\n## À moyen terme\nEnviron un quart de la chaleur reste au gaz, exposé aux prix et au futur marché carbone des bâtiments (ETS2). Passer plus loin supposerait de traiter l'eau chaude à haute température et de vérifier les émetteurs.\n\n## À retenir pour une étude\n- Instrumenter dès la réception : compteur de chaleur par générateur et sous-compteur électrique.\n- Prévoir le fonctionnement dégradé : ici, la chaudière a assuré la continuité.",
+   "r": "Hybridation mesurée à Rezé : 72 % de la chaleur par les PAC, COP d'environ 3, −37 % de consommation, pour environ 5 800 € par logement.",
+   "u": "https://cegibat.grdf.fr/realisations/residentiel/bilan-concluant-pour-une-solution-d-hybridation-en-logement-social",
+   "s": "Cegibat (GRDF), mise à jour novembre 2025",
+   "l": [],
+   "p": "Conserver la chaudière réduit la puissance de PAC à installer et l'appel électrique en pointe, au prix de deux systèmes à entretenir et d'émissions résiduelles.",
+   "q": "Pourquoi la chaudière gaz de Rezé intervient-elle aussi sur l'eau chaude en été ?",
+   "a": "Les PAC préchauffent à 50 °C, la chaudière porte l'eau à au moins 60 °C pour limiter le risque de légionelle.",
+   "v": {
+    "type": "vs",
+    "title": "Les Alcéas, avant et après",
+    "a": {
+     "t": "Avant",
+     "l": [
+      "Chaudière gaz 45 kW pour le chauffage",
+      "4 chauffe-eau thermodynamiques"
+     ]
+    },
+    "b": {
+     "t": "Après (mesuré en 2024)",
+     "l": [
+      "2 PAC de 13 kW + chaudière conservée",
+      "72 % des besoins par les PAC",
+      "Consommation −37 %, CO2 divisé par 2"
+     ]
+    }
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "Recherche : PAC en collectif existant, ce que disent les mesures",
+   "x": "## La référence\nM. Lämmle, J. Metz, M. Kropp, J. Wapler, T. Oltersdorf, D. Günther, S. Herkel et C. Bongs (Fraunhofer ISE), « Heat Pump Systems in Existing Multifamily Buildings: A Meta-Analysis of Field Measurement Data Focusing on the Relationship of Temperature and Performance of Heat Pump Systems », revue Energy Technology, 2023, article 2300379. Ce n'est pas une nouveauté, mais l'une des synthèses de mesures les plus directement utiles à la question du jour.\n\n## La question\nLes températures de départ élevées des immeubles existants permettent-elles d'y installer des pompes à chaleur performantes, et de quoi dépend la performance mesurée ?\n\n## La méthode\nLes données de plusieurs campagnes de l'institut sont recalculées sur une base commune :\n- 58 systèmes dans des bâtiments existants, suivis de juillet 2018 à juin 2019, surtout des maisons individuelles et quelques petits collectifs ;\n- sources : 45 sur air, 14 sur sol, 4 sur capteurs hybrides photovoltaïques-thermiques (ces derniers mesurés en 2022) ;\n- températures moyennes pondérées par la chaleur produite, et quatre périmètres de performance (SPF1 à SPF4) ;\n- en complément, la température de départ maximale de 2 502 modèles certifiés.\n\n## Les résultats sur le chauffage (périmètre SPF3)\n- Source sol : 4,1 ; source air : 3,3.\n- Radiateurs : 3,2 ; mixte : 3,4 ; plancher chauffant : 4,2.\n- Maisons individuelles : 3,7 ; collectifs : 3,2.\n- Environ 0,1 point de moins par tranche de 10 kWh/m²/an de besoin de chaleur en plus.\n- Pas de lien net avec l'année de construction.\n- Machines : 48 % atteignent 55 °C de départ, 34 % atteignent 60 °C. Les modèles au propane ont une température maximale médiane de 70 °C, contre 55 °C au R32 (voir la veille du 01/01 sur la F-gas).\n\n## Un cas bivalent\nÀ Karlsruhe, 30 logements et 2 107 m², PAC sur air et sur sol avec chaudière gaz à condensation en appoint : SPF3 de 3,25 sur mars 2022 à février 2023. La PAC couvre environ 77 % de la chaleur dans le corps du texte et 73 % dans la conclusion, écart que l'article n'explique pas. Les émissions estimées baissent d'environ 40 % avec les facteurs de 2020, et d'environ 65 % avec ceux projetés pour 2040.\n\n## La contrepartie et la conclusion\nLes auteurs jugent la rénovation par PAC techniquement démontrée en collectif, mais les départs à 60-70 °C restent le principal obstacle et chaque immeuble demande une étude propre. L'échantillon compte peu de collectifs et une seule saison pour la plupart des sites.\n\n## Pour un modélisateur\n1. Caler la performance sur la température de départ réelle et la loi d'eau, pas sur l'âge du bâtiment.\n2. Déclarer le périmètre de tout SCOP comparé : deux chiffres sur des périmètres différents ne se comparent pas.\n3. En bivalent, simuler la couverture au pas horaire et faire une sensibilité sur le facteur carbone de l'électricité.",
+   "r": "En existant, la température des émetteurs pèse plus que l'âge du bâtiment : SPF mesuré de 3,2 avec radiateurs contre 4,2 avec plancher chauffant.",
+   "u": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/97871825-8a46-4ebc-b545-3c838200678f/content",
+   "s": "Lämmle et al., Energy Technology, 2023 (en anglais)",
+   "l": [],
+   "p": "Le point de comparaison avec Rezé est frappant : autour de 3 de performance et des trois quarts de couverture dans les deux cas, sur des immeubles et des pays différents. Deux cas ne font pas une règle.",
+   "q": "Qu'est-ce qui distingue le plus les SPF mesurés : l'année de construction ou la température des émetteurs ?",
+   "a": "La température des émetteurs : 3,2 avec radiateurs, 4,2 avec plancher chauffant ; pas de lien net avec l'année.",
+   "v": {
+    "type": "bar",
+    "title": "SPF3 chauffage mesuré selon les émetteurs",
+    "unit": "SPF",
+    "data": [
+     [
+      "Radiateurs",
+      3.2
+     ],
+     [
+      "Mixte",
+      3.4
+     ],
+     [
+      "Plancher",
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "c": "energie",
+   "w": "energie",
+   "g": "Note complète",
+   "h": "energie",
+   "t": "Jargon : point de bivalence et taux de couverture",
+   "x": "## Les définitions\nLe point de bivalence est la température extérieure sous laquelle la pompe à chaleur seule ne suffit plus, ou n'est plus le bon choix, et où un second générateur intervient. Le taux de couverture est la part du besoin annuel de chaleur fournie par la PAC. Le premier se raisonne en puissance à un instant donné, le second en énergie sur l'année.\n\n## Les modes de fonctionnement\n- Monovalent : la PAC couvre seule tous les besoins, dimensionnée sur le jour de base. Surtout adapté au neuf bien isolé avec émetteurs à basse température.\n- Bivalent parallèle : sous le point de bivalence, les deux générateurs fonctionnent ensemble ; la PAC reste en marche toute la saison.\n- Bivalent alternatif : sous ce point, la PAC s'arrête et l'autre générateur prend tout. Régulation simple, mais la température de départ à la bascule doit rester atteignable par la PAC.\n\n## Les ordres de grandeur\nD'après le guide belge Énergie+ :\n- point d'équilibre entre puissance de la PAC et besoin : en général entre 0 et −5 °C ;\n- en parallèle, avec une bivalence à 50 % de la puissance de dimensionnement, la PAC couvre 80 à 90 % de la chaleur annuelle ;\n- exemple : pour 7,8 kW de besoin à −10 °C, une PAC fournissant 5,6 kW à cette température et 2,2 kW d'appoint.\n\nLa moitié de la puissance peut donc produire bien plus de la moitié de l'énergie, car les jours très froids sont rares.\n\n## Le lien avec le calcul et la réglementation\nEn simulation, le point de bivalence se déduit du croisement de deux courbes : la puissance appelée par le bâtiment et la puissance disponible de la PAC, qui baisse avec la température extérieure et monte avec un départ plus bas. En rénovation, l'isolation déplace ce point vers le froid et augmente la couverture sans toucher à la machine. Côté aides, la nouvelle règle CEE sur les PAC individuelles rend cette architecture problématique (actualité 2).\n\n## Le piège à connaître\nNe pas lire la puissance catalogue à +7 °C pour dimensionner : ce qui compte est la puissance à la température de base et à la température de départ réelle, dégivrage compris. Autre confusion : un taux de couverture élevé en chauffage ne dit rien de l'eau chaude. À Rezé, la température sanitaire exigée maintient la chaudière en service.",
+   "r": "Bivalence : une affaire de puissance un jour froid ; couverture : une affaire d'énergie sur l'année. La première peut être à 50 % et la seconde à 80-90 %.",
+   "u": "https://energieplus-lesite.be/techniques/chauffage10/chauffage-par-pompe-a-chaleur2/regulation-des-pompes-a-chaleur/",
+   "s": "Énergie+ (UCLouvain), consulté le 2 janvier 2027",
+   "l": [
+    [
+     "Formation Bruxelles Environnement, PDF",
+     "https://environnement.brussels/sites/default/files/F51_NRJR_230926_1_4_PAC_FR.pdf"
+    ]
+   ],
+   "p": "Le bon point de bivalence est un arbitrage entre investissement, appel de puissance en pointe, carbone et maintenance. Il se choisit avec une monotone des besoins, pas avec une seule température.",
+   "q": "Quelle différence entre bivalent parallèle et bivalent alternatif ?",
+   "a": "En parallèle, PAC et appoint fonctionnent ensemble sous le point de bivalence ; en alternatif, l'appoint remplace la PAC."
+  }
+ ]
+}
